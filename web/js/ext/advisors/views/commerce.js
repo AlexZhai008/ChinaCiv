@@ -30,10 +30,10 @@ export async function mount(ctx) {
   const topPort = [...(infra?.ports || [])].filter((p) => fin(p.tons)).sort((a, b) => b.tons - a.tons)[0];
   const topAir = [...(infra?.airports || [])].filter((a) => fin(a.enplanements)).sort((a, b) => b.enplanements - a.enplanements)[0];
   el.insertAdjacentHTML("beforeend", tiles([
-    ...(fin(nm.domestic) ? [{ label: "Domestic freight", value: money(nm.domestic * MUSD), sub: `${trade.vintage} · by value` }] : []),
+    ...(fin(nm.domestic) ? [{ label: "Domestic trade in goods", value: money(nm.domestic * MUSD), sub: `${trade.vintage} · by value` }] : []),
     { label: "Busiest port", value: topPort ? `${count3(topPort.tons)} t` : "–", sub: topPort ? topPort.name : "" },
     { label: "Busiest airport", value: topAir ? count3(topAir.enplanements) : "–", sub: topAir ? `${topAir.id} passenger movements ${topAir.year}` : "" },
-  ]) + (trade ? `<p class="adv-callout">Freight values are model estimates from the Freight Analysis Framework, in current yuan: what moves between places, not what each place produces. Imports ${money(nm.import * MUSD)} and exports ${money(nm.export * MUSD)} are counted separately.</p>` : ""));
+  ]) + (trade ? `<p class="adv-callout">${esc(trade.callout || "")}${fin(nm.export) ? ` Exports of goods: ${money(nm.export * MUSD)}.` : ""}</p>` : ""));
 
   // --- trade routes ---------------------------------------------------------------------------------------------
   let routes = [], zoneById = new Map(), routeCells = new Map(), overlayOff = null;
@@ -143,8 +143,8 @@ export async function mount(ctx) {
         <h4 class="adv-h4">#${r.rank} ${esc(zoneById.get(r.a)?.name || r.a)} ⇄ ${esc(zoneById.get(r.b)?.name || r.b)}</h4>
         ${tiles([
           { label: "Value", value: money(r.value_musd * MUSD), sub: "both directions" },
-          { label: "Weight", value: `${count3(r.tons_k * 1000)} t`, sub: "tonnes" },
-          { label: "Distance", value: `${int(r.dist_km)} km`, sub: `${count3(r.tmiles_m * 1e6)} ton-miles` },
+          ...(fin(r.tons_k) ? [{ label: "Weight", value: `${count3(r.tons_k * 1000)} t`, sub: "tonnes" }] : []),
+          { label: "Distance", value: `${int(r.dist_km)} km`, sub: fin(r.tmiles_m) ? `${count3(r.tmiles_m * 1e6)} ton-miles` : "between the anchor cities" },
         ])}
         <p class="adv-note"><b>By mode:</b> ${parts.map(([m, s]) => `${esc(modeName.get(m) || m)} ${pct(s)}`).join(" · ")}. <b>Largest commodity:</b> ${esc(comm[r.top_commodity] || "–")} (among each zone pair's top five).</p>
         <button type="button" class="adv-mini" data-unpin>Close</button></div>`;
@@ -153,8 +153,8 @@ export async function mount(ctx) {
 
     // Zones table.
     const zBody = section(el, {
-      title: "Freight zones",
-      note: "FAF splits the country into metro areas and the rest of each state. Value of freight that starts or ends in each zone (domestic), plus its trade with other countries. Hover to outline a zone's cities; click to see its routes and partners.",
+      title: "Trade zones",
+      note: trade.zones_note || "",
     });
     const zoneHighlight = (z) => {
       const cells = new Set();
@@ -164,13 +164,13 @@ export async function mount(ctx) {
     };
     const zones = (trade.zones || []).map((z) => ({ ...z, key: z.id }));
     zTable = createTable(zBody, {
-      caption: "FAF freight zones", rank: true, maxHeight: 260, search: "Search zones",
+      caption: "Trade zones", rank: true, maxHeight: 260, search: "Search zones",
       searchText: (z) => `${z.name} ${(z.states || []).join(" ")}`,
       columns: [
         { key: "name", label: "Zone", align: "l", width: "minmax(0,1.9fr)", value: (z) => z.short || z.name, html: (z) => `${esc(z.short || z.name)} <span class="sub">${esc((z.states || []).join("–"))}</span>`, tip: (z) => z.name },
-        { key: "within", label: "Within", value: (z) => z.totals_musd?.within, text: (z) => money((z.totals_musd?.within ?? NaN) * MUSD), title: "Freight that starts and ends inside the zone" },
+        { key: "within", label: "Within", value: (z) => z.totals_musd?.within, text: (z) => money((z.totals_musd?.within ?? NaN) * MUSD), title: "Goods sold inside the zone" },
         { key: "other", label: "To & from zones", short: "To & from other zones", value: (z) => z.totals_musd?.other_zones, text: (z) => money((z.totals_musd?.other_zones ?? NaN) * MUSD), bar: { max: Math.max(...zones.map((z) => z.totals_musd?.other_zones || 0), 1), color: "rgba(47,164,184,.3)" } },
-        { key: "foreign", label: "Imports + exports", short: "Foreign trade", value: (z) => (z.totals_musd ? (z.totals_musd.import || 0) + (z.totals_musd.export || 0) : null), text: (z) => (z.totals_musd ? money(((z.totals_musd.import || 0) + (z.totals_musd.export || 0)) * MUSD) : "–"), hideBelow: 380 },
+        { key: "foreign", label: "Exports", short: "Exports abroad", value: (z) => z.totals_musd?.export ?? null, text: (z) => (fin(z.totals_musd?.export) ? money(z.totals_musd.export * MUSD) : "–"), hideBelow: 380 },
       ],
       rows: zones, sort: { key: "other", dir: "desc" },
       onHover: (z) => link.hover(z ? zoneHighlight(z) : null),
@@ -182,8 +182,8 @@ export async function mount(ctx) {
       const z = st.zone ? zoneById.get(st.zone) : null;
       if (!z) { zDetail.innerHTML = ""; return; }
       zDetail.innerHTML = `<div class="adv-card-detail"><h4 class="adv-h4">${esc(z.name)}</h4>
-        <p class="adv-note">${z.kind === "rest_of_state" ? "The rest of the state outside its FAF metro zones. " : ""}${int(z.counties)} counties on the map · cities: ${(z.cities || []).slice(0, 6).map((id) => esc(metros.byKey.get(id)?.name || id)).join(", ") || "none on the map"}${(z.cities || []).length > 6 ? "…" : ""}</p>
-        <h4 class="adv-h4">Top partners (any state)</h4><div class="adv-zp"></div></div>`;
+        <p class="adv-note">${int(z.counties)} prefecture-level units on the map · cities: ${(z.cities || []).slice(0, 6).map((id) => esc(metros.byKey.get(id)?.name || id)).join(", ") || "none on the map"}${(z.cities || []).length > 6 ? "…" : ""}</p>
+        <h4 class="adv-h4">Top partners</h4><div class="adv-zp"></div></div>`;
       barList(zDetail.querySelector(".adv-zp"), {
         compact: true, ariaLabel: "Top partner zones",
         rows: (z.partners || []).map(([id, v, m]) => ({ key: id, label: zoneById.get(id)?.name || `Zone ${id} (off the map)`, value: v, text: money(v * MUSD), sub: modeName.get(m) || m, color: MODE_COLOR[m] })),

@@ -15,6 +15,7 @@ const KIND = {
 };
 const RULE_TITLE = { scenic_5a: "5A scenic areas", world_heritage: "World Heritage", listed_university: "Listed universities", national_park: "National parks", park_unit: "Other park units", research_university: "Research universities", landmark: "Landmarks" };
 const DIS_COLOR = { hurricane: "#4f9ad6", flood: "#2fa4b8", fire: "#e8774a", severe_storm: "#9a7bc9", winter: "#c9dcef", other: "#9a9aa8" };
+const DIS_VINTAGE = (v) => (v && typeof v === "object" ? Object.values(v).join(" · ") : v);
 
 export async function mount(ctx) {
   const { app, data, el, link } = ctx;
@@ -165,7 +166,7 @@ export async function mount(ctx) {
       caption: "Counties by Amenities", rank: true, maxHeight: 240, search: "Search counties",
       rows: rows.filter((r) => (r.v.population || 0) >= 50000),
       columns: [
-        { key: "name", label: "County", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class="sub">${esc(r.sub)}</span>` },
+        { key: "name", label: "City", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class="sub">${esc(r.sub)}</span>` },
         { key: "amenities", label: "Index", value: (r) => r.v.amenities, text: (r) => r.v.amenities.toFixed(1), bar: { max: 130, color: "rgba(126,207,142,.3)" } },
         { key: "mhlth", label: "Distress", short: "Mental distress", value: (r) => r.v.mhlth, text: (r) => pct(r.v.mhlth), title: "Adults with 14+ poor mental-health days a month" },
         { key: "loneliness", label: "Lonely", value: (r) => r.v.loneliness, text: (r) => pct(r.v.loneliness), title: "Adults who feel lonely at least sometimes (not published for some states)", hideBelow: 400 },
@@ -185,14 +186,14 @@ export async function mount(ctx) {
   let dState = null, dCounty = null;
   disastersP.then((dis) => {
     if (!active() || !dis) return;
-    dSec = section(el, { title: "Disasters", kicker: esc(dis.vintage || "Published records") });
+    dSec = section(el, { title: "Disasters", kicker: esc(DIS_VINTAGE(dis.vintage) || "Published records") });
     drawDisasters(dis);
   });
 
   function drawDisasters(D) {
     dSec.innerHTML = "";
     const fema = D.fema || {}, noaa = D.noaa || {};
-    dSec.insertAdjacentHTML("beforeend", `<p class="adv-callout adv-caveat">A declaration is an administrative act that unlocks federal aid, not a measure of damage.</p><p class="adv-note">${esc(fema.rule || "")}</p>`);
+    dSec.insertAdjacentHTML("beforeend", `<p class="adv-callout adv-caveat">A recorded event means flooding was reported in the city, not a measure of damage.</p><p class="adv-note">${esc(fema.rule || "")}</p>`);
     // County rows by geoid.
     const cols = fema.counties?.columns || [];
     const ci = Object.fromEntries(cols.map((k, j) => [k, j]));
@@ -201,11 +202,11 @@ export async function mount(ctx) {
     const nat = {};
     for (const s of Object.values(fema.states || {})) for (const [k, v] of Object.entries(s.by_type || {})) nat[k] = (nat[k] || 0) + (v || 0);
     const natTotal = Object.values(fema.states || {}).reduce((a, s) => a + (s.total || 0), 0);
-    dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">${int(natTotal)} major-disaster declarations since ${esc((fema.window || [])[0]?.slice(0, 4) || "2000")}, by type (all states and territories)</h4>`);
+    dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">${int(natTotal)} urban flood events recorded since ${esc((fema.window || [])[0]?.slice(0, 4) || "2005")}, by type</h4>`);
     const typeCounties = (id) => counties ? counties.rows.filter((r) => { const x = cRows.get(r.key); return x && x[ci[id]] > 0; }) : [];
     shareBar(dSec, {
       parts: types.map((t) => ({ key: t.id, label: t.name, value: nat[t.id] || 0, color: DIS_COLOR[t.id] || "#999", text: int(nat[t.id] || 0) })),
-      onHover: (p) => link.hover(p ? rowsHighlight(counties, typeCounties(p.key), { dim: true, label: `Counties with a ${p.label.toLowerCase()} declaration` }) : null),
+      onHover: (p) => link.hover(p ? rowsHighlight(counties, typeCounties(p.key), { dim: true, label: `Cities with a recorded ${p.label.toLowerCase()} event` }) : null),
       onClick: () => picker.set("dis"),
     });
 
@@ -216,31 +217,31 @@ export async function mount(ctx) {
       const f = fema.states?.[a], n = noaa.states?.[a], row = stLevel.byKey.get(a);
       return { key: a, name: row?.name || a, row, fema: f?.total ?? null, nEvents: n ? sum(n.count) : null, nCost: n ? sum(n.cost_usd) : null, n };
     });
-    dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">By state</h4>`);
+    dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">By province</h4>`);
     dState = createTable(dSec, {
-      caption: "Disasters by state", rank: true, maxHeight: 240, search: "Search states",
+      caption: "Disasters by province", rank: true, maxHeight: 240, search: "Search provinces",
       rows: sRows,
       columns: [
-        { key: "name", label: "State", align: "l", width: "minmax(0,1.4fr)", value: (r) => r.name, html: (r) => `${esc(r.name)}${r.row ? "" : ` <span class="sub">off map</span>`}` },
-        { key: "fema", label: "FEMA", short: "FEMA decl&shy;arations", value: (r) => r.fema, text: (r) => (fin(r.fema) ? int(r.fema) : "–") },
-        { key: "nEvents", label: "$1B+ events", short: "$1B+ events", value: (r) => r.nEvents, text: (r) => (fin(r.nEvents) ? int(r.nEvents) : "–"), title: `NOAA billion-dollar events that touched the state, ${(noaa.years || []).join("–")}` },
-        { key: "nCost", label: "Their cost", short: "Its share of the cost", value: (r) => r.nCost, text: (r) => money(r.nCost), bar: { max: Math.max(...sRows.map((r) => r.nCost || 0), 1), color: "rgba(232,119,74,.3)" }, title: `The state's share of those events' CPI-adjusted cost (${noaa.unit || "USD"})` },
+        { key: "name", label: "Province", align: "l", width: "minmax(0,1.4fr)", value: (r) => r.name, html: (r) => `${esc(r.name)}${r.row ? "" : ` <span class="sub">off map</span>`}` },
+        { key: "fema", label: "Flood events", short: "Urban flood events", value: (r) => r.fema, text: (r) => (fin(r.fema) ? int(r.fema) : "–"), title: "Urban flood events recorded in the province's cities (CUFED)" },
+        { key: "nEvents", label: "Major floods", short: "Major floods", value: (r) => r.nEvents, text: (r) => (fin(r.nEvents) ? int(r.nEvents) : "–"), title: `Major flood disasters that touched the province, ${(noaa.years || []).join("–")}` },
+        { key: "nCost", label: "Their cost", short: "Its share of the cost", value: (r) => r.nCost, text: (r) => money(r.nCost), bar: { max: Math.max(...sRows.map((r) => r.nCost || 0), 1), color: "rgba(232,119,74,.3)" }, title: `The province's reported share of those events' losses (${noaa.unit || "CNY"})` },
       ],
       sort: { key: "nCost", dir: "desc" },
       onHover: (r) => link.hover(r?.row ? rowsHighlight(stLevel, [r.row], { dim: true }) : null),
       onClick: (r) => { if (r.row) stLevel.focus(r.row); },
     });
-    dSec.insertAdjacentHTML("beforeend", `<p class="adv-note">${esc(noaa.rule || "")}${noaa.final ? " NOAA's final release: the series is no longer updated." : ""}</p>`);
+    dSec.insertAdjacentHTML("beforeend", `<p class="adv-note">${esc(noaa.rule || "")}</p>`);
 
     // Counties with the most declarations.
     if (counties) {
-      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Most-declared counties</h4>`);
+      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Cities with the most recorded floods</h4>`);
       const rows = counties.rows.filter((r) => cRows.has(r.key)).map((r) => ({ ...r, dx: cRows.get(r.key) }));
       dCounty = createTable(dSec, {
-        caption: "Counties by disaster declarations", rank: true, maxHeight: 240, search: "Search counties", rows,
+        caption: "Cities by recorded flood events", rank: true, maxHeight: 240, search: "Search cities", rows,
         columns: [
-          { key: "name", label: "County", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class="sub">${esc(r.sub)}</span>` },
-          { key: "total", label: "Declared", value: (r) => r.dx[ci.total], text: (r) => int(r.dx[ci.total]), bar: { max: Math.max(...rows.map((r) => r.dx[ci.total] || 0), 1), color: "rgba(207,106,74,.3)" } },
+          { key: "name", label: "City", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class="sub">${esc(r.sub)}</span>` },
+          { key: "total", label: "Events", value: (r) => r.dx[ci.total], text: (r) => int(r.dx[ci.total]), bar: { max: Math.max(...rows.map((r) => r.dx[ci.total] || 0), 1), color: "rgba(207,106,74,.3)" } },
           { key: "top", label: "Mostly", align: "l", width: "minmax(0,1fr)", hideBelow: 380, value: (r) => topType(r.dx), text: (r) => types.find((t) => t.id === topType(r.dx))?.name.split(/[ ,&]/)[0] || "–" },
           { key: "last", label: "Last", align: "l", width: "78px", value: (r) => r.dx[ci.last_date], text: (r) => r.dx[ci.last_date] || "–" },
         ],
@@ -258,22 +259,22 @@ export async function mount(ctx) {
     // The last 12 months.
     const recent = fema.recent || [];
     if (recent.length) {
-      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Declared in the last ${Math.round((fema.recent_days || 365) / 30)} months (to ${esc(fema.as_of || "")})</h4>`);
+      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Recorded in the last ${Math.round((fema.recent_days || 365) / 30)} months of the data (to ${esc(fema.as_of || "")})</h4>`);
       createTable(dSec, {
-        caption: "Recent declarations", maxHeight: 220, rowKey: (r) => r.disaster,
+        caption: "Recent events", maxHeight: 220, rowKey: (r) => r.disaster,
         rows: recent,
         columns: [
           { key: "date", label: "Date", align: "l", width: "78px", value: (r) => r.date, text: (r) => r.date },
-          { key: "state", label: "State", align: "l", width: "38px", value: (r) => r.state, text: (r) => r.state },
-          { key: "type", label: "What", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.title, html: (r) => `<i class="dot" style="background:${DIS_COLOR[r.type] || "#999"}"></i>${esc(titleCase(r.title))}`, tip: (r) => `DR-${r.disaster}: ${r.incident_type} · ${titleCase(r.title)}` },
-          { key: "areas", label: "Areas", value: (r) => r.areas, text: (r) => (r.statewide ? "statewide" : int(r.areas)), title: "FEMA's designated areas (counties and tribal areas, including ones off the map)" },
+          { key: "state", label: "Province", align: "l", width: "52px", value: (r) => r.state, text: (r) => r.state },
+          { key: "type", label: "What", align: "l", width: "minmax(0,1.6fr)", value: (r) => r.title, html: (r) => `<i class="dot" style="background:${DIS_COLOR[r.type] || "#999"}"></i>${esc(r.title)}`, tip: (r) => `${r.disaster}: ${r.incident_type} · ${r.title}` },
+          { key: "areas", label: "Cities", value: (r) => r.areas, text: (r) => int(r.areas), title: "Prefecture-level cities the event names" },
         ],
         sort: { key: "date", dir: "desc" },
         onHover: (r) => {
           if (!r) return link.hover(null);
           const rows = counties ? (r.counties || []).map((g) => counties.byKey.get(g)).filter(Boolean) : [];
           const i = stLevel.byKey.get(r.state)?.ref;
-          link.hover(rows.length ? rowsHighlight(counties, rows, { dim: true, label: `${titleCase(r.title)}, ${r.state}` }) : i != null ? { states: new Set([i]), dimOthers: true, label: r.state } : null);
+          link.hover(rows.length ? rowsHighlight(counties, rows, { dim: true, label: `${r.title}, ${r.state}` }) : i != null ? { states: new Set([i]), dimOthers: true, label: r.state } : null);
         },
         onClick: (r) => {
           const rows = counties ? (r.counties || []).map((g) => counties.byKey.get(g)).filter(Boolean) : [];
@@ -286,7 +287,7 @@ export async function mount(ctx) {
     // NOAA by year and the costliest events.
     const years = noaa.national?.by_year || [];
     if (years.length) {
-      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Billion-dollar disasters per year, ${(noaa.years || []).join("–")} (NOAA, ${esc(noaa.unit || "CPI-adjusted")})</h4>`);
+      dSec.insertAdjacentHTML("beforeend", `<h4 class="adv-h4">Major flood disasters per year, ${(noaa.years || []).join("–")} (${esc(noaa.unit || "CPI-adjusted")})</h4>`);
       dSec.appendChild(columnChart(years, (y) => y.events, (y) => `${y.year}: ${y.events} events, ${money(y.cost_usd)}`));
       const worst = noaa.national?.costliest || [];
       if (worst.length) {

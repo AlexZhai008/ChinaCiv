@@ -16,7 +16,7 @@ const TOGGLES = [
   { id: "hubs", label: "Ports & airports", icon: "d-harbor", def: true, title: "Mapped ports and airports", layers: ["hubs"] },
   { id: "military", label: "Military", icon: "m-army", def: true, title: "DoD installations as forts, the largest ranges as restricted ground", layers: ["forts", "restricted", "plates"] },
   { id: "wonders", label: "Wonders", icon: "w-landmark", def: true, title: "Listed scenic sites, universities and landmarks", layers: ["wonders", "protected", "plates"] },
-  { id: "trade", label: "Trade routes", icon: "t-trade", def: false, title: "The 40 largest freight flows between states (FAF5 estimates)", layers: ["trade"] },
+  { id: "trade", label: "Trade routes", icon: "t-trade", def: false, title: "The 40 largest flows of goods between provinces (CEADs 2020 input-output estimates)", layers: ["trade"] },
 ];
 
 export function install(app) {

@@ -254,7 +254,7 @@ def build(data, destination, index_path, supplemental):
                   country="China", currency="CNY", nation=national, yields=YIELDS, industries={},
                   gdp_industries=SECTORS,
                   stat_sources=["nbs_fsnd", "nbs_main_cities", "prov_city_stats", "nbs_gdp_final_2024", gdp_table_id, "census7_yearbook"],
-                  advisors=["economy", "people", "land", "commerce", "culture", "explorer"])
+                  advisors=["economy", "people", "land", "commerce", "energy", "culture", "explorer"])
 
     city_by_id = {city["id"]: city for city in cities}
     columns, fields, rows, lenses = build_area_metrics(world, county_ids, city_by_id, stats,
@@ -266,10 +266,12 @@ def build(data, destination, index_path, supplemental):
                                 fields=fields, rows=rows),
                   lenses=dict(vintage="China public statistics", groups=[dict(id="people", name="People"),
                               dict(id="economy", name="Economy"), dict(id="land", name="Land")], lenses=lenses),
-                  resources=None, infrastructure=infrastructure, wonders=wonders, sources=sources)
+                  infrastructure=infrastructure, wonders=wonders, sources=sources)
     apply_census(bundle, supplemental, city_by_id)
     bundle["districts"] = build_districts(cities, national)
-    for name in ("military", "trade", "disasters", "districts", "citizens"):
+    # resources.json, trade.json and disasters.json are built by pipeline_cn (run it after this script);
+    # military.json stays empty: public maps of China may not show military facilities.
+    for name in ("military", "districts", "citizens"):
         bundle.setdefault(name, None)
     for name, obj in bundle.items():
         write(destination / f"{name}.json", obj)

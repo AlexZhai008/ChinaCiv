@@ -482,6 +482,144 @@ Hover a wonder to find it on the map; click to fly there. Each group describes t
 Who makes what: GDP by industry and the metros that lead it.|查看各产业增加值及对应的领先城市。
 Forest, farmland, desert and city: what covers the country.|查看森林、农田、荒漠和建设用地的分布。
 Slice and dice every number: any level, any columns, any chart.|在省级、城市和地级行政区之间切换，自选列、条件和散点图坐标。
+Where the power comes from, and what lies underground.|电从哪里来，地下有什么。
+Mapped power|已制图电源
+Mines|矿山
+above size thresholds|高于规模门槛
+Shale plays|页岩油气区
+oil & gas hexes|油气六边形
+Totals of the mapped sites only: each type has a size threshold (see its description), so these are not a province's or the nation's full capacity. Oil and gas values are play areas, not summed.|仅为已制图站点的合计：每类都有规模门槛（见说明），因此不是一个省或全国的全部装机。油气数值为页岩区面积，不累加。
+Mapped sites above thresholds|高于门槛的已制图站点
+The national power mix|全国电源结构
+Capacity of the power sites on the map, by type. Small plants are not mapped, so this is|地图上电源站点的装机容量（按类型）。小电厂未制图，因此这
+not|不是
+the country's total generating capacity: it shows where the large sites are and what they run on.|全国总装机：它显示大型电源在哪里、用什么发电。
+Coal power plant|燃煤电厂
+Hydroelectric dam|水电站
+Solar farms|光伏电站
+Wind farms|风电场
+Nuclear plant|核电站
+Gas power plant|燃气电厂
+Oil (shale play)|页岩油区
+Natural gas (shale play)|页岩气区
+Filter the map|筛选地图
+Toggle types (Alt-click to show only one). The map dims the terrain and draws each power site as a circle sized by its capacity.|切换类型（Alt+点击只显示一类）。地图会淡化地形，并以按装机容量缩放的圆圈表示每个电源站点。
+Oil|石油
+Natural gas|天然气
+Power plants|电厂
+Hydro|水电
+Wind, solar & batteries|风电、光伏与储能
+Oil & gas plays|油气页岩区
+Minimum size|最小规模
+Any size|不限
+Mines and oil & gas plays are hidden while a minimum is set: they are not measured in MW.|设置最小规模时隐藏矿山和油气区：它们不以兆瓦计量。
+Circle area = capacity|圆面积 = 装机容量
+Every mapped site that passes the filters. Hover to find it on the map; click to fly there.|符合筛选条件的全部已制图站点。悬停可在地图上定位，点击可飞到该处。
+Power by state|各省电源
+Mapped capacity per state, by type. Click a state to filter everything to it; click it again to clear.|各省已制图装机容量（按类型）。点击省份可筛选，再次点击清除。
+What the symbols mean|图标说明
+Each resource type, the threshold a site must pass to be mapped, and where the data comes from.|每类资源、站点制图所需的门槛，以及数据来源。
+Resource types|资源类型
+Minimum power-site capacity in MW|电源站点最小装机（兆瓦）
+Mapped resource sites|已制图资源站点
+Search sites, states, operators|搜索站点、省份
+Mapped power capacity by state|各省已制图装机容量
+Mapped capacity by type|按类型的已制图装机容量
+Read with care|使用须知
+Nuclear power plants in the 2025 China plant dataset, plus those only in WRI's Global Power Plant Database (2021) at least 100 MW. Value is the installed capacity listed; plants and units newer than those sources are missing, so this undercounts China's fleet.|2025 年中国电厂数据集中的核电站，加上仅见于 WRI 全球电厂数据库（2021）且不小于 100 兆瓦的核电站。数值为所列装机容量；比这些数据源更新的电站和机组缺失，因此少于中国实际核电规模。
+Hydropower plants of at least 1,000 MW installed capacity. Value is the whole plant.|装机容量不小于 1,000 兆瓦的水电站。数值为全厂装机。
+Coal plants of at least 2,000 MW installed capacity, the phases of one plant summed. Value is the whole plant.|装机容量不小于 2,000 兆瓦的燃煤电厂（同一电厂各期合计）。数值为全厂装机。
+Gas and oil plants of at least 1,500 MW installed capacity. Value is the whole plant.|装机容量不小于 1,500 兆瓦的燃气（燃油）电厂。数值为全厂装机。
+Wind capacity, shown where a hex totals at least 1,000 MW. Projects are summed per hex, since a large base is filed as many projects. Offshore farms are placed on the nearest coastal hex (up to 3 hexes away). Projects the source places at a shared stand-in point (a province centroid) are left out: about a sixth of the listed wind capacity.|风电装机：一个六边形内合计不少于 1,000 兆瓦时显示。大型基地常分为多个项目登记，因此按六边形汇总。海上风电放在最近的沿海六边形（最远 3 格）。数据源以共用替代点（省份中心）定位的项目未计入，约占所列风电装机的六分之一。
+Utility-scale solar capacity, shown where a hex totals at least 1,000 MW (rooftop solar is not included). Projects are summed per hex, since a large base is filed as many projects.|集中式光伏装机：一个六边形内合计不少于 1,000 兆瓦时显示（不含屋顶光伏）。大型基地常分为多个项目登记，因此按六边形汇总。
+Hexes inside a shale-oil play of EIA/ARI's 2013 world assessment (Songliao, Junggar, Tarim), thinned to about one hex in four. Outlines are prospective geological plays, not production; value is the play's area.|位于 EIA/ARI 2013 年全球页岩资源评估中页岩油区（松辽、准噶尔、塔里木）内的六边形，约每四格取一格。轮廓为远景地质区，并非产量；数值为该区面积。
+Hexes inside a shale-gas play of EIA/ARI's 2013 world assessment (Sichuan, Jianghan, Subei, Tarim), thinned to about one hex in four. Outlines are prospective geological plays, not production; value is the play's area.|位于 EIA/ARI 2013 年全球页岩资源评估中页岩气区（四川、江汉、苏北、塔里木）内的六边形，约每四格取一格。轮廓为远景地质区，并非产量；数值为该区面积。
+Only sites above each type's threshold are mapped (e.g. coal plants of 2,000 MW or more, wind and solar summed per hex at 1,000 MW or more), so totals are|只有高于各类门槛的站点才会制图（如 2,000 兆瓦及以上的燃煤电厂，按六边形合计 1,000 兆瓦及以上的风电、光伏），因此合计
+provincial or national capacity.|代表省级或全国装机。
+Capacity is installed capacity (MW), not how much electricity a site produces: a 1,000 MW solar farm generates far less in a year than a 1,000 MW nuclear plant.|容量为装机容量（兆瓦），不是发电量：1,000 兆瓦光伏电站一年的发电量远少于 1,000 兆瓦核电站。
+The nuclear list combines a 2025 dataset with WRI's 2021 database and still misses newer plants; wind and solar projects the source places at a province centroid are left out.|核电名单合并了 2025 年数据集与 WRI 2021 年数据库，仍缺少较新的电站；数据源以省份中心定位的风电、光伏项目未计入。
+Shale plays are prospective outlines from EIA/ARI's 2013 assessment, sized by area, not production.|页岩区为 EIA/ARI 2013 年评估的远景轮廓，按面积而非产量计量。
+areas not additive|面积不可累加
+Energy & Resources: Minister of Power|能源与资源：能源大臣
+Disasters|灾害
+A recorded event means flooding was reported in the city, not a measure of damage.|有记录的事件表示该城市有内涝报道，并不衡量损失大小。
+Urban flood events in CUFED (compiled from news reports, 2005–2024) that name the city; an event touching several cities counts once in each. Counts follow how often flooding was reported, which also rises with a city's size and press coverage.|CUFED（据新闻报道整理，2005–2024）中提及该城市的城市内涝事件；涉及多个城市的事件在每个城市各计一次。计数反映内涝被报道的频率，也会随城市规模和媒体关注度上升。
+Rain floods|降雨内涝
+Storm surges|风暴潮
+Snowmelt floods|融雪洪水
+Compound floods|复合型洪涝
+By province|按省份
+Disasters by province|各省灾害
+Search provinces|搜索省份
+Urban flood events|城市内涝事件
+Flood events|内涝事件
+Major floods|重大洪涝
+Its share of the cost|本省损失
+Urban flood events recorded in the province's cities (CUFED)|本省城市有记录的城市内涝事件（CUFED）
+Flood disasters in CFDID (1994–2023) with direct losses of at least ¥10 亿 at 2023 prices (CFDID's own CPI adjustment), from the China Water Resources Yearbook, the Yearbook of Meteorological Disasters in China and the national Top Ten Natural Disasters. A province counts every such event that touched it; its cost is the part CFDID reports for that province alone, so province costs do not add up to the national total.|CFDID（1994–2023）中按 2023 年价格计算（CFDID 自身的 CPI 折算）直接经济损失不少于 10 亿元的洪涝灾害，来源为《中国水利年鉴》《中国气象灾害年鉴》和全国十大自然灾害。省份统计每一次波及本省的事件；损失为 CFDID 单列给该省的部分，因此各省损失相加不等于全国合计。
+Cities with the most recorded floods|内涝记录最多的城市
+Cities by recorded flood events|各城市内涝事件
+Events|事件
+Last|最近
+Recent events|近期事件
+Date|日期
+What|事件
+Prefecture-level cities the event names|事件涉及的地级城市
+Events per year|每年事件数
+The costliest|损失最大的事件
+Rainstorm flood|暴雨洪涝
+Typhoon|台风
+Snowmelt flood|融雪洪水
+Ice-jam flood|凌汛
+Dam-break flood|溃坝洪水
+Domestic trade in goods|国内货物贸易
+Values are estimates from an input-output model (CEADs 2020), in current yuan: what each province's goods sectors sell to other provinces, not freight that was weighed. Exports abroad are counted separately.|数值为投入产出模型（CEADs 2020）的估算，按当年价人民币计：各省货物部门卖给其他省份的价值，而不是实际称重的货运量。出口单独计算。
+Trade routes|贸易路线
+The 40 largest flows of goods between provinces in CEADs' 2020 multi-regional input-output table: what the agriculture, mining and manufacturing sectors of one province sell to firms, households, government and investment in another. Both directions are summed; trade inside a province is left out, as are pairs whose anchor cities are less than 250 km apart. Values are model estimates in current yuan; the table gives no tonnage or transport mode.|CEADs 2020 年多区域投入产出表中省际货物流量最大的 40 对：一个省的农业、采矿业和制造业卖给另一省企业、居民、政府和投资的价值。双向合计；省内贸易以及代表城市相距不足 250 公里的省份对不计入。数值为当年价人民币的模型估算；该表不提供吨数和运输方式。
+Not split by mode|未分运输方式
+The table says which province sells to which, not how the goods travel or between which cities: the line between the two provinces' largest cities is a drawing aid.|该表只说明哪个省卖给哪个省，不说明货物如何运输或在哪些城市之间流动：两省最大城市之间的连线只是示意。
+Line width follows value; colour, the main mode (pipeline dashed).|线宽表示价值；颜色表示主要运输方式（管道为虚线）。
+Trade zones|贸易区
+Each province-level region is one zone. Value of goods it sells to or buys from other provinces, what stays inside it, and its exports abroad. Hover to outline its cities; click to see its routes and partners.|每个省级行政区为一个贸易区。显示其向其他省份销售或购买的货物价值、省内流转价值及出口额。悬停可勾勒其城市，点击可查看其路线和贸易伙伴。
+Zone|贸易区
+Within|区内
+To & from other zones|与其他区往来
+To & from zones|区际往来
+Goods sold inside the zone|区内销售的货物
+Exports|出口
+Exports abroad|出口
+Search zones|搜索贸易区
+Top partners|主要贸易伙伴
+Largest freight routes|最大的贸易路线
+Farm products|农产品
+Coal|煤炭
+Oil and gas|石油和天然气
+Metal ores|金属矿
+Other minerals|其他矿产
+Food and tobacco|食品和烟草
+Textiles|纺织品
+Clothing and leather|服装和皮革
+Wood and furniture|木材和家具
+Paper and printing|造纸和印刷
+Refined fuels|成品油和焦炭
+Chemicals|化学产品
+Building materials|建材
+Metals|金属冶炼
+Metal products|金属制品
+General machinery|通用设备
+Special machinery|专用设备
+Transport equipment|交通运输设备
+Electrical equipment|电气设备
+Electronics|电子设备
+Instruments|仪器仪表
+Other manufactures|其他制造品
+Scrap and waste|废品废料
+Machinery repair|机械修理
+National trunk expressway|国家高速主线
+National connector expressway|国家高速联络线
+OpenStreetMap expressways shown as 25 km radius hex links. Class 0: national trunk expressways G1-G99. Class 1: national connector routes (four-digit G numbers). Provincial S routes and unnumbered pieces are left off.|高速公路走向来自 OpenStreetMap，以半径 25 公里的六边形连线显示。粗线为国家高速主线 G1–G99，细线为国家高速联络线（四位数 G 编号）。省级 S 高速和无编号路段未显示。
+The 40 largest flows of goods between provinces (CEADs 2020 input-output estimates)|省际货物流量最大的 40 对（CEADs 2020 投入产出估算）
+Mined minerals|矿产
 `;
 
 export const chinese = new Map(entries.trim().split("\n").map((line) => line.split("|")));
@@ -509,6 +647,22 @@ const inlinePattern = new RegExp(`(?<![A-Za-z0-9_])(?:${inline.map(escape).join(
 export const phrases = (text) => text.replace(inlinePattern, (word) => chinese.get(word) || extra.get(word) || word);
 
 export const patterns = [
+  [/^(\d[\d,]*) sites$/, "$1 处"],
+  [/^(\d[\d,]*) mapped · areas not additive · measured in km² play area$/, "已制图 $1 处 · 面积不可累加 · 单位：页岩区面积（平方公里）"],
+  [/^(\d[\d,]*) mapped · (.+) · measured in (.+)$/, "已制图 $1 处 · $2 · 单位：$3"],
+  [/^No mapped power site: (.+)\.$/, "无已制图电源站点：$1。"],
+  [/^(\d[\d,]*) urban flood events recorded since (\d{4}), by type$/, "$2 年以来有记录的城市内涝事件 $1 起（按类型）"],
+  [/^Recorded in the last (\d+) months of the data \(to (.+)\)$/, "数据期末 $1 个月内的记录（截至 $2）"],
+  [/^Major flood disasters per year, (.+) \((.+)\)$/, "每年重大洪涝灾害，$1（$2）"],
+  [/^Major flood disasters that touched the province, (.+)$/, "$1 年波及本省的重大洪涝灾害"],
+  [/^The province's reported share of those events' losses \((.+)\)$/, "这些事件中单列给本省的损失（$1）"],
+  [/^(\d{4}): (\d+) events, (.+)$/, "$1 年：$2 起，$3"],
+  [/^(.+) · (\d[\d,]*) deaths$/, "$1 · 死亡失踪 $2 人"],
+  [/^Not split by mode · (.+)$/, "未分运输方式 · $1"],
+  [/^How the (\d+) routes' freight moves \(by value\)$/, "$1 条路线的货物构成（按价值）"],
+  [/^(Values are estimates from an input-output model .+ separately\.) Exports of goods: (.+)\.$/, "数值为投入产出模型（CEADs 2020）的估算，按当年价人民币计：各省货物部门卖给其他省份的价值，而不是实际称重的货运量。出口单独计算。货物出口：$2。"],
+  [/^(.+) of goods a year \((.+) estimate\)$/, "每年货物 $1（$2 估算）"],
+  [/^Cities with a recorded (.+) event$/, "有$1记录的城市"],
   [/^Turn (\d+) · China · same-year statistics$/, "$1 年 · 同年统计"],
   [/^Turn$/, "统计年份"], [/^Turn (\d+)$/, "$1 年"],
   [/^· China · same-year statistics$/, "· 中国同年统计"],

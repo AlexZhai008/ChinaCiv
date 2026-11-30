@@ -179,11 +179,11 @@ export function mount(ctx) {
       <p>${esc(ty.description)}</p><span class="src">Source: ${esc(src ? `${src.title} (${src.vintage || src.publisher})` : ty.source)}</span></div></div>`;
   }).join("")}`).join("");
 
-  el.insertAdjacentHTML("beforeend", sourcesHtml(data, ["eia_860m", "eia_coal", "msha_mines", "eia_shale_plays"], [
-    "Only sites above each type's threshold are mapped (e.g. gas plants of 1,500 MW or more, wind clustered per hex at 500 MW or more), so totals are <b>not</b> state or national capacity.",
-    "Capacity is nameplate-style net summer capacity (MW), not how much electricity a site produces: a 1,000 MW solar farm generates far less in a year than a 1,000 MW nuclear plant.",
-    "Mines are sized by employees (MSHA) or coal output (EIA); oil and gas plays by area. These units cannot be added to MW.",
-    "A site counts in the state its operator files it under; a few border sites sit in a hex another state owns.",
+  el.insertAdjacentHTML("beforeend", sourcesHtml(data, ["cn_power_plants", "cn_gppd_nuclear", "cn_shale_plays"], [
+    "Only sites above each type's threshold are mapped (e.g. coal plants of 2,000 MW or more, wind and solar summed per hex at 1,000 MW or more), so totals are <b>not</b> provincial or national capacity.",
+    "Capacity is installed capacity (MW), not how much electricity a site produces: a 1,000 MW solar farm generates far less in a year than a 1,000 MW nuclear plant.",
+    "The nuclear list combines a 2025 dataset with WRI's 2021 database and still misses newer plants; wind and solar projects the source places at a province centroid are left out.",
+    "Shale plays are prospective outlines from EIA/ARI's 2013 assessment, sized by area, not production.",
   ]));
 
   // --- map ------------------------------------------------------------------------------------------------------
