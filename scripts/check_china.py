@@ -1,5 +1,6 @@
 """Check the Chinese browser data and spatial references."""
 import json
+import math
 from pathlib import Path
 
 from pipeline.core.hexgrid import HexGrid
@@ -10,6 +11,25 @@ DATA = Path(__file__).resolve().parents[1] / "web" / "data"
 
 def load(name):
     return json.loads((DATA / f"{name}.json").read_bytes())
+
+
+def component_sizes(links):
+    graph = {}
+    for a, b, *_ in links:
+        graph.setdefault(a, set()).add(b)
+        graph.setdefault(b, set()).add(a)
+    unseen = set(graph)
+    sizes = []
+    while unseen:
+        pending = [unseen.pop()]
+        size = 0
+        while pending:
+            adjacent = graph[pending.pop()] & unseen
+            pending.extend(adjacent)
+            unseen.difference_update(adjacent)
+            size += 1
+        sizes.append(size)
+    return sizes
 
 
 def main():
@@ -25,8 +45,16 @@ def main():
     assert [s["fips"] for s in provinces] == [s["fips"] for s in world["states"]]
     sources = {s["id"] for s in load("sources")}
     for city in cities:
-        assert city["cell"] in city["footprint"] and all(0 <= c < grid.size for c in city["footprint"])
+        assert all(0 <= c < grid.size for c in city["footprint"])
         assert all(world["owner"][c] >= 0 for c in city["footprint"])
+        position = city["position"]
+        assert position["source"] in sources and position["datum"] == "GCJ-02"
+        assert 70 < position["lon"] < 140 and 15 < position["lat"] < 55
+        cell = city["cell"]
+        if cell is not None:
+            assert cell in city["footprint"]
+            assert math.dist((city["x"], city["y"]), grid.center(*grid.col_row(cell))) <= 2.5 * grid.radius + 0.01
+    assert next(c for c in cities if c["id"] == "460300")["cell"] is None
     for record in [*cities, *provinces, load("nation")["nation"]]:
         if record["gdp"] is not None:
             assert record["gdp"] > 0 and record["gdp_year"] == 2024 == record["metric_meta"]["gdp"]["year"]
@@ -44,10 +72,21 @@ def main():
     infrastructure = load("infrastructure")
     for key in ("roads", "rail"):
         assert all(a < b and b in grid.neighbours(a) for a, b, *_ in infrastructure[key]), key
+        assert all(-2 not in (world["owner"][a], world["owner"][b]) and max(world["owner"][a], world["owner"][b]) >= 0
+                   for a, b, *_ in infrastructure[key]), key
+    for links, minimum in ((infrastructure["roads"], 0.90), ([r for r in infrastructure["rail"] if r[2] == 0], 0.85)):
+        sizes = component_sizes(links)
+        assert sizes and max(sizes) / sum(sizes) >= minimum, sizes
     resources = load("resources") or {}
     for resource in resources.get("types", []):
         assert resource["category"] in ("energy", "mineral"), resource["id"]
-    for sites in (resources.get("items", []), load("wonders")["wonders"], infrastructure["airports"], infrastructure["ports"]):
+    placed_ports = []
+    for port in infrastructure["ports"]:
+        if port["coordinate_source"] == "poi_datav_lookup":
+            assert port["cell"] is port["x"] is port["y"] is None and port["source"] in sources
+        else:
+            placed_ports.append(port)
+    for sites in (resources.get("items", []), load("wonders")["wonders"], infrastructure["airports"], placed_ports):
         assert all(0 <= item["cell"] < grid.size and item["source"] in sources for item in sites)
     census = load("citizens")
     for data in [census["national"], *census["cities"].values()]:

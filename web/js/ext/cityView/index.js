@@ -50,6 +50,7 @@ export async function install(app) {
 
   // --- the quick panel: keep it, add an "Open City View" button -------------------------------------------------
   function addOpenButton(city) {
+    if (city.cell == null) return;
     const panel = app.panels.element;
     const head = panel?.querySelector(".cp-head");
     if (!head || head.querySelector(".cv-open")) return;
@@ -77,9 +78,12 @@ export async function install(app) {
   app.panels.city = (city, ctx) => {
     lastCtx = ctx;
     if (app.mode === MODE) {
-      app.panels.close(); // the City View replaces the quick panel while it is open
-      show(city);
-      return;
+      if (city.cell != null) {
+        app.panels.close(); // the City View replaces the quick panel while it is open
+        show(city);
+        return;
+      }
+      leave(false);
     }
     origCityPanel(city, ctx);
     addOpenButton(city);
@@ -96,7 +100,7 @@ export async function install(app) {
 
   // opts.section (citizens, districts, economy, workforce, resources, compare) scrolls the dock to that section.
   function openCityView(city, opts = {}) {
-    if (!city) return;
+    if (city?.cell == null) return;
     cv.section = opts.section || null;
     if (app.mode === MODE) app.selectCity(city, { fly: false });
     else app.setMode(MODE, { id: city.id });
@@ -309,7 +313,7 @@ export async function install(app) {
   app.registerMode(MODE, {
     enter(p) {
       const city = (p?.id && app.cityById.get(String(p.id))) || app.state.selectedCity;
-      if (!city) {
+      if (city?.cell == null) {
         queueMicrotask(() => app.mode === MODE && app.setMode(null));
         return;
       }
@@ -425,7 +429,7 @@ export async function install(app) {
     set(v) {
       if (v === "city") {
         const city = app.state.selectedCity;
-        if (!city) return;
+        if (city?.cell == null) return;
         if (app.mode !== MODE) app.setMode(MODE, { id: city.id });
         else if (cv.city !== city) show(city);
       } else if (app.mode === MODE) {

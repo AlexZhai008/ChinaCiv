@@ -47,13 +47,29 @@ try {
   assert.equal(await page.locator("#btn-res").isHidden(), true);
   const [transport, landmarks] = await page.evaluate(() =>
     Promise.all([window.__app.loadData("infrastructure"), window.__app.loadData("wonders")]));
-  assert.ok(transport.roads.length && transport.rail.length && transport.ports.length && transport.airports.length);
+  assert.ok(transport.roads.length > 4000 && transport.rail.length && transport.ports.length && transport.airports.length);
+  assert.ok(transport.ports.some((port) => port.coordinate_source === "poi_datav_lookup" && port.cell === null));
   assert.ok(landmarks.wonders.every((wonder) => wonder.kind === "landmark"));
   if (process.env.CHINACIV_SCREENSHOT) {
+    await page.evaluate(() => {
+      const app = window.__app;
+      const cities = ["610100", "130100"].map((id) => app.cityById.get(id));
+      const x = (cities[0].x + cities[1].x) / 2;
+      const y = (cities[0].y + cities[1].y) / 2;
+      app.cam.flyTo(x, y, app.cam.fitScale * 4, 0);
+      app.requestDraw();
+    });
+    await page.waitForFunction(() => window.__app.cam.scale > window.__app.cam.fitScale * 3);
     await page.screenshot({ path: process.env.CHINACIV_SCREENSHOT, animations: "disabled" });
   }
 
   const search = page.locator("#search-input");
+  await search.fill("三沙");
+  await page.getByRole("option").filter({ hasText: "三沙市" }).first().click();
+  await page.waitForFunction(() => window.__app.state.selectedCity?.id === "460300");
+  assert.equal(await page.evaluate(() => window.__app.state.selectedCity.cell), null);
+  await page.locator("#city-panel").getByText("This reference point has no nearby land hex at the map resolution.").waitFor();
+  assert.equal(await page.locator("#city-panel .cv-open").count(), 0);
   await search.fill("北京");
   await page.getByRole("option").filter({ hasText: "北京", hasNotText: "Province-level region" }).first().click();
   await page.waitForFunction(() => window.__app.state.selectedCity?.id === "110000");

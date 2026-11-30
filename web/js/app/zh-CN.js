@@ -303,9 +303,13 @@ Cargo (tonnes)|货物（吨）
 Containers (TEU)|集装箱（标准箱）
 Passengers|旅客
 Passenger throughput|旅客吞吐量
-Mapped OSM expressways snapped to hex links.|依据 OpenStreetMap 高速公路数据，转换为六边形网格连线。
-Mapped OSM high-speed and conventional rail snapped to hex links.|依据 OpenStreetMap 高铁与普铁数据，转换为六边形网格连线。
-MOT cargo throughput in metric tonnes. Some coordinates use the city centre.|交通运输部货物吞吐量，单位为吨。部分位置采用城市中心点。
+OpenStreetMap expressway geometry shown as 25 km radius hex links.|高速公路走向来自 OpenStreetMap，以半径 25 公里的六边形连线显示。
+OpenStreetMap mapped high-speed and conventional main lines shown as hex links.|高铁和普铁干线来自 OpenStreetMap，以六边形连线显示。
+MOT cargo throughput in metric tonnes. Ports with only a city-centre estimate appear in the table only.|货物吞吐量由交通运输部发布，单位为吨。仅有所在城市中心估计坐标的港口只列在表格中。
+Map location|地图位置
+Administrative reference point|行政区参考点
+This reference point has no nearby land hex at the map resolution.|在当前地图分辨率下，参考点附近没有可用的陆地六边形。
+The map marker is placed at the centre of a hex.|地图标记绘在六边形中心。
 CAAC passenger throughput includes arrivals and departures.|中国民航局旅客吞吐量，含进港和出港旅客。
 Wonders|奇观
 Each chosen by a published rule|按公开规则选入

@@ -22,6 +22,12 @@ export function openCityPanel(city, ctx) {
 
   const growth = growthSpan(city, n);
   const citations = metricSources(city, ctx.sources);
+  const position = city.position;
+  const location = position && { title: "Map location", html: `
+    <div>Administrative reference point</div>
+    <div>${position.lat.toFixed(4)}° N, ${position.lon.toFixed(4)}° E (${esc(position.datum)})</div>
+    <div><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">DataV GeoAtlas</a></div>
+    <div>${city.cell == null ? "This reference point has no nearby land hex at the map resolution." : "The map marker is placed at the centre of a hex."}</div>` };
 
   showPanel({
     kind: "city",
@@ -34,6 +40,7 @@ export function openCityPanel(city, ctx) {
       { title: "Yields", html: `<div class="yield-grid">${yieldGrid(nation, city.yields)}</div>` },
       { title: "Amenities &amp; Housing", html: amenities(city, n) + gdpRow(city) },
       city.jobs && Object.values(city.jobs).some(Number.isFinite) && { title: "Workforce by industry", html: industries(city, nation) },
+      location,
       citations && { title: "Statistical sources", html: citations },
     ],
     foot: "Figures are shown where reported.",

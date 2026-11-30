@@ -115,18 +115,21 @@ def build(data, destination, index_path, supplemental):
             region_footprint[county_ids[c]].append(cell)
     owned = [cell for cell, s in enumerate(owner) if s >= 0]
 
-    def location(lon, lat, city=None, province=None):
+    def location(lon, lat, city=None, province=None, *, retain_unmapped=False):
         x, y = projection.forward(lon, lat)
         cell = grid.cell_at(x, y)
         candidates = region_footprint.get(city) or region_owner.get(province)
         if candidates and cell not in candidates:
             cell = min(candidates, key=lambda c: (xy[c][0] - x) ** 2 + (xy[c][1] - y) ** 2)
-        if cell < 0 or owner[cell] < 0:
+        fallback = cell < 0 or owner[cell] < 0
+        if fallback:
             # Sub-grid territories can use the nearest land tile as a banner
             # anchor without assigning the other territory's cells their data.
             cell = min(owned, key=lambda c: (xy[c][0] - x) ** 2 + (xy[c][1] - y) ** 2)
-            if math.dist(xy[cell], (x, y)) > grid.radius * 2.5:
+        if (retain_unmapped or fallback) and math.dist(xy[cell], (x, y)) > grid.radius * 2.5:
+            if not retain_unmapped:
                 return None
+            cell = None
         return dict(x=round(x, 2), y=round(y, 2), cell=cell)
 
     points = defaultdict(list)
@@ -140,7 +143,10 @@ def build(data, destination, index_path, supplemental):
             city, province = str(p.get("city_adcode")), str(p.get("province_adcode"))
             if province not in state_ids or feature["geometry"]["type"] != "Point":
                 continue
-            loc = location(*feature["geometry"]["coordinates"], city, province)
+            if category == "port" and p.get("s_coord") == "poi_datav_lookup":
+                loc = dict(x=None, y=None, cell=None)
+            else:
+                loc = location(*feature["geometry"]["coordinates"], city, province)
             if not loc:
                 continue
             item = dict(id=p["id"], name=p["name"], **loc, cbsa=city if city in county_ids else None,
@@ -171,9 +177,11 @@ def build(data, destination, index_path, supplemental):
         code, province = str(p["adcode"]), str(p["province_adcode"])
         if code not in county_ids or province not in state_ids or not p.get("center"):
             continue
-        loc = location(*p["center"], code, province)
-        if not loc:
-            continue
+        lon, lat = p["center"]
+        loc = location(lon, lat, code, province, retain_unmapped=True)
+        footprint = set(region_footprint[code])
+        if loc["cell"] is not None:
+            footprint.add(loc["cell"])
         data_row = dict(raw_cities.get(code, {}).get("m", {}))
         if code == province and code in ("110000", "120000", "310000", "500000"):
             data_row.update(sector_observations(code))
@@ -182,7 +190,8 @@ def build(data, destination, index_path, supplemental):
         city = stat_record(stats[code], city_counts[code])
         city.update(id=code, name=p["name"], full=p["name"], states=[state_ids[province]["abbr"]], metro=True,
                     kind=p.get("level"), capital=code == "110000", **loc,
-                    counties=[code], footprint=sorted({*region_footprint[code], loc["cell"]}))
+                    position=dict(lon=lon, lat=lat, datum="GCJ-02", source="datav_geoatlas"),
+                    counties=[code], footprint=sorted(footprint))
         cities.append(city)
     cities.sort(key=lambda item: (item["population"] or 0, item["gdp"] or 0), reverse=True)
     add_ranks(cities)
@@ -368,10 +377,14 @@ def build_transport(geodata, projection, grid, owner, points):
                 label = p.get("ref") or p.get("name")
                 for line in lines:
                     xy = [projection.forward(*point[:2]) for point in line]
-                    for run in sample_cells(grid, xy, lambda x, y: (c := grid.cell_at(x, y)) >= 0 and owner[c] >= 0):
+                    # Like USACIV, derive links from the whole line before filtering
+                    # foreign and water-only edges. A coastal land link may cross water.
+                    for run in sample_cells(grid, xy):
                         for a, b in links_of(grid, run):
+                            if owner[a] == -2 or owner[b] == -2 or (owner[a] < 0 and owner[b] < 0):
+                                continue
                             edges.setdefault((a, b), [a, b, tier, label] if road else [a, b, tier])
-        return list(edges.values())
+        return [edges[key] for key in sorted(edges)]
 
     airports = [dict(item, hub=None, city=p.get("caac_name"), enplanements=p.get("pax"),
                      enplanements_prev=p.get("pax_prev"), cargo_tonnes=p.get("cargo"), cargo_lbs=None,
@@ -384,13 +397,13 @@ def build_transport(geodata, projection, grid, owner, points):
     return dict(version=1, vintage={"roads": "OpenStreetMap snapshot", "rail": "OpenStreetMap snapshot",
                                     "ports": "MOT 2025", "airports": "CAAC 2025"},
                 sources=["poi_osm_motorway", "poi_osm_rail", "poi_mot_ports", "poi_caac_airports", "poi_ourairports"],
-                rules={"roads": "Mapped OSM expressways snapped to hex links.",
-                       "rail": "Mapped OSM high-speed and conventional rail snapped to hex links.",
-                       "ports": "MOT cargo throughput in metric tonnes. Some coordinates use the city centre.",
+                rules={"roads": "OpenStreetMap expressway geometry shown as 25 km radius hex links.",
+                       "rail": "OpenStreetMap mapped high-speed and conventional main lines shown as hex links.",
+                       "ports": "MOT cargo throughput in metric tonnes. Ports with only a city-centre estimate appear in the table only.",
                        "airports": "CAAC passenger throughput includes arrivals and departures."},
                 road_classes=[dict(id="interstate", name="Expressway")], hubs={},
                 rail_tiers=[dict(id="main", name="High-speed rail"), dict(id="secondary", name="Conventional rail")],
-                roads=network(["motorways-lod0"], road=True), rail=network(["hsr_lines-lod0", "rail_lines"]),
+                roads=network(["motorways"], road=True), rail=network(["hsr_lines", "rail_lines"]),
                 airports=airports, ports=ports)
 
 
