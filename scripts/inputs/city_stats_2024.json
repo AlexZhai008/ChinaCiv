@@ -1,0 +1,5171 @@
+{
+ "note": "2024 values for units missing from the iamchina snapshot; 'ref' names the table or bulletin in 'sources'. pop: 万人; gdp and sectors: 亿元, current prices.",
+ "sources": {
+  "henan_gdp.xls": {
+   "title": "河南统计年鉴2025 表2-10 各市生产总值(2024年)",
+   "publisher": "河南省统计局",
+   "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0210.xls",
+   "sha256": "fe27a7eef625128a718b00129ba3fefe2954235fe5ae1709a01bc8ee040790fe"
+  },
+  "henan_pop.xls": {
+   "title": "河南统计年鉴2025 表3-3 各市常住人口数",
+   "publisher": "河南省统计局",
+   "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0303.xls",
+   "sha256": "e4c5db709253e040c267b173add16c234b27eb3b9ca6874152f056b7ab50abdf"
+  },
+  "yunnan_2025.zip": {
+   "title": "2025云南统计年鉴 表2-6 各州市生产总值（2024年）、表15-2 各州市人口数及构成（2024年）",
+   "publisher": "云南省统计局",
+   "url": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/tjnj/202605/P020260723540390408353.zip",
+   "sha256": "ba620e59757e7114a3515b13c0536cd7a47783b0dce519d6e9969a8a2ea47bbb"
+  },
+  "guizhou_25-01-1.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-1.xls",
+   "sha256": "bbe06215f0e8252492918db012e585b250b517dada14e8874e3fa9b5618fc741"
+  },
+  "guizhou_25-01-2.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-2.xls",
+   "sha256": "f6be326f66cf3e9e497c99d5261c4b2406801b9ba6118a57ef09f7d0b1d371d7"
+  },
+  "guizhou_25-01-3.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-3.xls",
+   "sha256": "1f676c349f8f92721708ed54191ed2688d11b2cb115f8cd9c46e06b98a611ac4"
+  },
+  "guizhou_25-01-4.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-4.xls",
+   "sha256": "51dd09f0122fd4c20b79d3ba0521788c917a7a21b87b7599022949904fc24d98"
+  },
+  "guizhou_25-01-5.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-5.xls",
+   "sha256": "a6bf54ec8fbda4ebb0d37316a957bb4d0fba58d81593c5903c5bf983ba0e8909"
+  },
+  "guizhou_25-01-6.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-6.xls",
+   "sha256": "06ea97db564e6a2089a5ddceaf533254f85585ea6cec67c96442cbd93f17177c"
+  },
+  "guizhou_25-01-7.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-7.xls",
+   "sha256": "043ce74a4d31e0fce549aec4d06e1fbc607c5a904d9121a3a401d6fa2d00301d"
+  },
+  "guizhou_25-01-8.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-8.xls",
+   "sha256": "a9f817dc2438d19c09b839854448e33dafa15d30170021dfd75b1c303b8870fc"
+  },
+  "guizhou_25-01-9.xls": {
+   "title": "贵州统计年鉴2025 表25-1 各市(州)地区生产总值及增速",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-01-9.xls",
+   "sha256": "a91c33b2bd65fadb514e10df074f797d6b6d06f368af9c2c6a25c96a426766cb"
+  },
+  "guizhou_25-02.xls": {
+   "title": "贵州统计年鉴2025 表25-2 各市(州)年末常住人口",
+   "publisher": "贵州省统计局",
+   "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-02.xls",
+   "sha256": "182aa06b2281200cba0f7803e1e218712e7d9e1e7256841c374052a134f64d36"
+  },
+  "nmg_19-02.xls": {
+   "title": "内蒙古统计年鉴2025 表19-2 各盟市年末常住人口(2024年)",
+   "publisher": "内蒙古自治区统计局",
+   "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/19-02.xls",
+   "sha256": "3b5df06ddc48dc7b7699daaa4f71bb08706263f33fa29bf61835c41bfab56499"
+  },
+  "nmg_19-03.xls": {
+   "title": "内蒙古统计年鉴2025 表19-3 各盟市生产总值(2024年)",
+   "publisher": "内蒙古自治区统计局",
+   "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/19-03.xls",
+   "sha256": "53e7db494c7ea29bc66399d0ea9923a1dd52c700671d8e403284242337853dab"
+  },
+  "jiangsu_0209.htm": {
+   "title": "江苏统计年鉴2025 表2-9 分市地区生产总值",
+   "publisher": "江苏省统计局",
+   "url": "https://tj.jiangsu.gov.cn/2025/nj02/nj0209.htm",
+   "sha256": "73a9a1bbb4225f4a31bee7b32e751b699733016f1dc6f02204eb03e488274c10"
+  },
+  "hlj_0309.xls": {
+   "title": "黑龙江统计年鉴2025 表3-9 分地区三次产业增加值(2024年)",
+   "publisher": "黑龙江省统计局",
+   "url": "https://tjj.hlj.gov.cn/tjjnianjian/2025/zk/html/03-09.xls",
+   "sha256": "5e3b6f4e25ebbc17e9e41c3bc3c5bd32b025d4f49041b19a1f58e85c4ed361fc"
+  },
+  "anhui_2-9.html": {
+   "title": "安徽统计年鉴2025 表2—9",
+   "publisher": "安徽省统计局",
+   "url": "https://tjj.ah.gov.cn/oldfiles/tjj/tjjweb/tjnj/2025/statics/2-9.html",
+   "sha256": "466c968966fcd67261cd284ccf2689eaa96e7c842e192efd02fb6df432109b57"
+  },
+  "anhui_2-11.html": {
+   "title": "安徽统计年鉴2025 表2—11",
+   "publisher": "安徽省统计局",
+   "url": "https://tjj.ah.gov.cn/oldfiles/tjj/tjjweb/tjnj/2025/statics/2-11.html",
+   "sha256": "2db44d09acfdf7e654ea9445f786092984e41a47b2ce4b9f4c624ce07e5a07ac"
+  },
+  "anhui_2-13.html": {
+   "title": "安徽统计年鉴2025 表2—13",
+   "publisher": "安徽省统计局",
+   "url": "https://tjj.ah.gov.cn/oldfiles/tjj/tjjweb/tjnj/2025/statics/2-13.html",
+   "sha256": "ec2b3aa66a98b3ce7c4f55f7a6a91536d12cb1918c6b56c0b1cc4345b2ca4def"
+  },
+  "anhui_2-15.html": {
+   "title": "安徽统计年鉴2025 表2—15",
+   "publisher": "安徽省统计局",
+   "url": "https://tjj.ah.gov.cn/oldfiles/tjj/tjjweb/tjnj/2025/statics/2-15.html",
+   "sha256": "b7dba917abd3a99428f7c21231a8bd1ffc485d8b403b2432857dc1d17ca2b859"
+  },
+  "nx_nj2025_0305": {
+   "title": "宁夏统计年鉴2025 表3-5 各市、县(区)生产总值",
+   "publisher": "宁夏回族自治区统计局",
+   "url": "https://data.tj.nx.gov.cn/files_nx_pub/html/tjnj/2025/zk/html/03-05.jpg",
+   "sha256": "c0edc099345027e950096ca0d88b04c61c7c018ec61141b32e29245f1598b49d",
+   "note": "表注：2024年初步核算数"
+  },
+  "nx_nj2025_0406": {
+   "title": "宁夏统计年鉴2025 表4-6 各市县人口总数",
+   "publisher": "宁夏回族自治区统计局",
+   "url": "https://data.tj.nx.gov.cn/files_nx_pub/html/tjnj/2025/zk/html/04-06.jpg",
+   "sha256": "29e003f83d7e1ad0dcafef2757e6c31e9c4d4f590163c8ba091e8853bb9bf591",
+   "note": "单位：人"
+  },
+  "zj_lishui_2025": {
+   "title": "数据丽水2025：全省各市主要经济指标（一）（二）",
+   "publisher": "丽水市统计局、国家统计局丽水调查队",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3699/site/attach/0/c54cdc90f7c64c899e4dea408a03f102.pdf",
+   "sha256": "ba303adb7f289aee6257bfa3db964dc5de2a408f2d35e9e0079babe32bf7f233",
+   "note": "第50–51页，2024年"
+  },
+  "ln_pop_2024": {
+   "title": "2024年我省各县区常住人口情况",
+   "publisher": "辽宁省统计局（辽宁省人民政府网转载）",
+   "url": "https://www.ln.gov.cn/web/fileDir/resource/cms/2025/05/2025052716311729704.png",
+   "sha256": "f1f6ad3b2720f9d98996f00cd11b9626485e9e470dca599e267395e59e134b0b",
+   "note": "页面：https://www.ln.gov.cn/web/zfsj/sjfb/2025052716311943508/index.shtml；单位：万人"
+  },
+  "gs_zhangye_nj2024": {
+   "title": "2024年张掖市统计年鉴 附录：2024年全省及各市州主要经济指标（一）（二）（六）",
+   "publisher": "张掖市统计局",
+   "url": "https://www.zhangye.gov.cn/sjfb/xbtjnj/202512/P020251201576968180255.pdf",
+   "sha256": "3ee7070679408cb2a23c23a7d3c7215f50ed36b234b3f22d8ead07d560243ed4",
+   "note": "第310–311、315页"
+  },
+  "bulletin_540200": {
+   "title": "2024年日喀则市国民经济和社会发展统计公报",
+   "publisher": "日喀则市统计局",
+   "url": "http://www.rikaze.gov.cn/content/clientDf.do?id=331110",
+   "sha256": "3b7ec1a212f44003360cfd0c2a28a2a664925d25d6d9c44a481ffe96412e77c2",
+   "note": null
+  },
+  "bulletin_540500": {
+   "title": "山南市2024年国民经济和社会发展统计公报",
+   "publisher": "山南市统计局",
+   "url": "https://tjj.shannan.gov.cn/tjxx_3248/tjgb/202507/P020250710570206905787.wps",
+   "sha256": "77469d08e379a76a85a85672a59525402c1bf6c169338cdb2a943a18ed6cf3d4",
+   "note": null
+  },
+  "bulletin_540300": {
+   "title": "2024年昌都市国民经济和社会发展统计公报",
+   "publisher": "昌都市统计局",
+   "url": "https://tjj.changdu.gov.cn/cdstjj/c102498/202510/f9856a3a25e040769f4ea50cf0736f3b/files/2a0d635836d14da9801de2ea591a8b5b.docx",
+   "sha256": "4f1d19d88f6fc090b389b09b2e5f85e25625e6a33735bbf458ca26aba11f011b",
+   "note": null
+  },
+  "bulletin_540100": {
+   "title": "2024年拉萨市国民经济和社会发展统计公报",
+   "publisher": "拉萨市统计局",
+   "url": "https://tjj.lasa.gov.cn/tjj/tjgb/202504/7a535618dbfa409fb68c93867d13a334.shtml",
+   "sha256": "3305004884b03e5719682002c4353f3588a9dc4fc0a05fc1417121790c13e6b7",
+   "note": null
+  },
+  "bulletin_540400": {
+   "title": "2024年林芝市国民经济和社会发展统计公报",
+   "publisher": "林芝市统计局",
+   "url": "https://tjj.linzhi.gov.cn/tjj/c103535/202507/bc42d02a4cca430cb2a73c445b4fc9a5.shtml",
+   "sha256": "5af797a90177aa9c8ac79521069c91d9906ec41c9117ac54e331c683ec01806f",
+   "note": null
+  },
+  "bulletin_542500": {
+   "title": "新时代党的治藏方略在阿里地区的成功实践（自治区政府新闻发布会）",
+   "publisher": "西藏自治区人民政府",
+   "url": "https://www.xizang.gov.cn/zwgk/xxfb/xwfbh/202508/t20250818_495590.html",
+   "sha256": "a6ac35e28b13ea2268dda2ce150176827ed0687e0f2d0ee2a34a089221e64d93",
+   "note": null
+  },
+  "bulletin_652700": {
+   "title": "博尔塔拉蒙古自治州2024年国民经济和社会发展统计公报",
+   "publisher": "博尔塔拉蒙古自治州人民政府",
+   "url": "https://www.xjboz.gov.cn/xjboz/c125800/202503/70f41a5005de4e7e82c3cd1a8068d190.shtml",
+   "sha256": "25aac96dc691fb6f00fe5dccb81caa1e7a8132952834538e39e422a37637f267",
+   "note": null
+  },
+  "bulletin_650100": {
+   "title": "乌鲁木齐市2024年国民经济和社会发展统计公报",
+   "publisher": "乌鲁木齐市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/60312.html",
+   "sha256": "be5a42b9130d45912212b86869f8924f80d230ee7f7bcc30e96c4fbbadb4161c",
+   "note": null
+  },
+  "bulletin_650200": {
+   "title": "克拉玛依市2024年国民经济和社会发展统计公报",
+   "publisher": "克拉玛依市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/58985.html",
+   "sha256": "cbcbce40f416d2237192ad141335911448736791ca6eb6489ef80f288c5432db",
+   "note": null
+  },
+  "bulletin_650400": {
+   "title": "吐鲁番市2024年国民经济和社会发展统计公报",
+   "publisher": "吐鲁番市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/59917.html",
+   "sha256": "a3786b65d821ce35f76d06e573e5d6f7cac0994e7bcbc9272c8eddeb99a32cf0",
+   "note": null
+  },
+  "bulletin_650500": {
+   "title": "哈密市2024年国民经济和社会发展统计公报",
+   "publisher": "哈密市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/58615.html",
+   "sha256": "68faff196d5ef454db7d9830508e865bb716fa2c8b46bb895cf600ebdbfb9b8f",
+   "note": null
+  },
+  "bulletin_652300": {
+   "title": "昌吉回族自治州2024年国民经济和社会发展统计公报",
+   "publisher": "昌吉回族自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/60083.html",
+   "sha256": "fafca127999983af3cb752e32b769bee971c46867d4968f5ad59f5e03a0570f2",
+   "note": null
+  },
+  "bulletin_652800": {
+   "title": "巴音郭楞蒙古自治州2024年国民经济和社会发展统计公报",
+   "publisher": "巴音郭楞蒙古自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/60250.html",
+   "sha256": "20798c2a8ea5cfaa81741f156305f85639b64657150d2667f0b151610f3f1f2d",
+   "note": null
+  },
+  "bulletin_652900": {
+   "title": "阿克苏地区2024年国民经济和社会发展统计公报",
+   "publisher": "阿克苏地区统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/60833.html",
+   "sha256": "c64ed6362adeb242135b89b5268fec6a080f6cbe9ebf5d67fc9789b8cd664caa",
+   "note": null
+  },
+  "bulletin_653000": {
+   "title": "克孜勒苏柯尔克孜自治州2024年国民经济和社会发展统计公报",
+   "publisher": "克孜勒苏柯尔克孜自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/62036.html",
+   "sha256": "2bc38eb58fa478c6d717991ac4019e1f977fd1c300fd33c7f4fe3d69853456f6",
+   "note": null
+  },
+  "bulletin_653100": {
+   "title": "喀什地区2024年国民经济和社会发展统计公报",
+   "publisher": "喀什地区统计局、国家统计局喀什调查队（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/58823.html",
+   "sha256": "ba1eecd9293dcfeab39e423bdbb98eb94876132d93630e7b6a04724fe324cd5f",
+   "note": null
+  },
+  "bulletin_654000": {
+   "title": "伊犁哈萨克自治州2024年国民经济和社会发展统计公报",
+   "publisher": "伊犁哈萨克自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/58772.html",
+   "sha256": "549e0f8f1c6518b16475ff354787afc482840652f995c818c24054c9c5e983ac",
+   "note": null
+  },
+  "bulletin_654300": {
+   "title": "阿勒泰地区2024年国民经济和社会发展统计公报",
+   "publisher": "阿勒泰地区统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/65955.html",
+   "sha256": "2901f270b86c06cf91792270c619b7c2d72466340ad6f33b5af4c7bd19eee3da",
+   "note": null
+  },
+  "bulletin_630100": {
+   "title": "西宁市2024年国民经济和社会发展统计公报",
+   "publisher": "西宁市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/61446.html",
+   "sha256": "c00b37c586cd9a7dfe9ecffbcd2bee24b5a4dc48402320924077ecf3fd4d411c",
+   "note": null
+  },
+  "bulletin_630200": {
+   "title": "海东市2024年国民经济和社会发展统计公报",
+   "publisher": "海东市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57425.html",
+   "sha256": "ad754184cc5872765e7e0a3ed5dfa16472a2ebc54ea1c23c353ed51cac129412",
+   "note": null
+  },
+  "bulletin_632200": {
+   "title": "海北藏族自治州2024年国民经济和社会发展统计公报",
+   "publisher": "海北藏族自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/58104.html",
+   "sha256": "270b8e3e478778ab6e7ff905c493c5b88ed84e281ead6051b1265e077f62e279",
+   "note": null
+  },
+  "bulletin_632300": {
+   "title": "黄南藏族自治州2024年国民经济和社会发展统计公报",
+   "publisher": "黄南藏族自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/57584.html",
+   "sha256": "c69946a14453c27b7fa848b20fc2845b4bad43cb7d94cea2e9cd2be62fc89aac",
+   "note": null
+  },
+  "bulletin_632500": {
+   "title": "海南藏族自治州2024年国民经济和社会发展统计公报",
+   "publisher": "海南州统计局、国家统计局海南州调查队（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/59870.html",
+   "sha256": "3ad1d181a1ace7af2e3e9b762d2a1a92944e8fa3fc25d3e9207856f42f89e1b2",
+   "note": null
+  },
+  "bulletin_632600": {
+   "title": "果洛藏族自治州2024年国民经济和社会发展统计公报",
+   "publisher": "果洛藏族自治州统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/djs/63107.html",
+   "sha256": "6aa7ecb5d26a81d787c41d88cdb7f669ed187b0fdcdb9b16f3bebda4149f5296",
+   "note": null
+  },
+  "bulletin_540600": {
+   "title": "那曲市2024年国民经济和社会发展统计公报",
+   "publisher": "那曲市统计局（红黑统计公报库全文转载）",
+   "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64055.html",
+   "sha256": "3b5fa4f839d91b8d14dfd1d70d87bf9919fb135e63647d50e490ab9b8b5599dc",
+   "note": null
+  },
+  "hainan_nj2025": {
+   "title": "海南统计年鉴2025 表2-4 各市县分城乡年末常住人口(2024年)、表3-14 按三次产业分各市县生产总值(2024年)",
+   "publisher": "海南省统计局",
+   "url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2025/202606/P020260618358658287664.pdf",
+   "sha256": "de4c359f92f6f09fe361e730d7972ed130fd1a1519bfb39f5fab54fd8507848b",
+   "note": "扫描版 PDF 第25、50页（文件第51、76页）；生产总值单位万元，换算为亿元"
+  },
+  "bulletin_632800": {
+   "title": "2024年海西州实现地区生产总值847.88亿元",
+   "publisher": "海西蒙古族藏族自治州人民政府",
+   "url": "https://haixi.gov.cn/info/4543/281260.htm",
+   "sha256": "32ffebb9f57fad1223b560b7c37f23c11aa0ab7e891441f72a8fdb1ae3bc166e",
+   "note": null
+  }
+ },
+ "cities": {
+  "150100": {
+   "pop": {
+    "v": 363.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 4107.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 173.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 1284.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 2649.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150200": {
+   "pop": {
+    "v": 277.21,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 4575.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 143.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 2145.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 2285.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150300": {
+   "pop": {
+    "v": 55.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 595.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 8.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 297.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 289.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150400": {
+   "pop": {
+    "v": 393.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 2322.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 480.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 611.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 1230.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150500": {
+   "pop": {
+    "v": 277.68,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 1686.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 431.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 507.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 747.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150600": {
+   "pop": {
+    "v": 224.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 6363.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 217.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 4458.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 1687.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150700": {
+   "pop": {
+    "v": 213.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 1730.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 403.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 544.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 782.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150800": {
+   "pop": {
+    "v": 148.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 1242.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 328.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 362.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 551.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "150900": {
+   "pop": {
+    "v": 158.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 1214.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 195.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 402.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 616.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "152200": {
+   "pop": {
+    "v": 137.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 807.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 270.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 197.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 340.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "152500": {
+   "pop": {
+    "v": 111.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 1236.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 179.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 588.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 467.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "152900": {
+   "pop": {
+    "v": 26.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-02.xls"
+   },
+   "gdp": {
+    "v": 413.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_1st": {
+    "v": 37.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_2nd": {
+    "v": 194.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   },
+   "gdp_3rd": {
+    "v": 182.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nmg_19-03.xls"
+   }
+  },
+  "210100": {
+   "pop": {
+    "v": 924.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210200": {
+   "pop": {
+    "v": 754.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210300": {
+   "pop": {
+    "v": 319.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210400": {
+   "pop": {
+    "v": 171,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210500": {
+   "pop": {
+    "v": 122.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210600": {
+   "pop": {
+    "v": 206.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210700": {
+   "pop": {
+    "v": 259.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210800": {
+   "pop": {
+    "v": 224.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "210900": {
+   "pop": {
+    "v": 154.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "211000": {
+   "pop": {
+    "v": 150.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "211100": {
+   "pop": {
+    "v": 137.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "211200": {
+   "pop": {
+    "v": 222.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "211300": {
+   "pop": {
+    "v": 275.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "211400": {
+   "pop": {
+    "v": 231.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "ln_pop_2024"
+   }
+  },
+  "230100": {
+   "gdp_1st": {
+    "v": 543.92,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 1423.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 4048.49,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230200": {
+   "gdp_1st": {
+    "v": 392.53,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 243.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 717.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230300": {
+   "gdp_1st": {
+    "v": 202.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 116.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 303.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230400": {
+   "gdp_1st": {
+    "v": 95.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 83.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 197.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230500": {
+   "gdp_1st": {
+    "v": 196.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 119.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 241.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230600": {
+   "gdp_1st": {
+    "v": 235.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 1478.76,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 1101.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230700": {
+   "gdp_1st": {
+    "v": 125.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 70.09,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 175.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230800": {
+   "gdp_1st": {
+    "v": 406.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 96.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 504.62,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "230900": {
+   "gdp_1st": {
+    "v": 38.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 62.46,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 135.47,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "231000": {
+   "gdp_1st": {
+    "v": 205.54,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 190.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 655.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "231100": {
+   "gdp_1st": {
+    "v": 226.16,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 106.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 379.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "231200": {
+   "gdp_1st": {
+    "v": 513.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 168.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 561.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "232700": {
+   "gdp_1st": {
+    "v": 49.01,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_2nd": {
+    "v": 15.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   },
+   "gdp_3rd": {
+    "v": 108.35,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hlj_0309.xls"
+   }
+  },
+  "320100": {
+   "gdp_1st": {
+    "v": 331.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 5831.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 12338.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320200": {
+   "gdp_1st": {
+    "v": 140.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 7716.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 8406.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320300": {
+   "gdp_1st": {
+    "v": 780.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 3669.35,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 5087.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320400": {
+   "gdp_1st": {
+    "v": 185.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 5139.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 5488.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320500": {
+   "gdp_1st": {
+    "v": 201.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 12516.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 14008.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320600": {
+   "gdp_1st": {
+    "v": 532.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 5906.78,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 5982.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320700": {
+   "gdp_1st": {
+    "v": 459.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 2058.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 2144.61,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320800": {
+   "gdp_1st": {
+    "v": 481.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 2101.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 2830.68,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "320900": {
+   "gdp_1st": {
+    "v": 845.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 3011.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 3921.42,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "321000": {
+   "gdp_1st": {
+    "v": 346.72,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 3653.54,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 3809.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "321100": {
+   "gdp_1st": {
+    "v": 172.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 2543.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 2823.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "321200": {
+   "gdp_1st": {
+    "v": 355.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 3322.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 3343.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "321300": {
+   "gdp_1st": {
+    "v": 412.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_2nd": {
+    "v": 2036.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   },
+   "gdp_3rd": {
+    "v": 2352.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "jiangsu_0209.htm"
+   }
+  },
+  "330300": {
+   "gdp": {
+    "v": 9718.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 194.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 3568.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 5955.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330400": {
+   "gdp": {
+    "v": 7569.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 148.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 3751.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 3669.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330500": {
+   "gdp": {
+    "v": 4213.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 177.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 1977.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 2058.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330600": {
+   "gdp": {
+    "v": 8368.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 253.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 3992.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 4122.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330700": {
+   "gdp": {
+    "v": 6925.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 167.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 2586.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 4171.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330800": {
+   "gdp": {
+    "v": 2262.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 95.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 923.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 1243.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "330900": {
+   "gdp": {
+    "v": 2226.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 215.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 978.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 1032.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "331000": {
+   "gdp": {
+    "v": 6656.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 393.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 2804.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 3458.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "331100": {
+   "gdp": {
+    "v": 2181.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_1st": {
+    "v": 121.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_2nd": {
+    "v": 787.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   },
+   "gdp_3rd": {
+    "v": 1272.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "zj_lishui_2025"
+   }
+  },
+  "340100": {
+   "gdp_1st": {
+    "v": 343.26,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 4961.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 8203.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340200": {
+   "gdp_1st": {
+    "v": 188.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 2295.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 2636.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340300": {
+   "gdp_1st": {
+    "v": 287.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 714.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1311.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340400": {
+   "gdp_1st": {
+    "v": 153.04,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 681.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 881.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340500": {
+   "gdp_1st": {
+    "v": 113.98,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 1209.29,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1461.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340600": {
+   "gdp_1st": {
+    "v": 89.36,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 568.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 748.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340700": {
+   "gdp_1st": {
+    "v": 67.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 633.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 624.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "340800": {
+   "gdp_1st": {
+    "v": 270.23,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 1254.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1631.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341000": {
+   "gdp_1st": {
+    "v": 82.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 365.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 686.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341100": {
+   "gdp_1st": {
+    "v": 302.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 1940.92,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1790.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341200": {
+   "gdp_1st": {
+    "v": 436.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 1109.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 2064.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341300": {
+   "gdp_1st": {
+    "v": 350.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 746.01,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1360.43,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341500": {
+   "gdp_1st": {
+    "v": 286.62,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 836.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1184.46,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341600": {
+   "gdp_1st": {
+    "v": 304.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 884.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 1332.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341700": {
+   "gdp_1st": {
+    "v": 101.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 500.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 575.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "341800": {
+   "gdp_1st": {
+    "v": 186.58,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_2nd": {
+    "v": 907.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   },
+   "gdp_3rd": {
+    "v": 959.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "anhui_2-11.html"
+   }
+  },
+  "410100": {
+   "gdp": {
+    "v": 14532.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 191.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 5483.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 8857.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 1309.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410200": {
+   "gdp": {
+    "v": 2761.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 363.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 969.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1428.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 470.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410300": {
+   "gdp": {
+    "v": 5818.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 236.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 2362.65,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 3219.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 708.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410400": {
+   "gdp": {
+    "v": 2831.97,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 202.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1211.43,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1417.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 488.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410500": {
+   "gdp": {
+    "v": 2672.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 218.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1101.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1352.13,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 539.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410600": {
+   "gdp": {
+    "v": 1094.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 76.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 554.43,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 463.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 156.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410700": {
+   "gdp": {
+    "v": 3569.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 297.17,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1529.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1742.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 611.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410800": {
+   "gdp": {
+    "v": 2369.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 146.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1008.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1214.74,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 350.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "410900": {
+   "gdp": {
+    "v": 2018.55,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 222.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 761.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1034.34,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 369.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411000": {
+   "gdp": {
+    "v": 3441.13,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 218.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1508.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1714.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 436.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411100": {
+   "gdp": {
+    "v": 1869.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 149.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 773.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 946.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 234.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411200": {
+   "gdp": {
+    "v": 1618.69,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 180.97,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 671.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 766.58,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 201.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411300": {
+   "gdp": {
+    "v": 4879.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 768.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1574.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 2536.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 945.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411400": {
+   "gdp": {
+    "v": 3272.27,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 555.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1096.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1621.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 763.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411500": {
+   "gdp": {
+    "v": 3073.36,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 499.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 986.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1587.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 600.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411600": {
+   "gdp": {
+    "v": 3635.62,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 582.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1197.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1855.47,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 863.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "411700": {
+   "gdp": {
+    "v": 3342.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 557.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 1116.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 1668.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 671.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "419001": {
+   "gdp": {
+    "v": 789.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_1st": {
+    "v": 27.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_2nd": {
+    "v": 451.46,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "gdp_3rd": {
+    "v": 311.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_gdp.xls"
+   },
+   "pop": {
+    "v": 72.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "henan_pop.xls"
+   }
+  },
+  "460100": {
+   "pop": {
+    "v": 303.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 2470.63,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 114.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 420.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 1935.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "460200": {
+   "pop": {
+    "v": 111.61,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 1004.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 114.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 144.04,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 746.49,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "460300": {
+   "pop": {
+    "v": 0.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "460400": {
+   "pop": {
+    "v": 101.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 1012.72,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 166.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 310.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 535.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469001": {
+   "pop": {
+    "v": 11.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 49.48,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 11.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 5.98,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 31.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469002": {
+   "pop": {
+    "v": 54.09,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 388.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 130.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 45.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 211.61,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469005": {
+   "pop": {
+    "v": 57.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 392.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 142.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 87.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 163.49,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469006": {
+   "pop": {
+    "v": 55.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 353.01,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 122.53,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 92.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 137.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469007": {
+   "pop": {
+    "v": 46.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 271.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 80.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 93.54,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 97.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469021": {
+   "pop": {
+    "v": 28.76,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 139.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 51.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 25.54,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 63.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469022": {
+   "pop": {
+    "v": 25.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 116.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 45.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 10.42,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 60.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469023": {
+   "pop": {
+    "v": 50.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 551.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 130.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 89.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 331.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469024": {
+   "pop": {
+    "v": 42.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 261.43,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 167.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 14.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 79.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469025": {
+   "pop": {
+    "v": 16.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 72.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 29.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 6.97,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 36.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469026": {
+   "pop": {
+    "v": 23.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 165.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 50.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 53.97,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 61.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469027": {
+   "pop": {
+    "v": 47.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 227.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 126.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 27.96,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 72.62,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469028": {
+   "pop": {
+    "v": 38.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 275.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 77.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 37.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 160.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469029": {
+   "pop": {
+    "v": 15.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 87.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 34.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 9.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 42.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "469030": {
+   "pop": {
+    "v": 18.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp": {
+    "v": 89.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_1st": {
+    "v": 31.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_2nd": {
+    "v": 16.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   },
+   "gdp_3rd": {
+    "v": 41.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "hainan_nj2025"
+   }
+  },
+  "520100": {
+   "gdp": {
+    "v": 5777.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-1.xls"
+   },
+   "gdp_1st": {
+    "v": 215.17,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-1.xls"
+   },
+   "gdp_2nd": {
+    "v": 1740.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-1.xls"
+   },
+   "gdp_3rd": {
+    "v": 3821.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-1.xls"
+   },
+   "pop": {
+    "v": 660.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "520200": {
+   "gdp": {
+    "v": 1710.59,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-2.xls"
+   },
+   "gdp_1st": {
+    "v": 189.52,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-2.xls"
+   },
+   "gdp_2nd": {
+    "v": 712.69,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-2.xls"
+   },
+   "gdp_3rd": {
+    "v": 808.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-2.xls"
+   },
+   "pop": {
+    "v": 303.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "520300": {
+   "gdp": {
+    "v": 5027.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-3.xls"
+   },
+   "gdp_1st": {
+    "v": 569.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-3.xls"
+   },
+   "gdp_2nd": {
+    "v": 2006.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-3.xls"
+   },
+   "gdp_3rd": {
+    "v": 2450.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-3.xls"
+   },
+   "pop": {
+    "v": 649.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "520400": {
+   "gdp": {
+    "v": 1186.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-4.xls"
+   },
+   "gdp_1st": {
+    "v": 208.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-4.xls"
+   },
+   "gdp_2nd": {
+    "v": 327.83,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-4.xls"
+   },
+   "gdp_3rd": {
+    "v": 650.28,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-4.xls"
+   },
+   "pop": {
+    "v": 246.55,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "520500": {
+   "gdp": {
+    "v": 2457.59,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-5.xls"
+   },
+   "gdp_1st": {
+    "v": 566.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-5.xls"
+   },
+   "gdp_2nd": {
+    "v": 647.86,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-5.xls"
+   },
+   "gdp_3rd": {
+    "v": 1243.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-5.xls"
+   },
+   "pop": {
+    "v": 662.16,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "520600": {
+   "gdp": {
+    "v": 1649.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-6.xls"
+   },
+   "gdp_1st": {
+    "v": 342.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-6.xls"
+   },
+   "gdp_2nd": {
+    "v": 371.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-6.xls"
+   },
+   "gdp_3rd": {
+    "v": 935.35,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-6.xls"
+   },
+   "pop": {
+    "v": 316.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "522300": {
+   "gdp": {
+    "v": 1478.86,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-7.xls"
+   },
+   "gdp_1st": {
+    "v": 289.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-7.xls"
+   },
+   "gdp_2nd": {
+    "v": 400.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-7.xls"
+   },
+   "gdp_3rd": {
+    "v": 788.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-7.xls"
+   },
+   "pop": {
+    "v": 297.59,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "522600": {
+   "gdp": {
+    "v": 1432.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-8.xls"
+   },
+   "gdp_1st": {
+    "v": 282.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-8.xls"
+   },
+   "gdp_2nd": {
+    "v": 311.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-8.xls"
+   },
+   "gdp_3rd": {
+    "v": 837.63,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-8.xls"
+   },
+   "pop": {
+    "v": 374.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "522700": {
+   "gdp": {
+    "v": 1947.16,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-9.xls"
+   },
+   "gdp_1st": {
+    "v": 307.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-9.xls"
+   },
+   "gdp_2nd": {
+    "v": 578.04,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-9.xls"
+   },
+   "gdp_3rd": {
+    "v": 1061.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-01-9.xls"
+   },
+   "pop": {
+    "v": 350.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "guizhou_25-02.xls"
+   }
+  },
+  "530100": {
+   "gdp": {
+    "v": 8275.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 339.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 2441.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 5494.34,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 868.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530300": {
+   "gdp": {
+    "v": 3677.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 556.35,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 1275.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 1845.74,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 563.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530400": {
+   "gdp": {
+    "v": 2582.05,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 249.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 1084.48,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 1248.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 226.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530500": {
+   "gdp": {
+    "v": 1281.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 291.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 413.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 576.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 239.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530600": {
+   "gdp": {
+    "v": 2016.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 262.13,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 784.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 970.41,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 480.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530700": {
+   "gdp": {
+    "v": 710.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 86.13,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 238.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 385.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 125.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530800": {
+   "gdp": {
+    "v": 1188.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 278.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 275.35,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 635.27,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 233.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "530900": {
+   "gdp": {
+    "v": 1150.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 330.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 280.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 538.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 219.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "532300": {
+   "gdp": {
+    "v": 2018.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 349.97,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 816.91,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 852.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 232.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "532500": {
+   "gdp": {
+    "v": 2985.49,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 392.59,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 1068.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 1524.76,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 433.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "532600": {
+   "gdp": {
+    "v": 1549.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 263.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 553.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 732.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 337.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "532800": {
+   "gdp": {
+    "v": 901.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 190.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 206.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 504.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 133.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "532900": {
+   "gdp": {
+    "v": 2010.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 411.72,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 571.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 1027.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 334.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "533100": {
+   "gdp": {
+    "v": 620.12,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 131.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 117.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 371.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 133.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "533300": {
+   "gdp": {
+    "v": 278.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 42.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 112.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 124.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 53.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "533400": {
+   "gdp": {
+    "v": 307.01,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_1st": {
+    "v": 21.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_2nd": {
+    "v": 96.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "gdp_3rd": {
+    "v": 188.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   },
+   "pop": {
+    "v": 39.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "yunnan_2025.zip"
+   }
+  },
+  "540100": {
+   "pop": {
+    "v": 87.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540100"
+   }
+  },
+  "540200": {
+   "pop": {
+    "v": 81.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540200"
+   },
+   "gdp": {
+    "v": 464.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540200"
+   },
+   "gdp_1st": {
+    "v": 75.78,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540200"
+   },
+   "gdp_2nd": {
+    "v": 136.58,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540200"
+   },
+   "gdp_3rd": {
+    "v": 251.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540200"
+   }
+  },
+  "540300": {
+   "gdp": {
+    "v": 386.01,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540300"
+   },
+   "gdp_1st": {
+    "v": 49.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540300"
+   },
+   "gdp_2nd": {
+    "v": 149.28,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540300"
+   },
+   "gdp_3rd": {
+    "v": 187.65,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540300"
+   }
+  },
+  "540400": {
+   "gdp": {
+    "v": 267.78,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540400"
+   },
+   "gdp_1st": {
+    "v": 18.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540400"
+   },
+   "gdp_2nd": {
+    "v": 89.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540400"
+   },
+   "gdp_3rd": {
+    "v": 159.95,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540400"
+   }
+  },
+  "540500": {
+   "pop": {
+    "v": 35.75,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540500"
+   },
+   "gdp": {
+    "v": 304.42,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540500"
+   },
+   "gdp_1st": {
+    "v": 18.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540500"
+   },
+   "gdp_2nd": {
+    "v": 130.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540500"
+   },
+   "gdp_3rd": {
+    "v": 155.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540500"
+   }
+  },
+  "540600": {
+   "pop": {
+    "v": 51.43,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540600"
+   },
+   "gdp": {
+    "v": 246.34,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540600"
+   },
+   "gdp_1st": {
+    "v": 42.28,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540600"
+   },
+   "gdp_2nd": {
+    "v": 57.55,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540600"
+   },
+   "gdp_3rd": {
+    "v": 146.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_540600"
+   }
+  },
+  "542500": {
+   "gdp": {
+    "v": 105.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_542500"
+   }
+  },
+  "620100": {
+   "pop": {
+    "v": 442.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 3742.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 74.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 1240.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 2427.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620200": {
+   "pop": {
+    "v": 31.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 370.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 7.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 184.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 178.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620300": {
+   "pop": {
+    "v": 43.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 620.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 33.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 418.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 168.03,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620400": {
+   "pop": {
+    "v": 148.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 742.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 123.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 286.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 333.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620500": {
+   "pop": {
+    "v": 290.72,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 952.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 173.89,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 206.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 571.55,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620600": {
+   "pop": {
+    "v": 142.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 750.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 231.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 156.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 362.14,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620700": {
+   "pop": {
+    "v": 109.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 680.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 174.47,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 140.16,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 366.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620800": {
+   "pop": {
+    "v": 178.58,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 722.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 163.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 218.99,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 340.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "620900": {
+   "pop": {
+    "v": 104.27,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 1041.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 148.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 477.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 415.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "621000": {
+   "pop": {
+    "v": 213.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 1213.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 132.47,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 639.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 441.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "621100": {
+   "pop": {
+    "v": 248.24,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 737.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 121.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 161.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 454.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "621200": {
+   "pop": {
+    "v": 234.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 666.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 111.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 159.2,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 396.5,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "622900": {
+   "pop": {
+    "v": 210.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 506.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 82.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 103.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 320.3,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "623000": {
+   "pop": {
+    "v": 66.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp": {
+    "v": 256.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_1st": {
+    "v": 43.29,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_2nd": {
+    "v": 43.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   },
+   "gdp_3rd": {
+    "v": 169.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "gs_zhangye_nj2024"
+   }
+  },
+  "630100": {
+   "pop": {
+    "v": 247.69,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630100"
+   }
+  },
+  "630200": {
+   "pop": {
+    "v": 132.86,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630200"
+   },
+   "gdp": {
+    "v": 605.46,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630200"
+   },
+   "gdp_1st": {
+    "v": 87.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630200"
+   },
+   "gdp_2nd": {
+    "v": 207.06,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630200"
+   },
+   "gdp_3rd": {
+    "v": 310.74,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_630200"
+   }
+  },
+  "632200": {
+   "pop": {
+    "v": 26.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632200"
+   },
+   "gdp": {
+    "v": 115.87,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632200"
+   },
+   "gdp_1st": {
+    "v": 28.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632200"
+   },
+   "gdp_2nd": {
+    "v": 20.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632200"
+   },
+   "gdp_3rd": {
+    "v": 66.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632200"
+   }
+  },
+  "632300": {
+   "pop": {
+    "v": 28.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632300"
+   },
+   "gdp": {
+    "v": 123.04,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632300"
+   },
+   "gdp_1st": {
+    "v": 29.07,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632300"
+   },
+   "gdp_2nd": {
+    "v": 30.4,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632300"
+   },
+   "gdp_3rd": {
+    "v": 63.57,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632300"
+   }
+  },
+  "632500": {
+   "pop": {
+    "v": 45.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632500"
+   },
+   "gdp": {
+    "v": 234.65,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632500"
+   },
+   "gdp_1st": {
+    "v": 52.09,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632500"
+   },
+   "gdp_2nd": {
+    "v": 96.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632500"
+   },
+   "gdp_3rd": {
+    "v": 85.79,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632500"
+   }
+  },
+  "632600": {
+   "pop": {
+    "v": 22.28,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632600"
+   },
+   "gdp": {
+    "v": 69.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632600"
+   },
+   "gdp_1st": {
+    "v": 9.17,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632600"
+   },
+   "gdp_2nd": {
+    "v": 12.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632600"
+   },
+   "gdp_3rd": {
+    "v": 47.77,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632600"
+   }
+  },
+  "632800": {
+   "gdp": {
+    "v": 847.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632800"
+   },
+   "gdp_1st": {
+    "v": 49.63,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632800"
+   },
+   "gdp_2nd": {
+    "v": 569.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632800"
+   },
+   "gdp_3rd": {
+    "v": 229.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_632800"
+   }
+  },
+  "640100": {
+   "gdp": {
+    "v": 2939.53,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_1st": {
+    "v": 103.15,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_2nd": {
+    "v": 1371.71,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_3rd": {
+    "v": 1464.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "pop": {
+    "v": 291.47,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0406"
+   }
+  },
+  "640200": {
+   "gdp": {
+    "v": 565.53,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_1st": {
+    "v": 44.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_2nd": {
+    "v": 267.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_3rd": {
+    "v": 253.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "pop": {
+    "v": 73.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0406"
+   }
+  },
+  "640300": {
+   "gdp": {
+    "v": 933.72,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_1st": {
+    "v": 130.9,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_2nd": {
+    "v": 399.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_3rd": {
+    "v": 402.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "pop": {
+    "v": 141.53,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0406"
+   }
+  },
+  "640400": {
+   "gdp": {
+    "v": 463.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_1st": {
+    "v": 85.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_2nd": {
+    "v": 106.65,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_3rd": {
+    "v": 271.26,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "pop": {
+    "v": 114.08,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0406"
+   }
+  },
+  "640500": {
+   "gdp": {
+    "v": 600.25,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_1st": {
+    "v": 87.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_2nd": {
+    "v": 189.22,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "gdp_3rd": {
+    "v": 323.85,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0305"
+   },
+   "pop": {
+    "v": 107.98,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "nx_nj2025_0406"
+   }
+  },
+  "650100": {
+   "pop": {
+    "v": 412.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650100"
+   }
+  },
+  "650200": {
+   "pop": {
+    "v": 49.29,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650200"
+   },
+   "gdp": {
+    "v": 1327.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650200"
+   },
+   "gdp_1st": {
+    "v": 21.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650200"
+   },
+   "gdp_2nd": {
+    "v": 934.1,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650200"
+   },
+   "gdp_3rd": {
+    "v": 371.8,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650200"
+   }
+  },
+  "650400": {
+   "pop": {
+    "v": 69.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650400"
+   },
+   "gdp": {
+    "v": 640.42,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650400"
+   },
+   "gdp_1st": {
+    "v": 75.64,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650400"
+   },
+   "gdp_2nd": {
+    "v": 341.51,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650400"
+   },
+   "gdp_3rd": {
+    "v": 223.27,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650400"
+   }
+  },
+  "650500": {
+   "gdp": {
+    "v": 1084.39,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650500"
+   },
+   "gdp_1st": {
+    "v": 48.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650500"
+   },
+   "gdp_2nd": {
+    "v": 733.81,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650500"
+   },
+   "gdp_3rd": {
+    "v": 302.56,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_650500"
+   }
+  },
+  "652300": {
+   "pop": {
+    "v": 163.31,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652300"
+   },
+   "gdp": {
+    "v": 2509.23,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652300"
+   },
+   "gdp_1st": {
+    "v": 283.68,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652300"
+   },
+   "gdp_2nd": {
+    "v": 1402.11,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652300"
+   },
+   "gdp_3rd": {
+    "v": 823.44,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652300"
+   }
+  },
+  "652700": {
+   "gdp": {
+    "v": 540.23,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652700"
+   },
+   "gdp_1st": {
+    "v": 105.84,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652700"
+   },
+   "gdp_2nd": {
+    "v": 147.02,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652700"
+   },
+   "gdp_3rd": {
+    "v": 287.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652700"
+   }
+  },
+  "652800": {
+   "pop": {
+    "v": 151.37,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652800"
+   },
+   "gdp": {
+    "v": 1692.45,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652800"
+   },
+   "gdp_1st": {
+    "v": 207.93,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652800"
+   },
+   "gdp_2nd": {
+    "v": 892.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652800"
+   },
+   "gdp_3rd": {
+    "v": 591.82,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652800"
+   }
+  },
+  "652900": {
+   "gdp": {
+    "v": 1953.98,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652900"
+   },
+   "gdp_1st": {
+    "v": 426.67,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652900"
+   },
+   "gdp_2nd": {
+    "v": 669.65,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652900"
+   },
+   "gdp_3rd": {
+    "v": 857.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_652900"
+   }
+  },
+  "653000": {
+   "gdp": {
+    "v": 256.66,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653000"
+   },
+   "gdp_1st": {
+    "v": 27.73,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653000"
+   },
+   "gdp_2nd": {
+    "v": 79.6,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653000"
+   },
+   "gdp_3rd": {
+    "v": 149.33,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653000"
+   }
+  },
+  "653100": {
+   "gdp": {
+    "v": 1626.88,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653100"
+   },
+   "gdp_1st": {
+    "v": 469.19,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653100"
+   },
+   "gdp_2nd": {
+    "v": 269.18,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653100"
+   },
+   "gdp_3rd": {
+    "v": 888.52,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_653100"
+   }
+  },
+  "654000": {
+   "gdp": {
+    "v": 3270.38,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654000"
+   },
+   "gdp_1st": {
+    "v": 747.7,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654000"
+   },
+   "gdp_2nd": {
+    "v": 950.0,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654000"
+   },
+   "gdp_3rd": {
+    "v": 1572.68,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654000"
+   }
+  },
+  "654300": {
+   "gdp": {
+    "v": 464.98,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654300"
+   },
+   "gdp_1st": {
+    "v": 69.49,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654300"
+   },
+   "gdp_2nd": {
+    "v": 151.94,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654300"
+   },
+   "gdp_3rd": {
+    "v": 243.55,
+    "y": 2024,
+    "s": "cn_city_stats_2024",
+    "ref": "bulletin_654300"
+   }
+  }
+ }
+}

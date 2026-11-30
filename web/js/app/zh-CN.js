@@ -620,6 +620,46 @@ National connector expressway|国家高速联络线
 OpenStreetMap expressways shown as 25 km radius hex links. Class 0: national trunk expressways G1-G99. Class 1: national connector routes (four-digit G numbers). Provincial S routes and unnumbered pieces are left off.|高速公路走向来自 OpenStreetMap，以半径 25 公里的六边形连线显示。粗线为国家高速主线 G1–G99，细线为国家高速联络线（四位数 G 编号）。省级 S 高速和无编号路段未显示。
 The 40 largest flows of goods between provinces (CEADs 2020 input-output estimates)|省际货物流量最大的 40 对（CEADs 2020 投入产出估算）
 Mined minerals|矿产
+Location quotient: the sector’s share of city GDP divided by its national share. ×2 means twice as concentrated nationally. Cities of 250K+ people; the 15 most specialised are outlined on the map.|区位熵：该产业在城市 GDP 中的占比除以其全国占比，×2 表示集中度是全国的两倍。仅含常住人口 25 万以上的城市；专业化程度最高的 15 个城市在地图上勾出。
+of national GDP.|占全国 GDP。
+Specialisation in tertiary sector|第三产业专业化程度
+Specialisation in secondary sector|第二产业专业化程度
+Specialisation in primary sector|第一产业专业化程度
+Sector comparisons use shares of published GDP. Cities with an unavailable sector value are excluded from that ranking.|产业比较使用公布 GDP 中的占比。缺少该产业数值的城市不参与相应排名。
+Population, density and demographic comparisons.|人口、密度与人口结构比较。
+Growth 2021–2024|2021–2024 年增长
+Population change 2021–2024 from comparable published series. Cities of 250K+ people.|2021–2024 年人口变化，来自可比的公开序列。仅含常住人口 25 万以上的城市。
+Pasture|牧场
+Scrub|灌木
+Land-cover samples are generalised to the hex grid. Sector shares use reported GDP and sector totals.|地类取样已归并到六边形网格。产业占比使用公布的 GDP 及产业合计。
+Explore published road, railway, port and airport data.|查看公开的公路、铁路、港口和机场数据。
+Total passenger throughput reported by the civil aviation authority.|民航局公布的旅客吞吐量。
+Routes only|仅显示线路
+Ports (blue): tonnage|港口（蓝色）：货物吞吐量
+Airports (gold): passenger movements|机场（金色）：旅客吞吐量
+Switch the road, rail and site art on or off from the|可在“资源”旁的
+menu beside Resources.|菜单中开关公路、铁路和站点图案。
+Port and airport figures follow the dates and definitions of their respective published sources.|港口和机场数据的年份与口径以各自的公开来源为准。
+Positions and alignments are generalised to the map’s hex grid. Some port locations are approximate.|位置和走向已概化到六边形网格，部分港口位置为近似。
+Explore the published lists behind the map’s landmarks and scenic sites.|查看地图上地标与景区背后的公开名录。
+Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area|峨眉山—乐山大佛
+Xinjiang Tianshan|新疆天山
+Fanjingshan|梵净山
+Quanzhou: Emporium of the World in Song-Yuan China|泉州：宋元中国的世界海洋商贸中心
+Map markers:|地图标记：
+natural ·|自然遗产 ·
+university ·|高校 ·
+landmark.|文化遗产。
+landmark|文化遗产
+Site lists describe mapped coverage. Coordinate methods and dates are documented in the Almanac.|站点名录反映已制图的覆盖范围，坐标方法和日期见资料手册。
+1M+ people|100 万人以上
+Tip: drag across the chart below to select a group.|提示：在下方图表上拖动可选中一组。
+: Year-end population. Individual publisher is shown in Source detail.|：年末常住人口，具体发布机构见来源详情。
+: Current prices. Individual publisher is shown in Source detail.|：当年价，具体发布机构见来源详情。
+: Same-year GDP divided by population.|：同年 GDP 除以常住人口。
+A blank means a comparable statistic was unavailable.|空白表示没有可比的统计数据。
+Median gross rent / mo|月租金中位数
+Rent ÷ income|租金收入比
 `;
 
 export const chinese = new Map(entries.trim().split("\n").map((line) => line.split("|")));
@@ -647,6 +687,13 @@ const inlinePattern = new RegExp(`(?<![A-Za-z0-9_])(?:${inline.map(escape).join(
 export const phrases = (text) => text.replace(inlinePattern, (word) => chinese.get(word) || extra.get(word) || word);
 
 export const patterns = [
+  [/^landmark since (\d{4})$/, "$1 年列入"],
+  [/^([\d.]+K?) – ([\d.]+K?): (\d+) areas$/, "$1 – $2：$3 个地区"],
+  [/^(\d[\d,]*) points · drag to select$/, "$1 个点 · 拖动可选择"],
+  [/^(\d[\d,]*) regional rows$/, "$1 个地区"],
+  [/^: ([\d,]+) hex links( ·)?$/, "：$1 段六边形连线$2"],
+  [/^City and province figures: (.+)\. Regional figures: (.+)\.$/, "城市和省级数据：$1。地区数据：$2。"],
+  [/^(.+) · passenger movements (\d{4})$/, "$1 · $2 年旅客吞吐量"],
   [/^(\d[\d,]*) sites$/, "$1 处"],
   [/^(\d[\d,]*) mapped · areas not additive · measured in km² play area$/, "已制图 $1 处 · 面积不可累加 · 单位：页岩区面积（平方公里）"],
   [/^(\d[\d,]*) mapped · (.+) · measured in (.+)$/, "已制图 $1 处 · $2 · 单位：$3"],

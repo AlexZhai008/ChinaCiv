@@ -32,7 +32,7 @@ export async function mount(ctx) {
   el.insertAdjacentHTML("beforeend", tiles([
     ...(fin(nm.domestic) ? [{ label: "Domestic trade in goods", value: money(nm.domestic * MUSD), sub: `${trade.vintage} · by value` }] : []),
     { label: "Busiest port", value: topPort ? `${count3(topPort.tons)} t` : "–", sub: topPort ? topPort.name : "" },
-    { label: "Busiest airport", value: topAir ? count3(topAir.enplanements) : "–", sub: topAir ? `${topAir.id} passenger movements ${topAir.year}` : "" },
+    { label: "Busiest airport", value: topAir ? count3(topAir.enplanements) : "–", sub: topAir ? `${topAir.name} · passenger movements ${topAir.year}` : "" },
   ]) + (trade ? `<p class="adv-callout">${esc(trade.callout || "")}${fin(nm.export) ? ` Exports of goods: ${money(nm.export * MUSD)}.` : ""}</p>` : ""));
 
   // --- trade routes ---------------------------------------------------------------------------------------------
@@ -283,7 +283,7 @@ export async function mount(ctx) {
     segmented(aBody, { label: "Rank by", value: aMode, options: [{ value: "pax", label: "Passengers" }, { value: "cargo", label: "Cargo" }], onChange: (x) => { aMode = x; drawAir(); } });
     aBody.appendChild(aHost);
     const airHover = (a) => {
-      link.hover(a ? { cells: new Set(a.cell != null ? [a.cell] : []), label: `${a.id} · ${a.name}` } : null);
+      link.hover(a ? { cells: new Set(a.cell != null ? [a.cell] : []), label: `${a.iata || a.id} · ${a.name}` } : null);
       airBubbles?.setHot(a ? a.key : null);
     };
     function drawAir() {
@@ -295,7 +295,7 @@ export async function mount(ctx) {
         rows: list.map((a) => {
           const ch = aMode === "pax" && fin(a.enplanements_prev) && a.enplanements_prev > 0 ? a.enplanements / a.enplanements_prev - 1 : null;
           return {
-            key: a.key, label: `${a.id} ${a.city || a.name}`, full: a.name, value: a[k],
+            key: a.key, label: `${a.iata || a.id} ${a.city || a.name}`, full: a.name, value: a[k],
             text: aMode === "pax" ? count3(a[k]) : `${count3(a[k])} t`,
             sub: aMode === "pax" ? (fin(ch) ? `${signedPct(ch)} on ${a.year - 1}` : "") : `${a.state}`,
             tone: fin(ch) ? (ch >= 0 ? "good" : "bad") : undefined, color: AIR_COLOR,

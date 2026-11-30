@@ -162,6 +162,7 @@ def build(data, destination, index_path, supplemental):
     raw_states = read(data / "stats/provinces.json")["items"]
     series = read(data / "stats/timeseries.json")
     sector_table = supplemental.get("sectors", {}).get("provinces", {})
+    city_supplement = supplemental.get("city_stats", {}).get("cities", {})
     gdp_table_id = "nbs_provincial_gdp_2024"
 
     def sector_observations(code):
@@ -184,6 +185,10 @@ def build(data, destination, index_path, supplemental):
         if loc["cell"] is not None:
             footprint.add(loc["cell"])
         data_row = dict(raw_cities.get(code, {}).get("m", {}))
+        for key, obs_ in city_supplement.get(code, {}).items():
+            # Fill only what the snapshot lacks for YEAR (pipeline_cn source cn_city_stats_2024).
+            if (data_row.get(key) or {}).get("y") != YEAR and f"{key}:{YEAR}" not in data_row:
+                data_row[key] = {k: obs_[k] for k in ("v", "y", "s")}
         if code == province and code in ("110000", "120000", "310000", "500000"):
             data_row.update(sector_observations(code))
         history = series["province"].get(code) if code == province else None
@@ -527,8 +532,11 @@ def main():
     parser.add_argument("--output", default=Path("web/data"), type=Path)
     parser.add_argument("--census", type=Path, default=Path("scripts/inputs/census.json"))
     parser.add_argument("--sectors", type=Path, default=Path("scripts/inputs/sector_2024.json"))
+    parser.add_argument("--city-stats", type=Path, default=Path("scripts/inputs/city_stats_2024.json"),
+                        help="2024 city values from pipeline_cn (python -m pipeline_cn process cn_city_stats_2024)")
     args = parser.parse_args()
-    extra = {k: read(path) for k, path in (("census", args.census), ("sectors", args.sectors)) if path.is_file()}
+    extra = {k: read(path) for k, path in (("census", args.census), ("sectors", args.sectors),
+                                           ("city_stats", args.city_stats)) if path.is_file()}
     build(args.source, args.output, args.world_index, extra)
 
 

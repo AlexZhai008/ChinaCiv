@@ -20,6 +20,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory web
 - 机场和港口吞吐量来自民航局、交通运输部。铁路和道路使用 OpenStreetMap，将线段投影后归并为网格边。主地图使用原版的公路、铁路、港口、机场和奇观样式。普通本科高校纳入统计产出。机场客运量是吞吐量，港口货物使用公吨。部分港口位置以所在城市近似。
 - 地形用 NOAA ETOPO1。地表分类取自 ESA WorldCover 2021 的 334 张源瓦片，按 0.05° 采样。六边形内的地类比例为近似取样结果。原版的局部区域视图可放大到六边形，地图基础分辨率仍是 25 公里半径。[WorldCover 来源与许可](scripts/inputs/landcover.json)
 - 能源与资源、贸易路线、灾害三块按原版 pipeline 结构由 `pipeline_cn/` 生成（每个数据源一个模块，下载记录 URL 与 SHA-256，builder 输出与原版相同的数据契约）：电厂来自 2025 年中国电厂数据集（Figshare，CC BY 4.0），核电另以 WRI 全球电厂数据库补缺，页岩油气区来自 EIA/ARI 2013 评估（WRI/WVU）；省际货物贸易来自 CEADs 2020 多区域投入产出表；灾害为 CUFED 城市内涝事件（2005–2024）与 CFDID 洪涝灾害库（1994–2023）。军事层不制作：公开地图不得表示军事设施。
+- 快照中缺少 2024 年数据的地级单元，由 `pipeline_cn` 的 `cn_city_stats_2024` 补齐：河南、云南、贵州、内蒙古、江苏、黑龙江、安徽各省统计年鉴2025 分市表自动解析；宁夏、浙江、辽宁、甘肃、海南的年鉴表格图片/扫描件及西藏、青海、新疆各地统计公报逐项转录在 [scripts/inputs/city_stats_transcribed.json](scripts/inputs/city_stats_transcribed.json)，每项附原文和文件 SHA-256。仍缺：新疆兵团 10 个城市、玉树州，以及新疆、西藏部分地州的常住人口。
 - DataV 行政区作为研究用可视化几何，地图需要按有关要求审核和确认来源许可后再公开发布。港澳等小区域显示位置和数据，单元可能没有独占六边形。
 
 ## 清洗与重建
@@ -31,6 +32,7 @@ git clone https://github.com/AlexZhai008/iamchina.git ../chinaciv-source-data
 git -C ../chinaciv-source-data checkout 9cd1ddbab71ac9924edf0d1239fa48b49f64c32f
 python -m pip install numpy pillow "shapely>=2" openpyxl pyogrio pypinyin
 python -m scripts.china_world --data ../chinaciv-source-data/web/data --cache data/raw/chinaciv --classified-cover scripts/inputs/landcover.png
+python -m pipeline_cn fetch cn_city_stats_2024; python -m pipeline_cn process cn_city_stats_2024   # 地级市 2024 年补缺数据
 python -m scripts.china_data --source ../chinaciv-source-data/web/data --world-index data/china_world_index.json
 python -m pipeline_cn all          # 能源与资源、贸易、灾害（须在 china_data 之后运行）
 python -m scripts.check_china

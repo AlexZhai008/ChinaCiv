@@ -355,7 +355,6 @@ export async function mount(ctx) {
     srcEl.innerHTML = sourcesHtml(data, srcIds, [
       "A blank means a comparable statistic was unavailable.",
       `City and province figures: ${esc(data.vintage)}. Regional figures: ${esc(data.countyVintage)}.`,
-      "Alaska and Hawaii are not on the map, so they are not in the tables.",
       ...(st.level === "counties" && data.countiesOffMap ? [`${int(data.countiesOffMap)} small counties are smaller than one hex: they are in the table and chart but cannot be outlined on the map.`] : []),
     ]);
   }
