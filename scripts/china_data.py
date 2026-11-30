@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 import json
 import math
+import re
 from pathlib import Path
 
 from pipeline.build.infrastructure import links_of, sample_cells
@@ -366,6 +367,25 @@ def build_area_metrics(world, ids, cities, stats, census):
     return [f["key"] for f in fields], fields, [[r.get(f["key"]) for f in fields] for r in rows], lenses
 
 
+ROAD_TRUNK = re.compile(r"^G[1-9]\d?$")          # national trunk expressways G1-G99
+ROAD_CONNECTOR = re.compile(r"^G(\d{3,4}|[1-9]\d?[A-Z]\d*)$")  # G0111, G1511, G4W2 ...
+
+
+def road_class(ref):
+    """Mirror USACIV's Interstate / major-highway split for China's expressways.
+
+    Class 0: national trunk lines (G1-G99). Class 1: national connectors and
+    alternates (4-digit G routes, G4W2). Provincial S routes and unnumbered OSM
+    pieces return None and are left off the map, as USACIV leaves off minor roads.
+    """
+    best = None
+    for token in (ref or "").replace(";", " ").split():
+        cls = 0 if ROAD_TRUNK.match(token) else 1 if ROAD_CONNECTOR.match(token) else None
+        if cls is not None and (best is None or cls < best[0]):
+            best = (cls, token)
+    return best
+
+
 def build_transport(geodata, projection, grid, owner, points):
     def network(files, road=False):
         edges = {}
@@ -375,6 +395,11 @@ def build_transport(geodata, projection, grid, owner, points):
                 g = feature["geometry"]
                 lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
                 label = p.get("ref") or p.get("name")
+                if road:
+                    picked = road_class(p.get("ref"))
+                    if picked is None:
+                        continue
+                    tier, label = picked
                 for line in lines:
                     xy = [projection.forward(*point[:2]) for point in line]
                     # Like USACIV, derive links from the whole line before filtering
@@ -383,7 +408,9 @@ def build_transport(geodata, projection, grid, owner, points):
                         for a, b in links_of(grid, run):
                             if owner[a] == -2 or owner[b] == -2 or (owner[a] < 0 and owner[b] < 0):
                                 continue
-                            edges.setdefault((a, b), [a, b, tier, label] if road else [a, b, tier])
+                            old = edges.get((a, b))
+                            if old is None or tier < old[2]:
+                                edges[(a, b)] = [a, b, tier, label] if road else [a, b, tier]
         return [edges[key] for key in sorted(edges)]
 
     airports = [dict(item, hub=None, city=p.get("caac_name"), enplanements=p.get("pax"),
@@ -397,11 +424,13 @@ def build_transport(geodata, projection, grid, owner, points):
     return dict(version=1, vintage={"roads": "OpenStreetMap snapshot", "rail": "OpenStreetMap snapshot",
                                     "ports": "MOT 2025", "airports": "CAAC 2025"},
                 sources=["poi_osm_motorway", "poi_osm_rail", "poi_mot_ports", "poi_caac_airports", "poi_ourairports"],
-                rules={"roads": "OpenStreetMap expressway geometry shown as 25 km radius hex links.",
+                rules={"roads": "OpenStreetMap expressways shown as 25 km radius hex links. Class 0: national trunk "
+                                "expressways G1-G99. Class 1: national connector routes (four-digit G numbers). "
+                                "Provincial S routes and unnumbered pieces are left off.",
                        "rail": "OpenStreetMap mapped high-speed and conventional main lines shown as hex links.",
                        "ports": "MOT cargo throughput in metric tonnes. Ports with only a city-centre estimate appear in the table only.",
                        "airports": "CAAC passenger throughput includes arrivals and departures."},
-                road_classes=[dict(id="interstate", name="Expressway")], hubs={},
+                road_classes=[dict(id="interstate", name="National trunk expressway"), dict(id="major", name="National connector expressway")], hubs={},
                 rail_tiers=[dict(id="main", name="High-speed rail"), dict(id="secondary", name="Conventional rail")],
                 roads=network(["motorways"], road=True), rail=network(["hsr_lines", "rail_lines"]),
                 airports=airports, ports=ports)
