@@ -1,0 +1,224 @@
+{
+  "year": 2024,
+  "unit": "现价人民币亿元",
+  "title": "《2025年城口统计年鉴》表14.2 全国各省（自治区、直辖市）国民经济主要指标（2024年）",
+  "provinces": {
+    "110000": {
+      "gdp": 49843,
+      "gdp_primary": 116,
+      "gdp_secondary": 7227,
+      "gdp_tertiary": 42500,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "120000": {
+      "gdp": 18024,
+      "gdp_primary": 284,
+      "gdp_secondary": 6214,
+      "gdp_tertiary": 11526,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "130000": {
+      "gdp": 47527,
+      "gdp_primary": 4522,
+      "gdp_secondary": 17470,
+      "gdp_tertiary": 25534,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "210000": {
+      "gdp": 32613,
+      "gdp_primary": 2566,
+      "gdp_secondary": 11503,
+      "gdp_tertiary": 18544,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "310000": {
+      "gdp": 53927,
+      "gdp_primary": 100,
+      "gdp_secondary": 11638,
+      "gdp_tertiary": 42189,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "320000": {
+      "gdp": 137008,
+      "gdp_primary": 5245,
+      "gdp_secondary": 59180,
+      "gdp_tertiary": 72583,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "330000": {
+      "gdp": 90131,
+      "gdp_primary": 2586,
+      "gdp_secondary": 34783,
+      "gdp_tertiary": 52761,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "350000": {
+      "gdp": 57761,
+      "gdp_primary": 3288,
+      "gdp_secondary": 24713,
+      "gdp_tertiary": 29760,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "370000": {
+      "gdp": 98566,
+      "gdp_primary": 6617,
+      "gdp_secondary": 39609,
+      "gdp_tertiary": 52340,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "440000": {
+      "gdp": 141634,
+      "gdp_primary": 5837,
+      "gdp_secondary": 54365,
+      "gdp_tertiary": 81431,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "460000": {
+      "gdp": 7936,
+      "gdp_primary": 1628,
+      "gdp_secondary": 1498,
+      "gdp_tertiary": 4810,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "140000": {
+      "gdp": 25495,
+      "gdp_primary": 1392,
+      "gdp_secondary": 11021,
+      "gdp_tertiary": 13081,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "220000": {
+      "gdp": 14361,
+      "gdp_primary": 1590,
+      "gdp_secondary": 4578,
+      "gdp_tertiary": 8194,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "230000": {
+      "gdp": 16477,
+      "gdp_primary": 3203,
+      "gdp_secondary": 4147,
+      "gdp_tertiary": 9126,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "340000": {
+      "gdp": 50625,
+      "gdp_primary": 3566,
+      "gdp_secondary": 19607,
+      "gdp_tertiary": 27452,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "360000": {
+      "gdp": 34202,
+      "gdp_primary": 2605,
+      "gdp_secondary": 13689,
+      "gdp_tertiary": 17909,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "410000": {
+      "gdp": 63590,
+      "gdp_primary": 5491,
+      "gdp_secondary": 24346,
+      "gdp_tertiary": 33752,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "420000": {
+      "gdp": 60013,
+      "gdp_primary": 5462,
+      "gdp_secondary": 21574,
+      "gdp_tertiary": 32977,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "430000": {
+      "gdp": 53231,
+      "gdp_primary": 4900,
+      "gdp_secondary": 19535,
+      "gdp_tertiary": 28797,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "500000": {
+      "gdp": 32193,
+      "gdp_primary": 2136,
+      "gdp_secondary": 11691,
+      "gdp_tertiary": 18367,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "510000": {
+      "gdp": 64697,
+      "gdp_primary": 5620,
+      "gdp_secondary": 22817,
+      "gdp_tertiary": 36260,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "520000": {
+      "gdp": 22667,
+      "gdp_primary": 2972,
+      "gdp_secondary": 7098,
+      "gdp_tertiary": 12598,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "530000": {
+      "gdp": 31534,
+      "gdp_primary": 4193,
+      "gdp_secondary": 10330,
+      "gdp_tertiary": 17011,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "540000": {
+      "gdp": 2765,
+      "gdp_primary": 248,
+      "gdp_secondary": 1016,
+      "gdp_tertiary": 1501,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "610000": {
+      "gdp": 35539,
+      "gdp_primary": 2622,
+      "gdp_secondary": 14519,
+      "gdp_tertiary": 18398,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "620000": {
+      "gdp": 13003,
+      "gdp_primary": 1622,
+      "gdp_secondary": 4436,
+      "gdp_tertiary": 6945,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "630000": {
+      "gdp": 3951,
+      "gdp_primary": 359,
+      "gdp_secondary": 1662,
+      "gdp_tertiary": 1929,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "640000": {
+      "gdp": 5503,
+      "gdp_primary": 451,
+      "gdp_secondary": 2335,
+      "gdp_tertiary": 2716,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "650000": {
+      "gdp": 20534,
+      "gdp_primary": 2572,
+      "gdp_secondary": 8136,
+      "gdp_tertiary": 9826,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "150000": {
+      "gdp": 26315,
+      "gdp_primary": 2873,
+      "gdp_secondary": 11604,
+      "gdp_tertiary": 11838,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    },
+    "450000": {
+      "gdp": 28649,
+      "gdp_primary": 4752,
+      "gdp_secondary": 9301,
+      "gdp_tertiary": 14597,
+      "source": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf"
+    }
+  }
+}

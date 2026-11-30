@@ -1,0 +1,1461 @@
+{
+  "year": 2020,
+  "national": {
+    "age": [
+      17.95,
+      63.35,
+      18.7,
+      13.5
+    ],
+    "education": [
+      15467,
+      15088,
+      34507,
+      24767
+    ],
+    "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+    "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+  },
+  "provinces": {
+    "110000": {
+      "age": [
+        11.84,
+        68.53,
+        19.63,
+        13.3
+      ],
+      "education": [
+        41980,
+        17593,
+        23289,
+        10503
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "120000": {
+      "age": [
+        13.47,
+        64.87,
+        21.66,
+        14.75
+      ],
+      "education": [
+        26940,
+        17719,
+        32294,
+        16123
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "130000": {
+      "age": [
+        20.22,
+        59.92,
+        19.85,
+        13.92
+      ],
+      "education": [
+        12418,
+        13861,
+        39950,
+        24664
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "140000": {
+      "age": [
+        16.35,
+        64.72,
+        18.92,
+        12.9
+      ],
+      "education": [
+        17358,
+        16485,
+        38950,
+        19506
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "150000": {
+      "age": [
+        14.04,
+        66.17,
+        19.78,
+        13.05
+      ],
+      "education": [
+        18688,
+        14814,
+        33861,
+        23627
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "210000": {
+      "age": [
+        11.12,
+        63.16,
+        25.72,
+        17.42
+      ],
+      "education": [
+        18216,
+        14670,
+        42799,
+        18888
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "220000": {
+      "age": [
+        11.71,
+        65.23,
+        23.06,
+        15.61
+      ],
+      "education": [
+        16738,
+        17080,
+        38234,
+        22318
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "230000": {
+      "age": [
+        10.32,
+        66.46,
+        23.22,
+        15.61
+      ],
+      "education": [
+        14793,
+        15525,
+        42793,
+        21863
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "310000": {
+      "age": [
+        9.8,
+        66.82,
+        23.38,
+        16.28
+      ],
+      "education": [
+        33872,
+        19020,
+        28935,
+        11929
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "320000": {
+      "age": [
+        15.21,
+        62.95,
+        21.84,
+        16.2
+      ],
+      "education": [
+        18663,
+        16191,
+        33308,
+        22742
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "330000": {
+      "age": [
+        13.45,
+        67.86,
+        18.7,
+        13.27
+      ],
+      "education": [
+        16990,
+        14555,
+        32706,
+        26384
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "340000": {
+      "age": [
+        19.24,
+        61.96,
+        18.79,
+        15.01
+      ],
+      "education": [
+        13280,
+        13294,
+        33724,
+        26875
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "350000": {
+      "age": [
+        19.32,
+        64.7,
+        15.98,
+        11.1
+      ],
+      "education": [
+        14148,
+        14212,
+        32218,
+        28031
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "360000": {
+      "age": [
+        21.96,
+        61.17,
+        16.87,
+        11.89
+      ],
+      "education": [
+        11897,
+        15145,
+        35501,
+        27514
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "370000": {
+      "age": [
+        18.78,
+        60.32,
+        20.9,
+        15.13
+      ],
+      "education": [
+        14384,
+        14334,
+        35778,
+        23693
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "410000": {
+      "age": [
+        23.14,
+        58.79,
+        18.08,
+        13.49
+      ],
+      "education": [
+        11744,
+        15239,
+        37518,
+        24557
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "420000": {
+      "age": [
+        16.31,
+        63.26,
+        20.42,
+        14.59
+      ],
+      "education": [
+        15502,
+        17428,
+        34280,
+        23520
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "430000": {
+      "age": [
+        19.52,
+        60.6,
+        19.88,
+        14.81
+      ],
+      "education": [
+        12239,
+        17776,
+        35636,
+        25214
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "440000": {
+      "age": [
+        18.85,
+        68.8,
+        12.35,
+        8.58
+      ],
+      "education": [
+        15699,
+        18224,
+        35484,
+        20676
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "450000": {
+      "age": [
+        23.63,
+        59.69,
+        16.69,
+        12.2
+      ],
+      "education": [
+        10806,
+        12962,
+        36388,
+        27855
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "460000": {
+      "age": [
+        19.97,
+        65.38,
+        14.65,
+        10.43
+      ],
+      "education": [
+        13919,
+        15561,
+        40174,
+        19701
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "500000": {
+      "age": [
+        15.91,
+        62.22,
+        21.87,
+        17.08
+      ],
+      "education": [
+        15412,
+        15956,
+        30582,
+        29894
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "510000": {
+      "age": [
+        16.1,
+        62.19,
+        21.71,
+        16.93
+      ],
+      "education": [
+        13267,
+        13301,
+        31443,
+        31317
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "520000": {
+      "age": [
+        23.97,
+        60.65,
+        15.38,
+        11.56
+      ],
+      "education": [
+        10952,
+        9951,
+        30464,
+        31921
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "530000": {
+      "age": [
+        19.57,
+        65.52,
+        14.91,
+        10.75
+      ],
+      "education": [
+        11601,
+        10338,
+        29241,
+        35667
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "540000": {
+      "age": [
+        24.53,
+        66.95,
+        8.52,
+        5.67
+      ],
+      "education": [
+        11019,
+        7051,
+        15757,
+        32108
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "610000": {
+      "age": [
+        17.33,
+        63.46,
+        19.2,
+        13.32
+      ],
+      "education": [
+        18397,
+        15581,
+        33979,
+        21686
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "620000": {
+      "age": [
+        19.4,
+        63.57,
+        17.03,
+        12.58
+      ],
+      "education": [
+        14506,
+        12937,
+        27423,
+        29808
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "630000": {
+      "age": [
+        20.81,
+        67.04,
+        12.14,
+        8.68
+      ],
+      "education": [
+        14880,
+        10568,
+        24344,
+        32725
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "640000": {
+      "age": [
+        20.38,
+        66.09,
+        13.52,
+        9.62
+      ],
+      "education": [
+        17340,
+        13432,
+        29717,
+        26111
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "650000": {
+      "age": [
+        22.46,
+        66.26,
+        11.28,
+        7.76
+      ],
+      "education": [
+        16536,
+        13208,
+        31559,
+        28405
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    }
+  },
+  "cities": {
+    "110000": {
+      "age": [
+        11.84,
+        68.53,
+        19.63,
+        13.3
+      ],
+      "education": [
+        41980,
+        17593,
+        23289,
+        10503
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "120000": {
+      "age": [
+        13.47,
+        64.87,
+        21.66,
+        14.75
+      ],
+      "education": [
+        26940,
+        17719,
+        32294,
+        16123
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "310000": {
+      "age": [
+        9.8,
+        66.82,
+        23.38,
+        16.28
+      ],
+      "education": [
+        33872,
+        19020,
+        28935,
+        11929
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "500000": {
+      "age": [
+        15.91,
+        62.22,
+        21.87,
+        17.08
+      ],
+      "education": [
+        15412,
+        15956,
+        30582,
+        29894
+      ],
+      "age_source": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+      "education_source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html"
+    },
+    "510100": {
+      "age": [
+        13.28,
+        68.74,
+        17.98,
+        13.62
+      ],
+      "education": [
+        25582,
+        16186,
+        28324,
+        21802
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510300": {
+      "age": [
+        15.77,
+        56.89,
+        27.34,
+        21.29
+      ],
+      "education": [
+        9484,
+        12836,
+        34694,
+        33570
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510400": {
+      "age": [
+        14.0,
+        66.24,
+        19.76,
+        15.88
+      ],
+      "education": [
+        15476,
+        15078,
+        30775,
+        27624
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510500": {
+      "age": [
+        18.23,
+        58.78,
+        22.99,
+        17.65
+      ],
+      "education": [
+        8410,
+        12186,
+        31690,
+        37582
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510600": {
+      "age": [
+        13.06,
+        61.13,
+        25.81,
+        20.25
+      ],
+      "education": [
+        11882,
+        13114,
+        32693,
+        32326
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510700": {
+      "age": [
+        14.13,
+        62.16,
+        23.71,
+        18.36
+      ],
+      "education": [
+        12959,
+        13759,
+        32089,
+        30873
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510800": {
+      "age": [
+        15.37,
+        60.13,
+        24.5,
+        18.81
+      ],
+      "education": [
+        10242,
+        13604,
+        29837,
+        34743
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "510900": {
+      "age": [
+        15.52,
+        59.29,
+        25.19,
+        19.85
+      ],
+      "education": [
+        7475,
+        12933,
+        35840,
+        32847
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511000": {
+      "age": [
+        15.55,
+        59.22,
+        25.23,
+        20.03
+      ],
+      "education": [
+        8057,
+        12290,
+        36909,
+        33370
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511100": {
+      "age": [
+        14.11,
+        61.39,
+        24.5,
+        19.19
+      ],
+      "education": [
+        10584,
+        12834,
+        32642,
+        34703
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511300": {
+      "age": [
+        15.72,
+        58.28,
+        26.0,
+        20.69
+      ],
+      "education": [
+        8825,
+        13348,
+        33385,
+        32568
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511400": {
+      "age": [
+        14.01,
+        61.26,
+        24.73,
+        20.02
+      ],
+      "education": [
+        9600,
+        11957,
+        34277,
+        34095
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511500": {
+      "age": [
+        18.73,
+        60.7,
+        20.57,
+        15.76
+      ],
+      "education": [
+        9621,
+        12325,
+        31749,
+        37020
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511600": {
+      "age": [
+        17.55,
+        57.65,
+        24.8,
+        19.57
+      ],
+      "education": [
+        6508,
+        12189,
+        34110,
+        36644
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511700": {
+      "age": [
+        17.29,
+        60.35,
+        22.36,
+        17.96
+      ],
+      "education": [
+        6920,
+        13781,
+        38231,
+        32018
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511800": {
+      "age": [
+        15.39,
+        63.16,
+        21.45,
+        17.01
+      ],
+      "education": [
+        10649,
+        12131,
+        35654,
+        31762
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "511900": {
+      "age": [
+        17.35,
+        58.19,
+        24.46,
+        19.67
+      ],
+      "education": [
+        8615,
+        15868,
+        32890,
+        32948
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "512000": {
+      "age": [
+        16.75,
+        55.06,
+        28.19,
+        22.62
+      ],
+      "education": [
+        6177,
+        10195,
+        37083,
+        35685
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "513200": {
+      "age": [
+        18.87,
+        66.8,
+        14.33,
+        10.81
+      ],
+      "education": [
+        13191,
+        8261,
+        21614,
+        36097
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "513300": {
+      "age": [
+        22.99,
+        65.65,
+        11.36,
+        8.36
+      ],
+      "education": [
+        10486,
+        7249,
+        14603,
+        38870
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "513400": {
+      "age": [
+        27.64,
+        59.92,
+        12.44,
+        9.49
+      ],
+      "education": [
+        6776,
+        6861,
+        22732,
+        41783
+      ],
+      "age_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+      "education_source": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf"
+    },
+    "440100": {
+      "age": [
+        13.87,
+        74.72,
+        11.41,
+        7.82
+      ],
+      "education": [
+        27277,
+        22005,
+        29480,
+        13777
+      ],
+      "age_source": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/glpcgb/content/post_8540187.html",
+      "education_source": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/glpcgb/content/post_8540185.html"
+    },
+    "440300": {
+      "age": [
+        15.11,
+        79.53,
+        5.36,
+        3.22
+      ],
+      "education": [
+        28849,
+        20695,
+        31220,
+        11512
+      ],
+      "age_source": "https://www.sz.gov.cn/zfgb/2021/gb1199/content/post_8806392.html",
+      "education_source": "https://www.sz.gov.cn/zfgb/2021/gb1199/content/post_8806392.html"
+    },
+    "420100": {
+      "age": [
+        13.05,
+        69.72,
+        17.23,
+        11.81
+      ],
+      "education": [
+        33867,
+        19690,
+        25342,
+        13649
+      ],
+      "age_source": "https://tjj.wuhan.gov.cn/tjfw/tjgb/202105/t20210528_1707401.shtml",
+      "education_source": "https://tjj.wuhan.gov.cn/tjfw/tjgb/202105/t20210528_1707414.shtml"
+    },
+    "330100": {
+      "age": [
+        13.02,
+        70.12,
+        16.87,
+        11.66
+      ],
+      "education": [
+        29317,
+        15366,
+        26227,
+        20642
+      ],
+      "age_source": "https://hangzhou.zjol.com.cn/jrsd/bwzg/202105/t20210518_22542832.shtml",
+      "education_source": "https://hangzhou.zjol.com.cn/jrsd/bwzg/202105/t20210518_22542832.shtml"
+    },
+    "320100": {
+      "age": [
+        12.75,
+        68.27,
+        18.98,
+        13.7
+      ],
+      "education": [
+        35229,
+        17201,
+        23055,
+        15947
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320200": {
+      "age": [
+        12.96,
+        67.29,
+        19.75,
+        14.65
+      ],
+      "education": [
+        21867,
+        16888,
+        35680,
+        18703
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320300": {
+      "age": [
+        22.36,
+        58.13,
+        19.51,
+        14.72
+      ],
+      "education": [
+        12969,
+        13887,
+        35557,
+        26736
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320400": {
+      "age": [
+        13.26,
+        66.73,
+        20.01,
+        14.88
+      ],
+      "education": [
+        20690,
+        16306,
+        36656,
+        18871
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320500": {
+      "age": [
+        13.55,
+        69.49,
+        16.96,
+        12.44
+      ],
+      "education": [
+        22514,
+        16813,
+        32753,
+        19614
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320600": {
+      "age": [
+        10.9,
+        59.09,
+        30.01,
+        22.67
+      ],
+      "education": [
+        14904,
+        15134,
+        36861,
+        25483
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320700": {
+      "age": [
+        21.4,
+        58.2,
+        20.4,
+        14.63
+      ],
+      "education": [
+        14661,
+        18593,
+        31501,
+        24205
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320800": {
+      "age": [
+        17.7,
+        59.5,
+        22.79,
+        16.42
+      ],
+      "education": [
+        12825,
+        15458,
+        35079,
+        26215
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "320900": {
+      "age": [
+        15.03,
+        57.64,
+        27.32,
+        19.88
+      ],
+      "education": [
+        10691,
+        16016,
+        36503,
+        26451
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "321000": {
+      "age": [
+        11.57,
+        62.42,
+        26.01,
+        19.99
+      ],
+      "education": [
+        17465,
+        15444,
+        32599,
+        24847
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "321100": {
+      "age": [
+        11.89,
+        64.55,
+        23.56,
+        17.51
+      ],
+      "education": [
+        19134,
+        17308,
+        35169,
+        20975
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "321200": {
+      "age": [
+        12.36,
+        59.39,
+        28.25,
+        22.01
+      ],
+      "education": [
+        15119,
+        15330,
+        33674,
+        26890
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "321300": {
+      "age": [
+        23.48,
+        57.94,
+        18.58,
+        13.56
+      ],
+      "education": [
+        10884,
+        16826,
+        32055,
+        27996
+      ],
+      "age_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+      "education_source": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html"
+    },
+    "420200": {
+      "age": [
+        21.87,
+        61.11,
+        17.02,
+        12.54
+      ],
+      "education": [
+        12241,
+        15470,
+        34847,
+        25336
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420300": {
+      "age": [
+        18.7,
+        62.28,
+        19.03,
+        14.08
+      ],
+      "education": [
+        12174,
+        15919,
+        32750,
+        29152
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420500": {
+      "age": [
+        11.72,
+        63.33,
+        24.95,
+        17.93
+      ],
+      "education": [
+        15077,
+        22856,
+        33237,
+        22623
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420600": {
+      "age": [
+        17.43,
+        61.87,
+        20.7,
+        14.89
+      ],
+      "education": [
+        10769,
+        16868,
+        38249,
+        24932
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420700": {
+      "age": [
+        18.0,
+        63.47,
+        18.54,
+        13.63
+      ],
+      "education": [
+        13815,
+        18376,
+        34078,
+        23945
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420800": {
+      "age": [
+        13.56,
+        63.6,
+        22.84,
+        16.16
+      ],
+      "education": [
+        12935,
+        24492,
+        35862,
+        20477
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "420900": {
+      "age": [
+        16.75,
+        62.42,
+        20.83,
+        15.09
+      ],
+      "education": [
+        8262,
+        13931,
+        40779,
+        26607
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "421000": {
+      "age": [
+        15.19,
+        61.12,
+        23.69,
+        16.56
+      ],
+      "education": [
+        10225,
+        15098,
+        38278,
+        27171
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "421100": {
+      "age": [
+        19.25,
+        59.39,
+        21.36,
+        15.61
+      ],
+      "education": [
+        8585,
+        14002,
+        35558,
+        29165
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "421200": {
+      "age": [
+        21.7,
+        60.65,
+        17.65,
+        12.42
+      ],
+      "education": [
+        9145,
+        16764,
+        37544,
+        25407
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "421300": {
+      "age": [
+        17.92,
+        61.18,
+        20.91,
+        14.63
+      ],
+      "education": [
+        8185,
+        19273,
+        38569,
+        23259
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "422800": {
+      "age": [
+        17.92,
+        61.53,
+        20.55,
+        15.74
+      ],
+      "education": [
+        9241,
+        15906,
+        36118,
+        30053
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "429004": {
+      "age": [
+        16.42,
+        60.71,
+        22.87,
+        15.96
+      ],
+      "education": [
+        8812,
+        16353,
+        37788,
+        26932
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "429005": {
+      "age": [
+        14.54,
+        62.77,
+        22.7,
+        16.16
+      ],
+      "education": [
+        12005,
+        19383,
+        37365,
+        22885
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "429006": {
+      "age": [
+        17.26,
+        56.94,
+        25.81,
+        17.96
+      ],
+      "education": [
+        6519,
+        13192,
+        40568,
+        29275
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    },
+    "429021": {
+      "age": [
+        14.88,
+        63.31,
+        21.81,
+        16.38
+      ],
+      "education": [
+        12902,
+        13356,
+        25960,
+        34275
+      ],
+      "age_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+      "education_source": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml"
+    }
+  },
+  "age_columns": [
+    "0—14岁",
+    "15—59岁",
+    "60岁及以上",
+    "其中：65岁及以上"
+  ],
+  "age_unit": "占常住人口比例（%）",
+  "education_columns": [
+    "大专及以上",
+    "高中（含中专）",
+    "初中",
+    "小学"
+  ],
+  "education_unit": "每10万常住人口中的人数（各学段含在校生、毕业生和肄业生）"
+}

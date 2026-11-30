@@ -1,0 +1,47 @@
+# ChinaCiv 中国文明地图
+
+这是 Andrej Karpathy 的 [USACIV](https://karpathy.ai/usaciv/) 中国数据移植版。保留了原版 Canvas 六边形地图、美术、迷你地图、地图指针和触屏交互、排行榜、城市视图、专题顾问、Explorer 以及 URL 和 PNG 分享。原版代码和许可证保留在本目录。[上游源码](https://karpathy.ai/usaciv/usaciv-source.zip) · [MIT 许可证](LICENSE)
+
+## 运行
+
+在此目录启动静态文件服务，然后打开 [本地网站](http://127.0.0.1:8765/)。生成数据已内置。
+
+网站首次打开为简体中文。使用顶栏的 English 或简体中文按钮切换，浏览器会记住语言偏好。切换后返回全国地图首页。
+
+```powershell
+python -m http.server 8765 --bind 127.0.0.1 --directory web
+```
+
+## 中国数据
+
+- 34 个省级单元、370 个地级或同级制图单元。2024 年 GDP 覆盖 237 个城市单元，常住人口覆盖 224 个。港澳台各指标的年份和人口口径按各自来源记录，缺少 2024 同年数据时对应排行留空。全国统计按国家统计局公报口径。
+- Food、Production、Gold 分别对应第一产业增加值、第二产业增加值和 GDP。Science 和 Culture 是有定位记录的普通本科高校和世界遗产项目计数。城市产业区对比城市和全国的同年增加值占比。
+- 城市七普年龄和教育分布来自全国、省市统计公报。人口图标展示百分比分布。通勤、职业、收入等缺少可比城市数据时留空。
+- 机场和港口吞吐量来自民航局、交通运输部。铁路和道路使用 OpenStreetMap，将线段投影后归并为网格边。主地图使用原版的公路、铁路、港口、机场和奇观样式。普通本科高校纳入统计产出。机场客运量是吞吐量，港口货物使用公吨。部分港口位置以所在城市近似。
+- 地形用 NOAA ETOPO1。地表分类取自 ESA WorldCover 2021 的 334 张源瓦片，按 0.05° 采样。六边形内的地类比例为近似取样结果。原版的局部区域视图可放大到六边形，地图基础分辨率仍是 25 公里半径。[WorldCover 来源与许可](scripts/inputs/landcover.json)
+- DataV 行政区作为研究用可视化几何，地图需要按有关要求审核和确认来源许可后再公开发布。港澳等小区域显示位置和数据，单元可能没有独占六边形。
+
+## 清洗与重建
+
+固定从 [iamchina 数据快照](https://github.com/AlexZhai008/iamchina/tree/9cd1ddbab71ac9924edf0d1239fa48b49f64c32f/web/data) 读取中国地理和指标，并沿用其逐条来源、年份和已下载文件校验记录。国家 GDP 和分省三次产业另核对官方最终核实表及分地区年鉴表。补充七普、分省 GDP 和下载清单在 [scripts/inputs](scripts/inputs)。
+
+```powershell
+git clone https://github.com/AlexZhai008/iamchina.git ../chinaciv-source-data
+git -C ../chinaciv-source-data checkout 9cd1ddbab71ac9924edf0d1239fa48b49f64c32f
+python -m pip install numpy pillow "shapely>=2"
+python -m scripts.china_world --data ../chinaciv-source-data/web/data --cache data/raw/chinaciv --classified-cover scripts/inputs/landcover.png
+python -m scripts.china_data --source ../chinaciv-source-data/web/data --world-index data/china_world_index.json
+python -m scripts.check_china
+```
+
+地理脚本将已缓存的地形与地表样本投影到等积六边形，记录输入来源和 SHA-256。统计脚本统一单位，按行政区代码空间关联，按同年指标计算排名，把未知值写为 null，为原版界面生成数据。上游 `pipeline/` 与 `tests/` 保留，用于理解和验证原版接口。中国数据验证入口是 `scripts.check_china`。如需重新下载源瓦片，可安装 rasterio 后执行 `python -m scripts.fetch_worldcover`。
+
+## 当前覆盖
+
+- [x] 全国地图、城市搜索、公路、铁路、机场、港口及世界遗产地标。
+- [x] 城市经济、同类城市、年龄与教育样本、城市专题、地图联动表格和散点图。
+- [x] 原版信息面板、分享、响应式交互。
+- [ ] 全国逐县统计与更多城市可比较的职业、通勤和房价口径。
+- [ ] 有明确复用条件的全国地区间货物流量、电厂和矿产等同口径专题输入。
+
+[USACIV 原版说明](README.usaciv.md)

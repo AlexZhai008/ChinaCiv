@@ -1,0 +1,100 @@
+{
+  "guangdong-age.pdf": {
+    "url": "https://stats.gd.gov.cn/attachment/0/421/421377/3284457.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "guangdong-education.pdf": {
+    "url": "https://stats.gd.gov.cn/attachment/0/421/421378/3284458.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "hubei-age.html": {
+    "url": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560276.shtml",
+    "bytes": 41700,
+    "sha256": "6a90d4edd4ee1c4044a42454f0a8e1010b652e600398cea40497605a29132f39",
+    "retrieved": "2026-11-30T02:24:41+00:00"
+  },
+  "hubei-education.html": {
+    "url": "https://tjj.hubei.gov.cn/tjsj/tjgb/pcgb/wnpc/qrp/202105/t20210526_3560295.shtml",
+    "bytes": 46985,
+    "sha256": "c24e009040edab46e75e2cf80fc0767f282eb1b5fceb0fb9c0b7781f0bd3d15b",
+    "retrieved": "2026-11-30T02:24:41+00:00"
+  },
+  "jiangsu-age.html": {
+    "url": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691498.html",
+    "bytes": 49460,
+    "sha256": "3e1c1a087c143c8c50cf6c4ecb95cf4f19c1a85b1d22232d585757bfbcac094d",
+    "retrieved": "2026-11-30T02:25:50+00:00"
+  },
+  "jiangsu-education.html": {
+    "url": "https://tj.jiangsu.gov.cn/art/2021/5/18/art_87707_10691499.html",
+    "bytes": 68954,
+    "sha256": "3dcda12540e5a193b232b834e995c8b436bb185750ab4e89e30260af55685071",
+    "retrieved": "2026-11-30T02:25:51+00:00"
+  },
+  "nbs-age.html": {
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901085.html",
+    "bytes": 299940,
+    "sha256": "b62720c876d59755a98a560a95c8e2a0a495af45ea2a86783ee19fa27d8d9317",
+    "retrieved": "2026-11-30T02:22:33+00:00"
+  },
+  "nbs-education.html": {
+    "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817201.html",
+    "bytes": 164181,
+    "sha256": "b7002e4e4a5ccf97ad4aafe6679225b08041ea6811c7e4e51f01d8590d562c4a",
+    "retrieved": "2026-11-30T02:22:34+00:00"
+  },
+  "sichuan-age.pdf": {
+    "url": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0104.pdf",
+    "bytes": 231870,
+    "sha256": "92ec74c702cfc478360f6fc906e89b0363470de0ea52ef7f1100c484d1be9459",
+    "retrieved": "2026-11-30T02:22:09+00:00"
+  },
+  "sichuan-education.pdf": {
+    "url": "https://tjj.sc.gov.cn/scstjj/rkpcnew/2020/zk/html/fu0105.pdf",
+    "bytes": 234292,
+    "sha256": "6ae1baf0c16850816fac0498a180418ef0cc9c5559e9ac3ef402c5d4a6260a34",
+    "retrieved": "2026-11-30T02:22:09+00:00"
+  },
+  "gdp-2024.pdf": {
+    "url": "https://cqck.gov.cn/zwgk_270/fdzdgknr/tjxx_55116/sjfb/tjnj/202605/W020260511617095580150.pdf",
+    "bytes": 890905,
+    "sha256": "9b97b66dfe94805bbc9a6661e7b1067547c535f121182cda4faf38387de55137",
+    "retrieved": "2026-11-30T02:22:12+00:00"
+  },
+  "guangzhou-age.html": {
+    "url": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/glpcgb/content/post_8540187.html",
+    "bytes": 24421,
+    "sha256": "7c4f47e5af50d726a6cca27d5c32d73fce2a3f54a9f3107775dfdbbcb250fd3a",
+    "retrieved": "2026-11-30T02:22:09+00:00"
+  },
+  "guangzhou-education.html": {
+    "url": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/glpcgb/content/post_8540185.html",
+    "bytes": 25386,
+    "sha256": "69fa565e539f26a1eec4d7a928d5de422c8a279ece377d8d07b6daaa64ca558c",
+    "retrieved": "2026-11-30T02:22:09+00:00"
+  },
+  "shenzhen.html": {
+    "url": "https://www.sz.gov.cn/zfgb/2021/gb1199/content/post_8806392.html",
+    "bytes": 149449,
+    "sha256": "4deea88a15a66bc3b4eb0cbc10650c7ae5a1f9dc8f1d7c75d64981e7ba30b8b6",
+    "retrieved": "2026-11-30T02:22:35+00:00"
+  },
+  "wuhan-age.html": {
+    "url": "https://tjj.wuhan.gov.cn/tjfw/tjgb/202105/t20210528_1707401.shtml",
+    "bytes": 116881,
+    "sha256": "6c851228e22109d42d4df3d1b0a1d4059ca420fabd4ec47a5210c28511fefce1",
+    "retrieved": "2026-11-30T02:22:09+00:00"
+  },
+  "wuhan-education.html": {
+    "url": "https://tjj.wuhan.gov.cn/tjfw/tjgb/202105/t20210528_1707414.shtml",
+    "bytes": 127968,
+    "sha256": "2725e7177b6e95d7cb462f9ddb8d00745f848dc6c49b0f60956a8895fc13a771",
+    "retrieved": "2026-11-30T02:22:10+00:00"
+  },
+  "hangzhou.html": {
+    "url": "https://hangzhou.zjol.com.cn/jrsd/bwzg/202105/t20210518_22542832.shtml",
+    "bytes": 26454,
+    "sha256": "31ecd98968062c2e15faee31e20c3ee767daf1aeab0c6e0f5fe5f7a0466d85da",
+    "retrieved": "2026-11-30T02:22:12+00:00"
+  }
+}
