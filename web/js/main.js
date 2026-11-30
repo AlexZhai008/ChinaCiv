@@ -23,6 +23,11 @@ import { initLocale } from "./app/locale.js";
 
 initLocale();
 
+// Fresh visits can open a shared view. Reloading the current view starts at home.
+if (location.hash && performance.getEntriesByType("navigation")[0]?.type === "reload") {
+  history.replaceState(history.state, "", location.pathname + location.search);
+}
+
 const { drawStatic, drawOverlay, OCEAN_BG } = mapRender;
 
 async function loadJSON(name, optional = false) {

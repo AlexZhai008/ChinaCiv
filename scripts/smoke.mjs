@@ -97,11 +97,26 @@ try {
   assert.deepEqual(errors, []);
 
   const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const mobileHome = await phone.newPage();
+  await ready(mobileHome);
+  const homeView = await mobileHome.evaluate(() => {
+    const { x, y, scale } = window.__app.cam;
+    return [x, y, scale];
+  });
   const mobile = await phone.newPage();
-  await ready(mobile, englishUrl + "#city=310000&lens=gdp");
+  await ready(mobile, englishUrl + "#city=310000&lens=gdp&at=2800,1500,2");
   assert.equal(await mobile.evaluate(() => window.__app.state.selectedCity?.id), "310000");
   assert.equal(await mobile.evaluate(() => window.__app.state.lens?.id), "gdp");
   await mobile.locator("#city-panel").getByText("上海市", { exact: false }).first().waitFor();
+  assert.ok(await mobile.evaluate(() => window.__app.cam.scale) > homeView[2]);
+  await mobile.reload();
+  await mobile.waitForFunction(() => window.__app?.extensions?.length === 3);
+  assert.equal(new URL(mobile.url()).hash, "");
+  assert.equal(await mobile.locator("html").getAttribute("lang"), "en");
+  assert.deepEqual(await mobile.evaluate(() => {
+    const { cam, state } = window.__app;
+    return [cam.x, cam.y, cam.scale, state.selectedCity, state.selectedState, state.lens];
+  }), [...homeView, null, null, null]);
 
   const locale = await browser.newContext({ viewport: { width: 1440, height: 960 } });
   const localized = await locale.newPage();
@@ -131,7 +146,7 @@ try {
   assert.ok(toggle && toggle.x >= 0 && toggle.x + toggle.width <= 390, "Language control fits the phone viewport");
   assert.deepEqual(errors, []);
   console.log("Browser checks passed: map, Chinese search, city and census, report, lens and range selection, PNG share, six advisors, Explorer and mobile deep link.");
-  console.log("Language checks passed: Simplified Chinese default, English and back, persisted preference, and reset map state.");
+  console.log("State checks passed: refresh and language changes reset to the national view; fresh share links and language preference work.");
 } finally {
   await browser?.close();
   server?.close();
