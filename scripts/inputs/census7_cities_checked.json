@@ -1,0 +1,1440 @@
+{
+ "note": "第七次全国人口普查各地级单元年龄构成（%）与每 10 万人受教育程度人数：Codex 检索所得，每个数值均已在所引官方网页或文件原文中找到。",
+ "cities": {
+  "152900": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/zk2020/html/fu0105.pdf#page=1",
+      "sha256": "7392a84f1a80fcc2e7c17aa0891400879f448d007fb1116bc8b3d9d9c5833f10"
+     }
+    ],
+    "quotes": [
+     "阿拉善盟 | 25893 | 17458 | 28484 | 18277"
+    ],
+    "publisher": "内蒙古自治区统计局、内蒙古自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    25893,
+    17458,
+    28484,
+    18277
+   ],
+   "education_source": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/zk2020/html/fu0105.pdf#page=1"
+  },
+  "210100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+      "sha256": "4ea926b6951e01122be0955015cc514387ff66dfd0dc8e9b431ced7ef2520d6e"
+     },
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml",
+      "sha256": "3b3509ec98c2e0cbc7771c927d6a4e591ca99864cf2fcb42dc7652dc569b447f"
+     }
+    ],
+    "quotes": [
+     "沈阳市 | 11.4 | 65.36 | 23.24 | 15.47",
+     "沈阳市 | 27565 | 16741 | 37147 | 13144"
+    ],
+    "publisher": "辽宁省统计局、辽宁省第七次全国人口普查领导小组办公室；沈阳市统计局、沈阳市第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    11.4,
+    65.36,
+    23.24,
+    15.47
+   ],
+   "age_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+   "education": [
+    27565,
+    16741,
+    37147,
+    13144
+   ],
+   "education_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml"
+  },
+  "211100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml",
+      "sha256": "3b3509ec98c2e0cbc7771c927d6a4e591ca99864cf2fcb42dc7652dc569b447f"
+     }
+    ],
+    "quotes": [
+     "盘锦市 | 18908 | 16429 | 41773 | 17059"
+    ],
+    "publisher": "辽宁省统计局、辽宁省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    18908,
+    16429,
+    41773,
+    17059
+   ],
+   "education_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml"
+  },
+  "211300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+      "sha256": "4ea926b6951e01122be0955015cc514387ff66dfd0dc8e9b431ced7ef2520d6e"
+     },
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml",
+      "sha256": "3b3509ec98c2e0cbc7771c927d6a4e591ca99864cf2fcb42dc7652dc569b447f"
+     }
+    ],
+    "quotes": [
+     "朝阳市 | 14.15 | 61.52 | 24.33 | 15.96",
+     "朝阳市 | 11419 | 11840 | 41908 | 27458"
+    ],
+    "publisher": "辽宁省统计局、辽宁省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    14.15,
+    61.52,
+    24.33,
+    15.96
+   ],
+   "age_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+   "education": [
+    11419,
+    11840,
+    41908,
+    27458
+   ],
+   "education_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml"
+  },
+  "211400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+      "sha256": "4ea926b6951e01122be0955015cc514387ff66dfd0dc8e9b431ced7ef2520d6e"
+     },
+     {
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml",
+      "sha256": "3b3509ec98c2e0cbc7771c927d6a4e591ca99864cf2fcb42dc7652dc569b447f"
+     }
+    ],
+    "quotes": [
+     "葫芦岛市 | 12.9 | 61.55 | 25.55 | 17.48",
+     "葫芦岛市 | 11904 | 11718 | 46723 | 23607"
+    ],
+    "publisher": "辽宁省统计局、辽宁省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    12.9,
+    61.55,
+    25.55,
+    17.48
+   ],
+   "age_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818030070455/index.shtml",
+   "education": [
+    11904,
+    11718,
+    46723,
+    23607
+   ],
+   "education_source": "https://tjj.ln.gov.cn/tjj/tjsj/tjgb/rkpcgb/2023110818025942417/index.shtml"
+  },
+  "220200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+      "sha256": "b34df760de26c7f1c97b2b1da621827090619bab5a5d01c9117a0fb9dd441a3c"
+     },
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html",
+      "sha256": "9f0b16885075cf7f26cc683dbeee3c5fc3ebdee4d69add6dab1d9d9f9eed704e"
+     }
+    ],
+    "quotes": [
+     "吉林市 | 10.93 | 63.81 | 25.25 | 17.13",
+     "吉林市 | 15822 | 18923 | 37390 | 22314"
+    ],
+    "publisher": "吉林省统计局、吉林省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    10.93,
+    63.81,
+    25.25,
+    17.13
+   ],
+   "age_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+   "education": [
+    15822,
+    18923,
+    37390,
+    22314
+   ],
+   "education_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html"
+  },
+  "220400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+      "sha256": "b34df760de26c7f1c97b2b1da621827090619bab5a5d01c9117a0fb9dd441a3c"
+     },
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html",
+      "sha256": "9f0b16885075cf7f26cc683dbeee3c5fc3ebdee4d69add6dab1d9d9f9eed704e"
+     }
+    ],
+    "quotes": [
+     "辽源市 | 10.71 | 63.89 | 25.41 | 17.14",
+     "辽源市 | 10782 | 14358 | 45183 | 24477"
+    ],
+    "publisher": "吉林省统计局、吉林省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    10.71,
+    63.89,
+    25.41,
+    17.14
+   ],
+   "age_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+   "education": [
+    10782,
+    14358,
+    45183,
+    24477
+   ],
+   "education_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html"
+  },
+  "220500": {
+   "source": {
+    "files": [
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+      "sha256": "b34df760de26c7f1c97b2b1da621827090619bab5a5d01c9117a0fb9dd441a3c"
+     },
+     {
+      "url": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html",
+      "sha256": "9f0b16885075cf7f26cc683dbeee3c5fc3ebdee4d69add6dab1d9d9f9eed704e"
+     }
+    ],
+    "quotes": [
+     "通化市 | 11.24 | 62.86 | 25.90 | 17.53",
+     "通化市 | 13499 | 17669 | 38141 | 24867"
+    ],
+    "publisher": "吉林省统计局、吉林省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    11.24,
+    62.86,
+    25.9,
+    17.53
+   ],
+   "age_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637646.html",
+   "education": [
+    13499,
+    17669,
+    38141,
+    24867
+   ],
+   "education_source": "https://xxgk.jl.gov.cn/zsjg/tjj/xxgkmlqy/202211/t20221125_8637652.html"
+  },
+  "231100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.heihe.gov.cn/hhs/c103137/202106/c11_225368.shtml",
+      "sha256": "58708c5737737975483a0626ceecbbd1bf629f6693e499e3dcac84d9e797a00c"
+     }
+    ],
+    "quotes": [
+     "全市人口中，0-14岁的人口133236人，占10.36%；15-59岁的人口856543人，占66.58%；60岁及以上的人口296622人，占23.06%，其中65岁及以上的人口201070人，占15.63%。"
+    ],
+    "publisher": "黑河市统计局、黑河市第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    10.36,
+    66.58,
+    23.06,
+    15.63
+   ],
+   "age_source": "https://www.heihe.gov.cn/hhs/c103137/202106/c11_225368.shtml"
+  },
+  "231200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.suihua.gov.cn/sh/tjxx/202105/a7eca259f0554f8babda19801a758b06.shtml",
+      "sha256": "d9a2fc43e15c8f354bc381a9adf464758ad301035a7c03f2f6b3d4b3afd5970a"
+     }
+    ],
+    "quotes": [
+     "全市10个县（市、区）的人口中，0-14[4]岁的人口402398人，占10.71%;15-59岁人口2463730人，占65.59%；60岁以上人口890039人，占23.70%，其中65岁以上人口589286人，占15.69%。"
+    ],
+    "publisher": "绥化市统计局、绥化市第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    10.71,
+    65.59,
+    23.7,
+    15.69
+   ],
+   "age_source": "https://www.suihua.gov.cn/sh/tjxx/202105/a7eca259f0554f8babda19801a758b06.shtml"
+  },
+  "340100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "合 肥 | 26390 | 14934 | 26931 | 19791"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    26390,
+    14934,
+    26931,
+    19791
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "340300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+      "sha256": "1bcb82dc483560689032fcbc607d3c72b9c6dbe0fd9c870f647f5013d20adf92"
+     },
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "蚌 埠 | 22.21 | 59.77 | 18.03 | 14.40",
+     "蚌 埠 | 11592 | 12165 | 35029 | 27165"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    22.21,
+    59.77,
+    18.03,
+    14.4
+   ],
+   "age_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+   "education": [
+    11592,
+    12165,
+    35029,
+    27165
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "340500": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+      "sha256": "1bcb82dc483560689032fcbc607d3c72b9c6dbe0fd9c870f647f5013d20adf92"
+     },
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "马鞍山 | 14.35 | 63.92 | 21.73 | 17.53",
+     "马鞍山 | 15157 | 13227 | 32387 | 26484"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    14.35,
+    63.92,
+    21.73,
+    17.53
+   ],
+   "age_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+   "education": [
+    15157,
+    13227,
+    32387,
+    26484
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "340800": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+      "sha256": "1bcb82dc483560689032fcbc607d3c72b9c6dbe0fd9c870f647f5013d20adf92"
+     },
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "安 庆 | 16.68 | 61.81 | 21.50 | 17.06",
+     "安 庆 | 12719 | 13421 | 31353 | 31264"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    16.68,
+    61.81,
+    21.5,
+    17.06
+   ],
+   "age_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+   "education": [
+    12719,
+    13421,
+    31353,
+    31264
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "341000": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+      "sha256": "1bcb82dc483560689032fcbc607d3c72b9c6dbe0fd9c870f647f5013d20adf92"
+     },
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "黄 山 | 14.32 | 61.58 | 24.10 | 18.11",
+     "黄 山 | 12892 | 12277 | 35543 | 27870"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    14.32,
+    61.58,
+    24.1,
+    18.11
+   ],
+   "age_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+   "education": [
+    12892,
+    12277,
+    35543,
+    27870
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "341100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+      "sha256": "1bcb82dc483560689032fcbc607d3c72b9c6dbe0fd9c870f647f5013d20adf92"
+     },
+     {
+      "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html",
+      "sha256": "4a3715e0c965bcd03d4a7db17b48df0122a55e60fe70d87745407b6d86babd85"
+     }
+    ],
+    "quotes": [
+     "滁 州 | 16.26 | 63.89 | 19.85 | 15.97",
+     "滁 州 | 12939 | 19128 | 33556 | 24084"
+    ],
+    "publisher": "安徽省统计局、安徽省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    16.26,
+    63.89,
+    19.85,
+    15.97
+   ],
+   "age_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782431.html",
+   "education": [
+    12939,
+    19128,
+    33556,
+    24084
+   ],
+   "education_source": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjgb/sjtjgb/145782451.html"
+  },
+  "350400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.fj.gov.cn/xxgk/tjgb/202105/t20210520_5598804.htm",
+      "sha256": "328f296ac4743a35a7c9be2532972c647733b810fbff7e9aba768b9e5ecb6f9b"
+     }
+    ],
+    "quotes": [
+     "三  明 | 11827 | 13845 | 29995 | 31822"
+    ],
+    "publisher": "福建省统计局、福建省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    11827,
+    13845,
+    29995,
+    31822
+   ],
+   "education_source": "https://tjj.fj.gov.cn/xxgk/tjgb/202105/t20210520_5598804.htm"
+  },
+  "360400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200758658.png",
+      "sha256": "a2b0b63841a22c41425d05c6eec184b65cbcd4a63f47214bbec03ef238f46802"
+     },
+     {
+      "url": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200758658.png",
+      "sha256": "a2b0b63841a22c41425d05c6eec184b65cbcd4a63f47214bbec03ef238f46802"
+     },
+     {
+      "url": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200941984.png",
+      "sha256": "0ec595c5f5262e8a0cd8b1355f794f811717c621b79f62f125dd88d83a9a3486"
+     },
+     {
+      "url": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200941984.png",
+      "sha256": "0ec595c5f5262e8a0cd8b1355f794f811717c621b79f62f125dd88d83a9a3486"
+     }
+    ],
+    "quotes": [
+     "全 市 | 20.96 | 61.37 | 17.67 | 12.62",
+     "全 市 | 13296 | 16425 | 32464 | 27437"
+    ],
+    "publisher": "九江市统计局、九江市第七次全国人口普查领导小组办公室，九江市柴桑区人民政府转载",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，“全市”行四列一致"
+   },
+   "age": [
+    20.96,
+    61.37,
+    17.67,
+    12.62
+   ],
+   "age_source": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200758658.png",
+   "education": [
+    13296,
+    16425,
+    32464,
+    27437
+   ],
+   "education_source": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200941984.png"
+  },
+  "410600": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.hebi.gov.cn/sjkf/tjgb/art/2021/art_a40e1130948041a39711b90b1228f2b9.html",
+      "sha256": "1baff275b956862a69cc15380dad917c3858df6d19d5c01c9217db4c4d78dfe1"
+     }
+    ],
+    "quotes": [
+     "与2010年第六次全国人口普查相比，每10万人中拥有大学文化程度的由5685人上升为10908人；拥有高中文化程度的由13569人上升为15182人；拥有初中文化程度的由43919人下降为40611人；拥有小学文化程度的由24055人下降为23631人。"
+    ],
+    "publisher": "鹤壁市统计局、鹤壁市第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    10908,
+    15182,
+    40611,
+    23631
+   ],
+   "education_source": "https://www.hebi.gov.cn/sjkf/tjgb/art/2021/art_a40e1130948041a39711b90b1228f2b9.html"
+  },
+  "430200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19054787.html",
+      "sha256": "24ba67c5dba93c753d912d05c5af6ce3384885510fa00a771dbfb87fbd5f542d"
+     },
+     {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19069459.html",
+      "sha256": "3ec4adcd63fcc5d8581e36d53600d94729585aff877890495ae050bbb21205cd"
+     }
+    ],
+    "quotes": [
+     "株洲市 | 18.28 | 61.80 | 19.92 | 14.53",
+     "株洲市 | 15053 | 17970 | 34190 | 24855"
+    ],
+    "publisher": "湖南省统计局、湖南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    18.28,
+    61.8,
+    19.92,
+    14.53
+   ],
+   "age_source": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19054787.html",
+   "education": [
+    15053,
+    17970,
+    34190,
+    24855
+   ],
+   "education_source": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19069459.html"
+  },
+  "430300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19054787.html",
+      "sha256": "24ba67c5dba93c753d912d05c5af6ce3384885510fa00a771dbfb87fbd5f542d"
+     },
+     {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19069459.html",
+      "sha256": "3ec4adcd63fcc5d8581e36d53600d94729585aff877890495ae050bbb21205cd"
+     }
+    ],
+    "quotes": [
+     "湘潭市 | 15.54 | 62.53 | 21.93 | 16.89",
+     "湘潭市 | 17084 | 19221 | 35205 | 21512"
+    ],
+    "publisher": "湖南省统计局、湖南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    15.54,
+    62.53,
+    21.93,
+    16.89
+   ],
+   "age_source": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19054787.html",
+   "education": [
+    17084,
+    19221,
+    35205,
+    21512
+   ],
+   "education_source": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/pcgbv/202105/t20210519_19069459.html"
+  },
+  "460300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     }
+    ],
+    "quotes": [
+     "三沙市 | 9.00 | 83.63 | 7.37 | 3.73",
+     "三沙市 | 6044 | 32233 | 54951 | 3043"
+    ],
+    "publisher": "海南省统计局、海南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，四列逐行一致"
+   },
+   "age": [
+    9.0,
+    83.63,
+    7.37,
+    3.73
+   ],
+   "age_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+   "education": [
+    6044,
+    32233,
+    54951,
+    3043
+   ],
+   "education_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg"
+  },
+  "469022": {
+   "source": {
+    "files": [
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     }
+    ],
+    "quotes": [
+     "屯昌县 | 6192 | 9425 | 49092 | 23824"
+    ],
+    "publisher": "海南省统计局、海南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，四列逐行一致"
+   },
+   "education": [
+    6192,
+    9425,
+    49092,
+    23824
+   ],
+   "education_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg"
+  },
+  "469024": {
+   "source": {
+    "files": [
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     }
+    ],
+    "quotes": [
+     "临高县 | 22.76 | 60.74 | 16.50 | 12.01",
+     "临高县 | 5550 | 9928 | 49171 | 22318"
+    ],
+    "publisher": "海南省统计局、海南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，四列逐行一致"
+   },
+   "age": [
+    22.76,
+    60.74,
+    16.5,
+    12.01
+   ],
+   "age_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+   "education": [
+    5550,
+    9928,
+    49171,
+    22318
+   ],
+   "education_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg"
+  },
+  "469027": {
+   "source": {
+    "files": [
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     }
+    ],
+    "quotes": [
+     "乐东县 | 8226 | 13027 | 43277 | 24262"
+    ],
+    "publisher": "海南省统计局、海南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，四列逐行一致"
+   },
+   "education": [
+    8226,
+    13027,
+    43277,
+    24262
+   ],
+   "education_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg"
+  },
+  "469028": {
+   "source": {
+    "files": [
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+      "sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     },
+     {
+      "url": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+      "sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49"
+     }
+    ],
+    "quotes": [
+     "陵水县 | 21.64 | 63.47 | 14.88 | 10.08",
+     "陵水县 | 5831 | 13725 | 51043 | 19186"
+    ],
+    "publisher": "海南省统计局、海南省第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，四列逐行一致"
+   },
+   "age": [
+    21.64,
+    63.47,
+    14.88,
+    10.08
+   ],
+   "age_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+   "education": [
+    5831,
+    13725,
+    51043,
+    19186
+   ],
+   "education_source": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg"
+  },
+  "530800": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.thepaper.cn/newsDetail_forward_12987210",
+      "sha256": "f7ed0249e5ccf262e9373b6f0f763bb6c6e54e17c027d08271831479b887f891"
+     }
+    ],
+    "quotes": [
+     "与2010年第六次全国人口普查相比，每10万人中拥有大学文化程度的由4034人上升为8782人；拥有高中文化程度的由6793人上升为8582人；拥有初中文化程度的24116上升为26827人；拥有小学文化程度的由49105人下降为41709人。"
+    ],
+    "publisher": "普洱市统计局、普洱市第七次全国人口普查领导小组办公室，澎湃号·政务转载",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    8782,
+    8582,
+    26827,
+    41709
+   ],
+   "education_source": "https://www.thepaper.cn/newsDetail_forward_12987210"
+  },
+  "532300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://web.archive.org/web/20230723152927id_/http://cxz.gov.cn/info/1031/37215.htm",
+      "sha256": "d3f6f9aaca8b6a1e4ca62cca25e0c5c3948faad0c7317afbdb27e13578b5910c"
+     }
+    ],
+    "quotes": [
+     "与2010年第六次全国人口普查相比，每10万人中拥有大学文化程度的由5257人提升为9563人；拥有高中文化程度的由8566人提升为10027人；拥有初中文化程度的由33417人提升为33998人；拥有小学文化程度的由41981人下降为36793人。"
+    ],
+    "publisher": "楚雄州统计局、楚雄州第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    9563,
+    10027,
+    33998,
+    36793
+   ],
+   "education_source": "https://web.archive.org/web/20230723152927id_/http://cxz.gov.cn/info/1031/37215.htm"
+  },
+  "533400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://diqing.gov.cn/zfxxgk_dqzzf_ztjj/artview/22/43632.html",
+      "sha256": "3d5e21a37d5c96b61710dfe1a7ff1d53824bc31a89de31ab7e03bcac47e6fa56"
+     },
+     {
+      "url": "https://diqing.gov.cn/zfxxgk_dqzzf_ztjj/artview/22/43632.html",
+      "sha256": "3d5e21a37d5c96b61710dfe1a7ff1d53824bc31a89de31ab7e03bcac47e6fa56"
+     }
+    ],
+    "quotes": [
+     "全州人口中，0-14岁人口为67780人，占总人口的17.49%；15-59岁人口为270543人，占总人口的69.82%；60岁及以上人口为49188人，占总人口的12.69%，其中65岁及以上人口为35547人，占总人口的9.17%。",
+     "与2010年第六次全国人口普查相比，每10万人中拥有大学文化程度的由6388人上升为12548人；拥有高中文化程度的由7520人上升为8115人；拥有初中文化程度的由22747人下降为21643人；拥有小学文化程度的由43879人下降为36477人。"
+    ],
+    "publisher": "迪庆藏族自治州统计局、迪庆州第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    17.49,
+    69.82,
+    12.69,
+    9.17
+   ],
+   "age_source": "https://diqing.gov.cn/zfxxgk_dqzzf_ztjj/artview/22/43632.html",
+   "education": [
+    12548,
+    8115,
+    21643,
+    36477
+   ],
+   "education_source": "https://diqing.gov.cn/zfxxgk_dqzzf_ztjj/artview/22/43632.html"
+  },
+  "630200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://www.haidong.gov.cn/webaspx/ImageHandler.ashx?filename=%2Ffiles%2F202106301005393611.pdf&portalid=1#page=1",
+      "sha256": "a80418b4e8380d772d36c2e0d4d6436bca8970903fa1ae1e9dc74b655fa88d09"
+     }
+    ],
+    "quotes": [
+     "全市常住人口²中，0-14岁³人口为309407人，占22.78%；15-59岁人口为856391人，占63.04%；60岁及以上人口为192673人，占14.18%，其中65岁及以上人口为137830人，占10.15%。"
+    ],
+    "publisher": "海东市统计局、海东市第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    22.78,
+    63.04,
+    14.18,
+    10.15
+   ],
+   "age_source": "https://www.haidong.gov.cn/webaspx/ImageHandler.ashx?filename=%2Ffiles%2F202106301005393611.pdf&portalid=1#page=1"
+  },
+  "640100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2854368.html",
+      "sha256": "66215934c3f9989e7bedde3c12154fef553be7974de43e24d97b49c1d7140f9a"
+     },
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html",
+      "sha256": "0f544b90b1b3ea7c062e3c0e25a9b1c300c0074ee057d2ad4e7c74a8e01982d0"
+     }
+    ],
+    "quotes": [
+     "银川市 | 18.07 | 69.13 | 12.79 | 8.81",
+     "银川市 | 26171 | 15615 | 27732 | 19066"
+    ],
+    "publisher": "宁夏回族自治区统计局、宁夏回族自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    18.07,
+    69.13,
+    12.79,
+    8.81
+   ],
+   "age_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2854368.html",
+   "education": [
+    26171,
+    15615,
+    27732,
+    19066
+   ],
+   "education_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html"
+  },
+  "640200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html",
+      "sha256": "0f544b90b1b3ea7c062e3c0e25a9b1c300c0074ee057d2ad4e7c74a8e01982d0"
+     }
+    ],
+    "quotes": [
+     "石嘴山市 | 15249 | 15582 | 36932 | 22497"
+    ],
+    "publisher": "宁夏回族自治区统计局、宁夏回族自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    15249,
+    15582,
+    36932,
+    22497
+   ],
+   "education_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html"
+  },
+  "640300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html",
+      "sha256": "0f544b90b1b3ea7c062e3c0e25a9b1c300c0074ee057d2ad4e7c74a8e01982d0"
+     }
+    ],
+    "quotes": [
+     "吴忠市 | 10763 | 10961 | 32355 | 30755"
+    ],
+    "publisher": "宁夏回族自治区统计局、宁夏回族自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    10763,
+    10961,
+    32355,
+    30755
+   ],
+   "education_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html"
+  },
+  "640400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html",
+      "sha256": "0f544b90b1b3ea7c062e3c0e25a9b1c300c0074ee057d2ad4e7c74a8e01982d0"
+     }
+    ],
+    "quotes": [
+     "固原市 | 11149 | 11166 | 24340 | 36775"
+    ],
+    "publisher": "宁夏回族自治区统计局、宁夏回族自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "education": [
+    11149,
+    11166,
+    24340,
+    36775
+   ],
+   "education_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html"
+  },
+  "640500": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2854368.html",
+      "sha256": "66215934c3f9989e7bedde3c12154fef553be7974de43e24d97b49c1d7140f9a"
+     },
+     {
+      "url": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html",
+      "sha256": "0f544b90b1b3ea7c062e3c0e25a9b1c300c0074ee057d2ad4e7c74a8e01982d0"
+     }
+    ],
+    "quotes": [
+     "中卫市 | 22.71 | 63.62 | 13.67 | 9.80",
+     "中卫市 | 10301 | 11694 | 32291 | 30098"
+    ],
+    "publisher": "宁夏回族自治区统计局、宁夏回族自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对"
+   },
+   "age": [
+    22.71,
+    63.62,
+    13.67,
+    9.8
+   ],
+   "age_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2854368.html",
+   "education": [
+    10301,
+    11694,
+    32291,
+    30098
+   ],
+   "education_source": "https://tj.nx.gov.cn/tjsj_htr/tjgb_htr/202105/t20210525_2857657.html"
+  },
+  "650100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "乌鲁木齐市 | 14.56 | 72.19 | 13.25 | 9.13"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    14.56,
+    72.19,
+    13.25,
+    9.13
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "650200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "克拉玛依市 | 14.44 | 71.61 | 13.95 | 9.69"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    14.44,
+    71.61,
+    13.95,
+    9.69
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "650400": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "吐鲁番市 | 22.32 | 67.27 | 10.41 | 6.92"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    22.32,
+    67.27,
+    10.41,
+    6.92
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "650500": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "哈密市 | 15.67 | 69.59 | 14.74 | 10.29"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    15.67,
+    69.59,
+    14.74,
+    10.29
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "652300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "昌吉回族自治州 | 14.96 | 69.49 | 15.55 | 10.99"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    14.96,
+    69.49,
+    15.55,
+    10.99
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "652700": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "博尔塔拉蒙古自治州 | 17.33 | 68.89 | 13.78 | 9.70"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    17.33,
+    68.89,
+    13.78,
+    9.7
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "652800": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "巴音郭楞蒙古自治州 | 18.67 | 69.40 | 11.93 | 8.13"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    18.67,
+    69.4,
+    11.93,
+    8.13
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "652900": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "阿克苏地区 | 24.80 | 65.73 | 9.48 | 6.35"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    24.8,
+    65.73,
+    9.48,
+    6.35
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "653000": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "克孜勒苏柯尔克孜自治州 | 29.63 | 61.61 | 8.76 | 5.89"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    29.63,
+    61.61,
+    8.76,
+    5.89
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "653100": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "喀什地区 | 31.11 | 60.40 | 8.50 | 5.72"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    31.11,
+    60.4,
+    8.5,
+    5.72
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "653200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "和田地区 | 34.34 | 58.35 | 7.31 | 4.79"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    34.34,
+    58.35,
+    7.31,
+    4.79
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "654000": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "伊犁哈萨克自治州直属县市 | 21.83 | 66.13 | 12.04 | 8.34"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致",
+    "note": "表中为“伊犁哈萨克自治州直属县市”，不含塔城、阿勒泰两地区，与地图单元一致。"
+   },
+   "age": [
+    21.83,
+    66.13,
+    12.04,
+    8.34
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "654200": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "塔城地区 | 16.41 | 68.35 | 15.24 | 10.91"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    16.41,
+    68.35,
+    15.24,
+    10.91
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  },
+  "654300": {
+   "source": {
+    "files": [
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+      "sha256": "096e794c5422ca7d0f9606e3f7ee1b735ab91f2001fa48b5843924bf3d9d4490"
+     },
+     {
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+      "sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0"
+     }
+    ],
+    "quotes": [
+     "阿勒泰地区 | 20.38 | 67.87 | 11.75 | 8.03"
+    ],
+    "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+    "found_by": "Codex 检索；数值已逐项在所引网页原文中核对",
+    "image_check": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致"
+   },
+   "age": [
+    20.38,
+    67.87,
+    11.75,
+    8.03
+   ],
+   "age_source": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml"
+  }
+ }
+}

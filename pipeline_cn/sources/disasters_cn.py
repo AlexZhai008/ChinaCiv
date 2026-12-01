@@ -28,12 +28,12 @@ def _num(v):
 class Cfdid(FileSource):
     info = SourceInfo(
         id="cn_cfdid",
-        title="CFDID: China Flood Disaster Impact Database (1994–2023)",
-        publisher="Shibo Cui et al. (Zenodo; Earth System Science Data 2026)",
+        title="CFDID：中国洪涝灾害影响数据库（1994–2023）",
+        publisher="Shibo Cui 等（Zenodo；Earth System Science Data 2026）",
         homepage="https://zenodo.org/records/22918521",
         license="CC BY 4.0",
-        description="Flood disaster events in China compiled from official and published records, each with its "
-                    "province, dates, flood type, deaths and missing, affected population and direct loss in yuan.",
+        description="根据官方和公开记录整理的中国洪涝灾害事件，每条记录包含省份、日期、洪涝类型、死亡失踪人数、受灾人口"
+                    "和直接经济损失（人民币）。",
         used_for=["disasters.json"],
     )
     FILES = [_z(22918521, "China Flood Disaster Impact Database.csv", "cfdid.csv"),
@@ -57,18 +57,17 @@ class Cfdid(FileSource):
                     "loss_m": n("Direct economic losses (million CNY)"),
                     "loss_m_2023": n("Direct economic losses (2023 constant prices, million CNY)"),
                     "source": r["Data source"]})
-        return {"events": events, "vintage": "CFDID v1 (1994–2023)", "_files": ["cfdid.csv"]}
+        return {"events": events, "vintage": "CFDID 第 1 版（1994–2023）", "_files": ["cfdid.csv"]}
 
 
 class Cufed(FileSource):
     info = SourceInfo(
         id="cn_cufed",
-        title="CUFED: a multi-scale urban flood event dataset for China (2005–2024)",
-        publisher="Haipeng Lu et al. (Zenodo)",
+        title="CUFED：中国多尺度城市内涝事件数据集（2005–2024）",
+        publisher="Haipeng Lu 等（Zenodo）",
         homepage="https://zenodo.org/records/22322159",
         license="CC BY 4.0",
-        description="Urban flood events in China derived from news reports, each naming the prefecture-level "
-                    "cities and counties affected, with dates, flood type and reported losses.",
+        description="根据新闻报道整理的中国城市内涝事件，每条记录列出受影响的地级市和区县，以及日期、内涝类型和报道的损失。",
         used_for=["disasters.json"],
     )
     FILES = [_z(22322159, "CUFED_event_records_2005_2024.xlsx", "cufed.xlsx")] + [
@@ -97,5 +96,5 @@ class Cufed(FileSource):
                            "loss_100m": _num(d["economic_loss_100m_cny"]), "records": d["record_count"]})
         counties = {code: [f["properties"]["name"] for f in json.loads(self.path(f"datav/{code}_full.json").read_bytes())["features"]]
                     for code in AMBIGUOUS}
-        return {"events": events, "counties": counties, "vintage": "CUFED (2005–2024)",
+        return {"events": events, "counties": counties, "vintage": "CUFED（2005–2024）",
                 "_files": ["cufed.xlsx"] + [f"datav/{c}_full.json" for c in AMBIGUOUS]}

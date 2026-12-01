@@ -124,19 +124,19 @@ export function createScatter(host, opts) {
         if (py >= M.t && py <= H - M.b) last = [px, py];
       }
       c.stroke();
-      if (last && rl.label) { c.textAlign = "right"; c.fillText(rl.label, Math.min(last[0] - 3, W - M.r - 3), Math.max(M.t + 8, last[1] - 7)); }
+      if (last && rl.label) { c.textAlign = "right"; c.fillText(t(rl.label), Math.min(last[0] - 3, W - M.r - 3), Math.max(M.t + 8, last[1] - 7)); }
     }
     for (const r of o.refX || []) {
       const px = sx(r.v);
       if (px == null) continue;
       c.beginPath(); c.moveTo(px, M.t); c.lineTo(px, H - M.b); c.stroke();
-      if (r.label) { c.textAlign = "left"; c.fillText(r.label, px + 3, M.t + 8); }
+      if (r.label) { c.textAlign = "left"; c.fillText(t(r.label), px + 3, M.t + 8); }
     }
     for (const r of o.refY || []) {
       const py = sy(r.v);
       if (py == null) continue;
       c.beginPath(); c.moveTo(M.l, py); c.lineTo(W - M.r, py); c.stroke();
-      if (r.label) { c.textAlign = "right"; c.fillText(r.label, W - M.r - 3, py - 7); }
+      if (r.label) { c.textAlign = "right"; c.fillText(t(r.label), W - M.r - 3, py - 7); }
     }
     c.setLineDash([]);
     // points

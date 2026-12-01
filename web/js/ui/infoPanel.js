@@ -36,18 +36,24 @@ export function statRow(ic, fallback, label, v, nv, fmt, higherIsGood) {
     const cls = Math.abs(ratio - 1) < 0.03 || higherIsGood == null ? "" : (higherIsGood ? ratio >= 1 : ratio <= 1) ? "good" : "bad";
     // Within 3% of the national value reads as level: no arrow, no colour (the colour uses the same band).
     const arrow = Math.abs(ratio - 1) < 0.03 ? "≈" : ratio > 1 ? "▲" : "▼";
-    cmp = `<span class="cmp ${cls}">${arrow} US ${fmt(nv)}</span>`;
+    cmp = `<span class="cmp ${cls}">${arrow} National ${fmt(nv)}</span>`;
   }
   return `<div class="stat-row"><span class="sl">${icon(ic, fallback, { size: 14 })}${esc(label)}</span><span><b>${fmt(v)}</b>${cmp}</span></div>`;
 }
 
+// Rows without a value are left out: the US housing and labour fields have no comparable China series, and the
+// China data adds per-capita disposable income (indicators.income_pc) instead.
 export function amenities(o, n) {
-  return `
-    ${statRow("unemployment", "😐", "Unemployment", o.unemployment, n.unemployment, (x) => pct(x), false)}
-    ${statRow("l-income", "💵", "Median household income", o.median_income, n.median_income, dollars, true)}
-    ${statRow("l-home", "🏠", "Median home value", o.home_value, n.home_value, dollars, null)}
-    ${statRow("l-homeownership", "🔑", "Median gross rent / mo", o.median_rent, n.median_rent, dollars, false)}
-    ${statRow(null, "⚖️", "Rent ÷ income", o.rent_burden, n.rent_burden, (x) => pct(x), false)}`;
+  const rows = [
+    o.unemployment != null && statRow("unemployment", "😐", "Unemployment", o.unemployment, n.unemployment, (x) => pct(x), false),
+    o.median_income != null && statRow("l-income", "💵", "Median household income", o.median_income, n.median_income, dollars, true),
+    o.indicators?.income_pc != null && statRow("l-income", "💵", "Per capita disposable income", o.indicators.income_pc,
+      n.indicators?.income_pc, dollars, true),
+    o.home_value != null && statRow("l-home", "🏠", "Median home value", o.home_value, n.home_value, dollars, null),
+    o.median_rent != null && statRow("l-homeownership", "🔑", "Median gross rent / mo", o.median_rent, n.median_rent, dollars, false),
+    o.rent_burden != null && statRow(null, "⚖️", "Rent ÷ income", o.rent_burden, n.rent_burden, (x) => pct(x), false),
+  ];
+  return rows.filter(Boolean).join("");
 }
 
 // Workforce by industry with location quotients vs. the nation ("specialisation"). limit = max rows (0 = all).

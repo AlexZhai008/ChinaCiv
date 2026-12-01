@@ -1,0 +1,99 @@
+{
+ "note": "官方页面中以图片发布的表格：数值不在网页文字里，由人工逐行对照表格图片核对。每条记录列出页面、图片网址与 SHA-256、核对的单元。",
+ "checks": [
+  {
+   "page": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19.shtml",
+   "title": "新疆维吾尔自治区第七次全国人口普查公报（第三号）表 3-2 各地区人口年龄构成",
+   "publisher": "新疆维吾尔自治区统计局、新疆维吾尔自治区第七次全国人口普查领导小组办公室",
+   "image": "https://tjj.xinjiang.gov.cn/tjj/tjgn/202106/edf2c44c34f645b2b475c8910afc9b19/images/20210614193121522002.png",
+   "image_sha256": "6577c10cea615630a7d7ed87a6214e50eac7ba3369435b591f946a22015863e0",
+   "kind": "age",
+   "checked": "2026-12-01，0–14 岁、15–59 岁、60 岁及以上、65 岁及以上四列逐行一致",
+   "units": [
+    "乌鲁木齐市",
+    "克拉玛依市",
+    "吐鲁番市",
+    "哈密市",
+    "昌吉回族自治州",
+    "博尔塔拉蒙古自治州",
+    "巴音郭楞蒙古自治州",
+    "阿克苏地区",
+    "克孜勒苏柯尔克孜自治州",
+    "喀什地区",
+    "和田地区",
+    "伊犁哈萨克自治州",
+    "塔城地区",
+    "阿勒泰地区"
+   ],
+   "unit_note": {
+    "伊犁哈萨克自治州": "表中为“伊犁哈萨克自治州直属县市”，不含塔城、阿勒泰两地区，与地图单元一致。"
+   }
+  },
+  {
+   "page": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+   "title": "海南省第七次全国人口普查公报 表4-2 各地区人口年龄构成",
+   "publisher": "海南省统计局",
+   "image": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514425373889040.jpg",
+   "image_sha256": "d6f4006ec49281e1205c98b1669d634309a0cfb2583c80fc7e1d6b6f3a468087",
+   "kind": "age",
+   "checked": "2026-12-01，四列逐行一致",
+   "units": [
+    "临高县",
+    "陵水黎族自治县",
+    "三沙市"
+   ]
+  },
+  {
+   "page": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+   "title": "海南省第七次全国人口普查公报 表5-1 各地区每10万人口中拥有的各类受教育程度人数",
+   "publisher": "海南省统计局",
+   "image": "https://stats.hainan.gov.cn/tjj/ywdt/xwfb/202105/W020210514428253593184.jpg",
+   "image_sha256": "6ea90d3a9cb2933a4e762b35c29157b803c180f90b1ac6dc135c6ae4b695da49",
+   "kind": "education",
+   "checked": "2026-12-01，四列逐行一致",
+   "units": [
+    "乐东黎族自治县",
+    "临高县",
+    "陵水黎族自治县",
+    "屯昌县",
+    "三沙市"
+   ]
+  },
+  {
+   "page": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200758658.png",
+   "title": "九江市第七次全国人口普查公报 表3-2 按行政区划分县（市、区）人口年龄构成（全市行）",
+   "publisher": "九江市统计局（柴桑区政府网站转载）",
+   "image": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200758658.png",
+   "image_sha256": "a2b0b63841a22c41425d05c6eec184b65cbcd4a63f47214bbec03ef238f46802",
+   "kind": "age",
+   "checked": "2026-12-01，“全市”行四列一致",
+   "units": [
+    "九江市"
+   ]
+  },
+  {
+   "page": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200941984.png",
+   "title": "九江市第七次全国人口普查公报 表4-1 每10万人口中拥有的各类受教育程度人数（全市行）",
+   "publisher": "九江市统计局（柴桑区政府网站转载）",
+   "image": "https://www.chaisang.gov.cn/sjfb/01/202106/W020220628471200941984.png",
+   "image_sha256": "0ec595c5f5262e8a0cd8b1355f794f811717c621b79f62f125dd88d83a9a3486",
+   "kind": "education",
+   "checked": "2026-12-01，“全市”行四列一致",
+   "units": [
+    "九江市"
+   ]
+  },
+  {
+   "page": "https://report.hebccw.cn/system/2021/05/19/100671706.shtml",
+   "title": "河北省第七次全国人口普查公报 表5-1 各地区每10万人口中拥有的各类受教育程度人数（长城网转载）",
+   "publisher": "河北省统计局、河北省第七次全国人口普查领导小组办公室",
+   "image": "https://pic1.hebccw.cn/003/027/910/00302791005_6662b328.png",
+   "image_sha256": "7ea5044b8251130059ed4eef3841715675be2951d014e9073b81dc3acfbd2cc1",
+   "kind": "education",
+   "checked": "2026-12-01，“承德”行四列一致",
+   "units": [
+    "承德市"
+   ]
+  }
+ ]
+}

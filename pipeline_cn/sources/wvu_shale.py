@@ -30,12 +30,12 @@ def _lonlat(x, y, z=None):
 class WvuShale(FileSource):
     info = SourceInfo(
         id="cn_shale_plays",
-        title="World Unconventional Hydrocarbon Resources: shale plays",
-        publisher="World Resources Institute; West Virginia University GIS Technical Center (after EIA/ARI 2013)",
+        title="全球非常规油气资源：页岩区带",
+        publisher="世界资源研究所；西弗吉尼亚大学 GIS 技术中心（依据 EIA/ARI 2013）",
         homepage="https://energydata.info/dataset/world-unconventional-hydrocarbon-resources-shale-basins",
         license="CC BY 4.0",
-        description="Outlines of the shale plays assessed in EIA/ARI's 2013 world shale resource study, with "
-                    "basin, formation, hydrocarbon type and prospective area. Here: the 16 plays in China.",
+        description="美国能源信息署（EIA/ARI）2013 年全球页岩资源评估中的页岩区带轮廓，含盆地、层位、油气类型和远景面积。"
+                    "此处使用中国境内的 16 个区带。",
         used_for=["resources.json"],
     )
     FILES = [("https://mapwv.gov/unconventionalresources/dev/documents/playsAndBasins.zip", ZIP)]
@@ -57,4 +57,4 @@ class WvuShale(FileSource):
             plays.append({"basin": r["Basin_Name"], "name": r["Shale_Formation"], "hydrocarbon": r["Hydrocarbon_Type"],
                           "age": r["Geologic_Age"], "lithology": r["Lithology"],
                           "area_km2": _num(r["Prospective_Area_SqKm"]), "rings": rings})
-        return {"plays": plays, "vintage": "EIA/ARI 2013 assessment (WRI/WVU 2014 GIS)", "_files": [ZIP]}
+        return {"plays": plays, "vintage": "EIA/ARI 2013 年评估（WRI/WVU 2014 年 GIS）", "_files": [ZIP]}

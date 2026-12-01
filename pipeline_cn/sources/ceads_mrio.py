@@ -14,12 +14,12 @@ ALIAS = {"内蒙": "内蒙古"}  # the table spells it both ways
 class CeadsMrio(FileSource):
     info = SourceInfo(
         id="cn_mrio_2020",
-        title="China's Provincial Multi-Regional Input-Output Database for 2018 and 2020",
-        publisher="CEADs (Carbon Emission Accounts and Datasets); Jie Li et al., Scientific Data 2025",
+        title="中国省级多区域投入产出数据库（2018、2020 年）",
+        publisher="中国碳核算数据库（CEADs）；Jie Li 等，Scientific Data 2025",
         homepage="https://figshare.com/articles/dataset/_/29927291",
         license="CC BY 4.0",
-        description="Estimated transactions in yuan between 31 provinces × 42 sectors, with each province's final "
-                    "demand, exports and imports; the 2020 table.",
+        description="31 个省级行政区 × 42 个部门之间以人民币计的估算交易额，以及各省的最终需求、出口和进口；"
+                    "使用 2020 年表。",
         used_for=["trade.json"],
     )
     FILES = [("https://ndownloader.figshare.com/files/57245024", XLSX)]
@@ -65,4 +65,4 @@ class CeadsMrio(FileSource):
             for dest, v in acc.items():
                 flows[f"{sector}|{origin}|{dest}"] = round(v * 1e4)
         return {"provinces": order, "sectors": sector_names, "unit": "yuan", "flows": flows, "exports": exports,
-                "vintage": "CEADs MRIO 2020", "_files": [XLSX]}
+                "vintage": "CEADs 多区域投入产出表 2020", "_files": [XLSX]}

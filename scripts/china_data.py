@@ -80,7 +80,7 @@ def stat_record(d, counts, history=None):
                 yields=dict(food=sectors["primary"], production=sectors["secondary"], gold=gdp,
                             science=counts["university"], culture=counts["heritage"]),
                 indicators=dict(primary_gdp=sectors["primary"], secondary_gdp=sectors["secondary"],
-                                tertiary_gdp=sectors["tertiary"], income_pc=value(data, "income_pc", 2025),
+                                tertiary_gdp=sectors["tertiary"], income_pc=value(data, "income_pc"),
                                 net_migration=value(data, "net_migration", 2020, 1e4),
                                 net_migration_rate=value(data, "net_migration_rate", 2020, .01)),
                 metric_meta=simple_metric(data, ["pop", "gdp", "income_pc", *SECTOR_METRICS.values()]))
@@ -95,6 +95,24 @@ def add_ranks(rows):
         entries = sorted((r for r in rows if get(r) is not None), key=get, reverse=True)
         for pos, item in enumerate(entries, 1):
             item["ranks"][metric] = pos
+
+
+SOURCE_ZH = {
+    "datav_geoatlas": dict(license="按 DataV.GeoAtlas 条款免费使用；边界源自高德地图数据，非标准地图。",
+                           vintage="DataV.GeoAtlas areas_v3（2026-11-28 下载）"),
+    "geo_labels": dict(vintage="人工标注表"),
+    "poi_ourairports": dict(license="公有领域"),
+    "natural_earth": dict(publisher="Natural Earth（北美制图信息学会 NACIS）", license="公有领域",
+                          vintage="Natural Earth v5.1.2（1:10m）"),
+    "poi_osm_education": dict(license="ODbL 1.0（开放数据库许可）· 署名：© OpenStreetMap 贡献者"),
+    "poi_osm_motorway": dict(license="ODbL 1.0（开放数据库许可）· 署名：© OpenStreetMap 贡献者"),
+    "poi_osm_rail": dict(license="ODbL 1.0（开放数据库许可）· 署名：© OpenStreetMap 贡献者"),
+    "poi_unesco_whc": dict(title="联合国教科文组织《世界遗产名录》（XML）", publisher="联合国教科文组织世界遗产中心"),
+    "terrain_aws": dict(title="地形瓦片（AWS 开放数据，terrarium 编码高程瓦片）",
+                        license="开放数据，需署名。来源包括 SRTM、GMTED2010、ETOPO1（公有领域）等，"
+                                "详见 https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+                        vintage="AWS 地形瓦片（terrarium），z7"),
+}
 
 
 def build(data, destination, index_path, supplemental):
@@ -163,6 +181,7 @@ def build(data, destination, index_path, supplemental):
     series = read(data / "stats/timeseries.json")
     sector_table = supplemental.get("sectors", {}).get("provinces", {})
     city_supplement = supplemental.get("city_stats", {}).get("cities", {})
+    bulletins = supplemental.get("bulletins", {})
     gdp_table_id = "nbs_provincial_gdp_2024"
 
     def sector_observations(code):
@@ -191,6 +210,15 @@ def build(data, destination, index_path, supplemental):
                 data_row[key] = {k: obs_[k] for k in ("v", "y", "s")}
         if code == province and code in ("110000", "120000", "310000", "500000"):
             data_row.update(sector_observations(code))
+        # Year-end population 2021–2023 and 2024 income from the unit's own bulletins (scripts/collect).
+        if (data_row.get("pop") or {}).get("y") == YEAR and f"pop:{YEAR}" not in data_row:
+            data_row[f"pop:{YEAR}"] = dict(data_row["pop"])
+        if f"pop:{YEAR}" in data_row:
+            for y, obs_ in bulletins.get("population", {}).get(code, {}).items():
+                data_row.setdefault(f"pop:{y}", dict(v=obs_["v"], y=int(y), s="cn_city_bulletins"))
+        inc = bulletins.get("income_pc_2024", {}).get(code)
+        if inc and not data_row.get("income_pc"):
+            data_row["income_pc"] = dict(v=inc["v"], y=YEAR, s="cn_city_bulletins")
         history = series["province"].get(code) if code == province else None
         stats[code] = merge_history(dict(data_row), history or {})
         city = stat_record(stats[code], city_counts[code])
@@ -227,6 +255,8 @@ def build(data, destination, index_path, supplemental):
     add_ranks(states)
 
     sources = [s for s in read(data / "sources.json") if s["id"] != "codex_mct_5a"]
+    for s in sources:  # English fields left in the snapshot's catalog
+        s.update(SOURCE_ZH.get(s["id"], {}))
     if sector_table:
         sources.append(dict(id=gdp_table_id, title="2024 年全国各地区生产总值（表 14.2）",
                             publisher="城口县统计局年度统计资料", vintage="2024",
@@ -234,16 +264,16 @@ def build(data, destination, index_path, supplemental):
                             description="同表、同年公布的各地现价 GDP 和三次产业增加值，单位亿元。",
                             used_for=["省级及四个直辖市的 GDP 和产业结构"], files=[]))
     for sid, title, publisher, homepage, terms in (
-        ("noaa_etopo1", "NOAA ETOPO1 global relief", "NOAA", "https://www.ncei.noaa.gov/products/etopo-global-relief-model", "NOAA public data"),
-        ("esa_worldcover_2021", "ESA WorldCover 2021 v200", "European Space Agency",
+        ("noaa_etopo1", "NOAA ETOPO1 全球地形起伏模型", "美国国家海洋和大气管理局（NOAA）", "https://www.ncei.noaa.gov/products/etopo-global-relief-model", "NOAA 公开数据"),
+        ("esa_worldcover_2021", "ESA WorldCover 2021 v200 全球地表覆盖", "欧洲航天局（ESA）",
          "https://esa-worldcover.org/en/data-access", "CC BY 4.0"),
     ):
         files = [{**item, "file": item["filename"]} for item in world_index.get("sources", []) if
                  ("etopo" in item.get("filename", "").lower()) == (sid == "noaa_etopo1")]
         sources.append(dict(id=sid, title=title, publisher=publisher, homepage=homepage, license=terms,
-                            vintage="2021" if sid.startswith("esa") else "ETOPO1, 5 arc-minute subsample",
-                            description="Map terrain sampling. WorldCover WMS samples describe rendering classes only.",
-                            used_for=["Terrain rendering"], files=files))
+                            vintage="2021" if sid.startswith("esa") else "ETOPO1，5 弧分抽样",
+                            description="用于地图地形取样。WorldCover WMS 取样仅用于确定渲染地类。",
+                            used_for=["地形渲染"], files=files))
     gdp_source = dict(id="nbs_gdp_final_2024", title="2024 年国内生产总值最终核实",
                       publisher="国家统计局", vintage="2024（2025-12-26 发布）",
                       homepage="https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html",
@@ -254,11 +284,51 @@ def build(data, destination, index_path, supplemental):
     for key, val in zip(("gdp", *SECTOR_METRICS.values()), (1348066, 91636, 490305, 766125)):
         national_data[key] = dict(v=val, y=YEAR, s=gdp_source["id"])
     sources.append(gdp_source)
+    # 2024 national per-capita disposable income, for comparison with the 2024 city values.
+    national_data["income_pc"] = dict(v=41314, y=YEAR, s="nbs_bulletin_2024")
+    sources.append(dict(id="nbs_bulletin_2024", title="中华人民共和国 2024 年国民经济和社会发展统计公报",
+                        publisher="国家统计局", vintage="2024（2025-02-28 发布）",
+                        homepage="https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html",
+                        license="政府公开资料，标注来源", used_for=["全国居民人均可支配收入"],
+                        description="“全国居民人均可支配收入41314元，比上年增长5.3%”。",
+                        files=[dict(url="https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html",
+                                    sha256="3e732426d3cbdb84b13168a3fa2daa7aa30663e05d7247e090abd4506aa03e39")]))
+    if bulletins:
+        def bulletin_files(rows):
+            seen = {}
+            for row in rows:
+                for f in row.get("files", []):
+                    seen.setdefault(f["url"], dict(url=f["url"], sha256=f["sha256"]))
+            return list(seen.values())
+        pop_rows = [o for v in bulletins.get("population", {}).values() for o in v.values()]
+        inc_rows = list(bulletins.get("income_pc_2024", {}).values())
+        sources.append(dict(id="cn_city_bulletins", title="各地级单元国民经济和社会发展统计公报（2021–2024）",
+                            publisher="各地级市（州、盟、地区）统计局；经红黑统计公报库（tjgb.hongheiku.com）转载原文",
+                            vintage="2021–2024 年公报", homepage="https://tjgb.hongheiku.com/",
+                            license="政府公开统计资料，引用请注明原发布机构",
+                            description=f"年末常住人口（{len(bulletins.get('population', {}))} 个地级单元 2021–2023 年）与 "
+                                        f"2024 年全体居民人均可支配收入（{len(inc_rows)} 个地级单元）。每个数值的原文、页面和文件 "
+                                        "SHA-256 见 scripts/inputs/city_bulletins.json；与年鉴 2024 年人口相差超过 1.5% 的序列未采用。",
+                            used_for=["城市人口序列与 2021–2024 年人口增长", "居民人均可支配收入（2024）"],
+                            files=bulletin_files(pop_rows + inc_rows)))
+    census_extra = supplemental.get("census_extra", {}).get("cities", {})
+    if census_extra:
+        sources.append(dict(id="census7_bulletins", title="各地级单元第七次全国人口普查公报（2020）",
+                            publisher="各省（自治区）及地级市（州、盟、地区）统计局、人口普查领导小组办公室",
+                            vintage="2020-11-01 标准时点", homepage="https://tjgb.hongheiku.com/",
+                            license="政府公开统计资料，引用请注明原发布机构",
+                            description=f"{len(census_extra)} 个地级单元的年龄构成与每 10 万人受教育程度人数，补充普查年鉴未覆盖的地区。"
+                                        "多数取自各地公报（经红黑统计公报库转载，见 scripts/inputs/census7_cities.json）；"
+                                        "其余由 Codex 检索各省、市官方公报，每个数值均在所引网页原文中核对后采用"
+                                        "（见 scripts/inputs/census7_cities_checked.json）。",
+                            used_for=["城市人口年龄与受教育程度构成"],
+                            files=bulletin_files([v["source"] for v in census_extra.values()])))
     national = stat_record(national_data, national_counts)
     nation = dict(year=YEAR, vintage="China · same-year statistics", gdp_vintage="国家统计局 · 2024",
                   country="China", currency="CNY", nation=national, yields=YIELDS, industries={},
                   gdp_industries=SECTORS,
-                  stat_sources=["nbs_fsnd", "nbs_main_cities", "prov_city_stats", "nbs_gdp_final_2024", gdp_table_id, "census7_yearbook"],
+                  stat_sources=["nbs_fsnd", "nbs_main_cities", "prov_city_stats", "nbs_gdp_final_2024", gdp_table_id,
+                                "census7_yearbook", "census7_bulletins", "cn_city_bulletins", "nbs_bulletin_2024"],
                   advisors=["economy", "people", "land", "commerce", "energy", "culture", "explorer"])
 
     city_by_id = {city["id"]: city for city in cities}
@@ -532,11 +602,27 @@ def main():
     parser.add_argument("--output", default=Path("web/data"), type=Path)
     parser.add_argument("--census", type=Path, default=Path("scripts/inputs/census.json"))
     parser.add_argument("--sectors", type=Path, default=Path("scripts/inputs/sector_2024.json"))
+    parser.add_argument("--census-extra", type=Path, default=Path("scripts/inputs/census7_cities.json"),
+                        help="2020 census figures from city bulletins (scripts/collect/merge_bulletins.py)")
+    parser.add_argument("--bulletins", type=Path, default=Path("scripts/inputs/city_bulletins.json"),
+                        help="population series and 2024 income from city bulletins (scripts/collect/merge_bulletins.py)")
     parser.add_argument("--city-stats", type=Path, default=Path("scripts/inputs/city_stats_2024.json"),
                         help="2024 city values from pipeline_cn (python -m pipeline_cn process cn_city_stats_2024)")
     args = parser.parse_args()
     extra = {k: read(path) for k, path in (("census", args.census), ("sectors", args.sectors),
-                                           ("city_stats", args.city_stats)) if path.is_file()}
+                                           ("city_stats", args.city_stats), ("census_extra", args.census_extra),
+                                           ("bulletins", args.bulletins)) if path.is_file()}
+    checked = Path("scripts/inputs/census7_cities_checked.json")
+    if checked.is_file():  # Codex-found figures, each checked on its cited page (scripts/collect/check_codex_census.py)
+        merged = extra.setdefault("census_extra", {"cities": {}})["cities"]
+        for code, row in read(checked)["cities"].items():
+            have = merged.setdefault(code, {"source": row["source"]})
+            for kind in ("age", "education"):
+                if kind in row and kind not in have:
+                    have[kind], have[f"{kind}_source"] = row[kind], row[f"{kind}_source"]
+    if "census" in extra and "census_extra" in extra:  # bulletin figures fill units the census input lacks
+        for code, row in extra["census_extra"]["cities"].items():
+            extra["census"]["cities"].setdefault(code, {k: v for k, v in row.items() if k != "source"})
     build(args.source, args.output, args.world_index, extra)
 
 

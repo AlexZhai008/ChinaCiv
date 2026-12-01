@@ -1,7 +1,7 @@
 // Hover tooltips for the map-art layers (HTML strings; every data value is escaped). Each says where the number comes
 // from and the caveat that matters for it (FAF values are model estimates; bases have no published headcount; the
 // trade arc is a drawing aid; curated landmarks are an editorial pick).
-import { esc, compact, int, pct } from "../../format.js";
+import { cnCompact, esc, compact, int, pct, zh } from "../../format.js";
 import { FORT_KINDS, fortKind, WONDER_KINDS } from "../../render/art/sites.js";
 import { MODE_STYLE } from "../../render/art/improvements.js";
 
@@ -12,6 +12,7 @@ const sign = (x) => (x > 0 ? "+" : x < 0 ? "−" : "±");
 function usd(n) {
   if (n == null || !Number.isFinite(n)) return "–";
   const a = Math.abs(n);
+  if (zh && a >= 1e4) return "¥" + cnCompact(n);
   if (a >= 1e12) return `¥${(n / 1e12).toFixed(2)} trillion`;
   if (a >= 1e9) return `¥${(n / 1e9).toFixed(a >= 1e10 ? 1 : 2)} billion`;
   if (a >= 1e6) return `¥${(n / 1e6).toFixed(1)} million`;

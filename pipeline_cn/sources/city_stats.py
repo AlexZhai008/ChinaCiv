@@ -203,5 +203,5 @@ class CityStats(FileSource):
                "sources": sources, "cities": dict(sorted(cities_out.items()))}
         OUTPUT.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"    {len(cities_out)} units, {sum(len(r) for r in cities_out.values())} values → {OUTPUT.name}")
-        return {"cities": cities_out, "vintage": "2024 (provincial yearbooks 2025 and 2024 bulletins)",
+        return {"cities": cities_out, "vintage": "2024 年（各省统计年鉴 2025 及 2024 年统计公报）",
                 "_files": list(TABLES)}

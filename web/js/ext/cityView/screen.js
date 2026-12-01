@@ -91,7 +91,7 @@ function header(m) {
     </div>
   </header>
   <nav class="cv-tabs" aria-label="City View sections">
-    ${TABS.map(([id, label, ic]) => `<button type="button" data-tab="${id}">${icon(ic, "•", { size: 14 })}<span>${label}</span></button>`).join("")}
+    ${TABS.filter(([id]) => id !== "workforce" || hasWorkforce(m)).map(([id, label, ic]) => `<button type="button" data-tab="${id}">${icon(ic, "•", { size: 14 })}<span>${label}</span></button>`).join("")}
   </nav>`;
 }
 
@@ -124,18 +124,22 @@ function citizens(m) {
     <div class="cv-citizens" data-citizens>${citizensHtml(m, undefined)}</div>
     <h4 class="cv-h4">Population</h4>
     <div class="cv-card">
-      <div class="cv-card-h"><span>Population ${series.length ? `${series[0].year}–${series.at(-1).year}` : ""}</span>${
+      <div class="cv-card-h"><span>Population${series.length >= 2 ? ` ${series[0].year}–${series.at(-1).year}` : ""}</span>${
         ch != null ? `<span class="${ch >= 0 ? "good" : "bad"}">${signed(ch)}</span>` : ""}</div>
       ${sparkline(series, { fmt: (v) => popShort(v), title: `Population of ${c.name} by year` })}
       <p class="cv-note">Published annual resident population, where a comparable series exists.</p>
     </div>
     <div class="cv-stats">
-      ${row("pop", "👥", "Employed residents", c.employed, null, int, null, c.population, empSub, usEmpShare != null ? usEmpShare * c.population : null)}
-      ${row("unemployment", "😐", "Unemployment", c.unemployment, n.unemployment, (x) => pct(x), "low")}
-      ${row("l-income", "💵", "Median household income", c.median_income, n.median_income, dollars, "high")}
-      ${row("l-homeownership", "🔑", "Median rent / month", c.median_rent, n.median_rent, dollars, null)}
-      ${row("l-home", "🏠", "Median home value", c.home_value, n.home_value, dollars, null)}
-      ${row(null, "⚖️", "Rent burden (rent ÷ income)", c.rent_burden, n.rent_burden, (x) => pct(x), "low")}
+      ${[
+        c.employed != null && row("pop", "👥", "Employed residents", c.employed, null, int, null, c.population, empSub, usEmpShare != null ? usEmpShare * c.population : null),
+        c.unemployment != null && row("unemployment", "😐", "Unemployment", c.unemployment, n.unemployment, (x) => pct(x), "low"),
+        c.median_income != null && row("l-income", "💵", "Median household income", c.median_income, n.median_income, dollars, "high"),
+        c.indicators?.income_pc != null && row("l-income", "💵", "Per capita disposable income", c.indicators.income_pc, n.indicators?.income_pc, dollars, "high", null,
+          `${c.metric_meta?.income_pc?.year ?? ""}${n.indicators?.income_pc != null ? ` · National ${dollars(n.indicators.income_pc)}` : ""}`),
+        c.median_rent != null && row("l-homeownership", "🔑", "Median rent / month", c.median_rent, n.median_rent, dollars, null),
+        c.home_value != null && row("l-home", "🏠", "Median home value", c.home_value, n.home_value, dollars, null),
+        c.rent_burden != null && row(null, "⚖️", "Rent burden (rent ÷ income)", c.rent_burden, n.rent_burden, (x) => pct(x), "low"),
+      ].filter(Boolean).join("")}
     </div>
     <div class="cv-legend-tiles">${tileLegend(m)}<p>${tilesNote}</p></div>
     <h4 class="cv-h4">Mapped administrative areas <span class="muted">(${(c.counties || []).length})</span></h4>
@@ -160,12 +164,14 @@ export function countiesTable(m, data) {
   const maxPop = rows[0][col.population] || 1;
   const show = rows.slice(0, 8);
   const vint = data.vintage ? ` (${esc(data.vintage)})` : "";
+  // The US table has household income per county; the China table has GDP per resident instead.
+  const third = col.income != null ? ["Income", col.income] : ["GDP / person", col.gdp_pc];
   return `<div class="cv-ctable" role="table" aria-label="Member counties">
-    <div class="cv-cr cv-cr-h" role="row"><span role="columnheader">County</span><span role="columnheader">People</span><span role="columnheader">/km²</span><span role="columnheader">Income</span></div>
+    <div class="cv-cr cv-cr-h" role="row"><span role="columnheader">County</span><span role="columnheader">People</span><span role="columnheader">/km²</span><span role="columnheader">${third[0]}</span></div>
     ${show.map((r) => `<div class="cv-cr" role="row">
       <span role="cell" class="cv-cn">${esc(r[col.name])} <small>${esc(r[col.state])}</small>${bar(r[col.population] / maxPop, "var(--sc, #c9a45c)")}</span>
       <span role="cell">${compact(r[col.population])}</span><span role="cell">${r[col.density] != null ? int(r[col.density]) : "–"}</span>
-      <span role="cell">${money(r[col.income])}</span></div>`).join("")}
+      <span role="cell">${third[1] != null ? money(r[third[1]]) : "–"}</span></div>`).join("")}
     ${rows.length > show.length ? `<p class="muted cv-note">and ${rows.length - show.length} more.</p>` : ""}
     <p class="cv-note">Published regional figures${vint}.</p>
   </div>`;
@@ -232,7 +238,11 @@ function economy(m) {
 }
 
 // --- workforce -----------------------------------------------------------------------------------------------------
+// Jobs by industry come from the US census; the China data has no comparable city series, so the tab is left out.
+const hasWorkforce = (m) => m.city.employed != null || (m.inds || []).some((d) => d.jobs);
+
 function workforce(m) {
+  if (!hasWorkforce(m)) return "";
   const cards = m.inds.map((d) => {
     const spec = d.lq != null && d.lq >= 1.25;
     return `<div class="cv-bld${spec ? " spec" : ""}" title="${esc(d.label)}: ${int(d.jobs)} residents work here (${pct(d.share)}; national ${pct(d.natShare)})">
@@ -284,7 +294,7 @@ const COMPARE = {
   size: [
     ["Population", (c) => c.population, (v) => popShort(v)],
     ["GDP / person", (c) => (c.gdp != null && c.population ? c.gdp / c.population : null), money],
-    ["Income", (c) => c.median_income, money],
+    ["Income", (c) => c.median_income ?? c.indicators?.income_pc ?? null, money],
     ["Growth", (c) => (Number.isFinite(c.growth) ? c.growth : null), (v) => signed(v)],
   ],
   housing: [
@@ -313,14 +323,16 @@ export function compareTable(m, set = "size") {
 }
 
 function compare(m) {
+  // The housing set is US census data; show its switch only when one of these cities has a value.
+  const housing = [m.city, ...m.peers].some((c) => COMPARE.housing.some(([, f]) => f(c) != null));
   return `
   <section class="cv-sec" id="cv-compare" data-sec="compare" aria-labelledby="cv-h-compare">
     <h3 id="cv-h-compare">${icon("layers", "⚖️", { size: 15 })}Compare</h3>
     <p class="cv-lead">The ${m.peers.length} cities closest in population. Click one to open it.</p>
-    <div class="cv-seg" role="group" aria-label="Metrics">
+    ${housing ? `<div class="cv-seg" role="group" aria-label="Metrics">
       <button type="button" data-set="size" aria-pressed="true">Size &amp; wealth</button>
       <button type="button" data-set="housing" aria-pressed="false">Housing &amp; jobs</button>
-    </div>
+    </div>` : ""}
     <div data-compare>${compareTable(m, "size")}</div>
   </section>`;
 }

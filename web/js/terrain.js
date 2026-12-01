@@ -21,6 +21,7 @@ export const DEFAULT_TABLES = {
     { id: 1, name: "Hills", rule: "Rough terrain inside the hex." },
     { id: 2, name: "Mountains", rule: "Very rough or high terrain." },
     { id: 3, name: "Peaks", rule: "Alpine heights." },
+    { id: 4, name: "Plateau", rule: "High ground (mean 2,700 m or more) with only hill-level relief." },
   ],
   cover: [
     { id: 0, key: "none", name: "Unknown" },

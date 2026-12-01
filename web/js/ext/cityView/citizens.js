@@ -155,7 +155,8 @@ export function citizensHtml(m, data) {
       <div><small>Standout citizens</small><b>${esc(label[top.row]?.[top.key] || top.key)}</b>
       <span>${pct(top.share, 1)} of ${esc(topRow.noun[1])} here, ${pct(top.national, 1)} nationally: ${top.ratio.toFixed(1)}× the national share.</span></div></div>` : "";
 
-  const rows = ROWS.map((rd) => {
+  // Only the categories this dataset defines (China: age and education from the census); others are US-only.
+  const rows = ROWS.filter((rd) => !data.groups || data.groups[rd.id]).map((rd) => {
     const row = row0[rd.id];
     const head = `<div class="cv-cz-h"><b>${esc(rd.title)}</b><span>${esc(rd.sub)}</span></div>`;
     if (!row) {
@@ -210,7 +211,7 @@ export function citizensHtml(m, data) {
     ${great}
     ${unreliable}
     <div class="cv-cz${row0.reliable === false ? " unreliable" : ""}">${rows}</div>
-    <p class="cv-note">${esc(data.vintage || "Published demographics")}. Figures are rounded (largest remainder) so each row adds up; hover or tap a figure for its share.${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">View source</a>.` : ""}</p>`;
+    <p class="cv-note">${esc(data.vintage || "Published demographics")}. Figures are rounded (largest remainder) so each row adds up; hover or tap a figure for its share.${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">View source</a>` : ""}</p>`;
 }
 
 /** Paint the figure canvases and wire the read-outs. */

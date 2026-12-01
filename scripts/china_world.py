@@ -28,7 +28,14 @@ WORLDCOVER = (
 )
 MARGIN = 175.0
 RADIUS = 25.0
-RELIEF_LABELS = ['平原', '丘陵', '山地', '高山']
+RELIEF_LABELS = ['平原', '丘陵', '山地', '高山', '高原']
+# Rules as applied (pipeline.build.world.classify_relief, then the plateau split below); spread = population std of
+# the hex's elevation samples.
+RELIEF_RULES = ['起伏小：六边形内高程标准差小于 85 米。', '标准差 85–260 米。',
+                '标准差不小于 260 米，或平均海拔 2,300–2,700 米。', '平均海拔不小于 2,700 米且标准差不小于 260 米：高大山地。',
+                '平均海拔不小于 2,700 米但标准差小于 260 米：起伏和缓的高原面（与山地、丘陵的起伏门槛一致）。']
+PLATEAU = 4
+PLATEAU_STD = 260  # the same spread that separates mountains from hills (calibrated in scripts/verify/plateau.py)
 WATER_LABELS = ['陆地', '海洋', '沿海', '湖泊']
 COVER_LABELS = ['无可用分类', '落叶林', '针叶林', '树木覆盖', '灌木', '草地', '牧场', '耕地', '湿地', '建成区', '裸地', '冰雪']
 # ESA WorldCover v200 published colour palette, grouped into USACIV classes for display.
@@ -270,9 +277,12 @@ def build(data, cache, output, index, classified_cover=None):
         if not water[i]:
             heights = [h for h in samples if h >= -100] or samples or [0.0]
             average = round(fmean(heights))
-            kind = classify_relief(max(average, 0), pstdev(heights))
+            spread = pstdev(heights)
+            kind = classify_relief(max(average, 0), spread)
             if kind in (1, 2) and is_valley_floor(heights):
                 kind -= 1
+            if kind == 3 and spread < PLATEAU_STD:
+                kind = PLATEAU  # high but gently rolling: the Tibetan and Qinghai plateau surfaces, not peaks
             elev.append(average)
             elev_max.append(max(0, round(max(heights))))
             relief.append(kind)
@@ -304,11 +314,11 @@ def build(data, cache, output, index, classified_cover=None):
 
     tables = {
         'water': [{'id': i, 'name': name} for i, name in enumerate(WATER_LABELS)],
-        'relief': [{'id': i, 'name': name} for i, name in enumerate(RELIEF_LABELS)],
+        'relief': [{'id': i, 'name': name, 'rule': RELIEF_RULES[i]} for i, name in enumerate(RELIEF_LABELS)],
         'cover': [{'id': 0, 'key': 'none', 'name': COVER_LABELS[0]}] +
                  [{'id': cid, 'key': key, 'name': COVER_LABELS[cid], 'color': color} for cid, key, _, color, _, _ in COVER],
         'notes': {'water': '按行政区、陆地及湖泊几何的七点多数采样，仅供可视化。',
-                  'relief': 'NOAA ETOPO1 高程，5 弧分采样投影至 25 公里六边形。',
+                  'relief': 'NOAA ETOPO1 高程，5 弧分采样投影至 25 公里六边形；平均海拔 2,700 米以上按起伏分为高山和高原。',
                   'cover': cover_note},
     }
     world = dict(version=2, grid=grid.to_dict(), width=width, height=height, margin=MARGIN, owner=owner,

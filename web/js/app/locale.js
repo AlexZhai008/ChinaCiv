@@ -74,6 +74,11 @@ export function initLocale() {
   document.documentElement.lang = english ? "en" : "zh-CN";
   document.title = english ? "ChinaCiv — China as a strategy game" : "ChinaCiv · 中国文明地图";
   if (english) {
+    // index.html ships Chinese so the first paint (before modules load) is already in the default language.
+    const loading = document.getElementById("loading");
+    if (loading) loading.textContent = "Surveying the land…";
+    const brand = document.querySelector(".brand");
+    if (brand) { brand.title = "China"; brand.querySelector(".brand-text").textContent = "China"; }
     document.querySelector('meta[name="description"]').content =
       "Explore China’s geography, cities and public statistics on a hex-based strategy map.";
   }

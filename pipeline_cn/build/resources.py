@@ -35,6 +35,29 @@ OFFSHORE_RINGS = 3
 PLACEHOLDER_AREAS = 3
 NUCLEAR_MIN = 100  # MW; drops the 20 MW experimental fast reactor
 NUCLEAR_MERGE_KM = 15
+# GPPD coal plants of 2,000 MW or more that the 2025 dataset lacks (all coastal), with their Chinese names.
+# Added only when the 2025 dataset has less than half that capacity within COAL_MERGE_KM.
+COAL_MERGE_KM = 10
+COAL_ZH = {
+    "Taizhong Taichung": "台中发电厂", "Waigaoqiao power station": "外高桥电厂", "Guodian Beilun power station": "国电北仑电厂",
+    "Guohua Taishan power station": "国华台山电厂", "Jiaxing power station": "嘉兴电厂", "Ninghai power station": "国华宁海电厂",
+    "Houshi power station": "后石电厂", "Huaneng Yuhuan power station": "华能玉环电厂", "Mailao": "麦寮电厂",
+    "Huaneng Haimen power station": "华能海门电厂", "Castle Peak power station": "青山发电厂",
+    "Shidongkou power station": "石洞口电厂", "Suizhong power station": "绥中电厂", "SDIC Qinzhou power station": "国投钦州电厂",
+    "Chaozhou Sanbaimen power station": "潮州三百门电厂", "Fujian Hongshan power station": "鸿山热电厂",
+    "Guangdong Huilai power station": "惠来电厂", "Tianjin Beijiang power station": "北疆电厂",
+    "Meizhou Wan power station": "湄洲湾电厂", "Huaneng Fuzhou power station": "华能福州电厂", "Lusigang power station": "吕四港电厂",
+    "Fangchenggang Coal": "防城港电厂", "Datang Ningde power station": "大唐宁德电厂", "Huanghua Cangzhou power station": "沧州黄骅电厂",
+    "Shanwei Honghaiwan power station": "红海湾电厂", "Yangxi Zhujiang power station": "阳西电厂",
+    "Zheneng Wenzhou power station": "浙能温州电厂", "Zheneng Yueqing power station": "浙能乐清电厂", "CKI Lamma power station": "南丫发电厂",
+    "Datang Wushashan power station": "大唐乌沙山电厂", "Fuzhou Kemen power station": "可门电厂", "Hsinta (coal)": "兴达发电厂",
+    "Rizhao power station": "日照电厂", "Binhai Port Unit 1": "滨海港电厂", "Guohua Shouguang power station": "国华寿光电厂",
+    "Huarun Cangnan power station": "华润苍南电厂", "Shanghai Caojing power station": "漕泾电厂",
+    "Zhejiang Taizhou-2 power station": "台州第二发电厂", "Zheneng Liuheng power station": "浙能六横电厂",
+}
+# GPPD hydro plants of 1,000 MW or more that the 2025 dataset lacks (checked one by one; GPPD's "Gongzui" 2,100 MW
+# is left out: the 2025 dataset has 龚嘴 at its actual 770 MW).
+HYDRO_ZH = {"Pushihe": "蒲石河抽水蓄能电站", "Ming-Tan": "明潭抽水蓄能电站", "Ming-Hu": "明湖抽水蓄能电站"}
 NUCLEAR_ZH = {"Changjiang": "昌江核电站", "Daya Bay": "大亚湾核电站", "Fangchenggang": "防城港核电站",
               "Fangjiashan": "方家山核电站", "Fuqing": "福清核电站", "Hongyanhe": "红沿河核电站", "Ling Ao": "岭澳核电站",
               "Ningde": "宁德核电站", "Qinshan 2": "秦山第二核电站", "Tianwan": "田湾核电站", "Yangjiang": "阳江核电站"}
@@ -46,10 +69,13 @@ TYPES = [
        f"(2021) at least {NUCLEAR_MIN} MW. Value is the installed capacity listed; plants and units newer than those "
        "sources are missing, so this undercounts China's fleet.", SRC),
     _t("hydro", "Hydroelectric dam", "energy", "💧", "#3fa7d6", "MW",
-       f"Hydropower plants of at least {PLANT_MIN['hydropower']:,} MW installed capacity. Value is the whole plant.", SRC),
+       f"Hydropower plants of at least {PLANT_MIN['hydropower']:,} MW installed capacity. Value is the whole plant. "
+       "Three pumped-storage plants missing from the 2025 China dataset are added from WRI's Global Power Plant Database "
+       "(2021).", SRC),
     _t("coal_plant", "Coal power plant", "energy", "🏭", "#5a5a5a", "MW",
        f"Coal plants of at least {PLANT_MIN['coal']:,} MW installed capacity, the phases of one plant summed. "
-       "Value is the whole plant.", SRC),
+       "Value is the whole plant. The 2025 China dataset lacks most large coastal coal plants: those are added from WRI's "
+       "Global Power Plant Database (2021).", SRC),
     _t("gas_plant", "Gas power plant", "energy", "⚡", "#f08a24", "MW",
        f"Gas and oil plants of at least {PLANT_MIN['oil/gas']:,} MW installed capacity. Value is the whole plant.", SRC),
     _t("wind", "Wind farms", "energy", "🌬️", "#9fd8cb", "MW",
@@ -71,6 +97,29 @@ TYPES = [
 ]
 RANK = {t["id"]: i for i, t in enumerate(TYPES)}
 PHASE = re.compile(r"(（[^）]*）|\([^)]*\)|[一二三四五六七八九十\d]+期.*|扩建.*|改扩建.*|[#＃]\d.*)$")
+
+
+# Chinese names for the EIA/ARI plays, basins and stratigraphic ages (the source is in English).
+PLAY_ZH = {"Permian": "二叠系", "Qiongzhusi": "筇竹寺组", "Longmaxi": "龙马溪组", "Niutitang/Shuijintuo": "牛蹄塘组／水井沱组",
+           "Qixia/Maokou": "栖霞组／茅口组", "Ketuer": "柯吐尔组", "Pingdiquan/Lucaogou": "平地泉组／芦草沟组",
+           "Qingshankou": "青山口组", "Mufushan": "幕府山组", "Wufeng/Gaobiajian": "五峰组／高家边组",
+           "Upper Permian": "上二叠统", "Lower Ordovician": "下奥陶统", "Middle-Upper Ordovician": "中—上奥陶统",
+           "Lower Cambrian": "下寒武统"}
+BASIN_ZH = {"Sichuan": "四川盆地", "Jianghan": "江汉盆地", "Tarim": "塔里木盆地", "Junggar": "准噶尔盆地",
+            "Songliao": "松辽盆地", "Greater Subei": "苏北盆地"}
+AGE_ZH = {"Permian": "二叠系", "Lower Cambrian": "下寒武统", "Lower Silurian": "下志留统", "Lower Triassic": "下三叠统",
+          "Triassic": "三叠系", "Cretaceous": "白垩系", "Cambrian": "寒武系", "Upper Ordovician-Lower Siluran": "上奥陶统—下志留统",
+          "Upper Permian": "上二叠统", "Lower Ordovician": "下奥陶统", "Middle-Upper Ordovician": "中—上奥陶统"}
+HAN = re.compile(r"[一-鿿]")
+
+
+def _zh_name(name: str) -> str:
+    """Dataset names keep their language; only the English unit label inside a Chinese name is converted."""
+    return re.sub(r"[（(]\s*Unit\s*(\d+)\s*[）)]", r"（\g<1>号机组）", name)
+
+
+def _state_name(cmap: ChinaMap, cell: int) -> str | None:
+    return cmap.states[cmap.owner[cell]]["name"] if cell >= 0 and cmap.owner[cell] >= 0 else None
 
 
 def _base(name: str) -> str:
@@ -105,8 +154,21 @@ def _plants(cmap: ChinaMap) -> list[dict]:
     nuclear = [cmap.proj.forward(p["lon"], p["lat"]) for p in plants if p["type"] == "nuclear"]
     for p in load_interim("cn_gppd_nuclear")["plants"]:
         x, y = cmap.proj.forward(p["lon"], p["lat"])
+        if p["type"] != "nuclear":
+            continue
         if p["mw"] >= NUCLEAR_MIN and all((x - a) ** 2 + (y - b) ** 2 > NUCLEAR_MERGE_KM ** 2 for a, b in nuclear):
             plants.append({**p, "name": NUCLEAR_ZH.get(p["name"], p["name"])})
+    coal = [(*cmap.proj.forward(p["lon"], p["lat"]), p["mw"]) for p in plants if p["type"] == "coal"]
+    for p in load_interim("cn_gppd_nuclear")["plants"]:
+        if p["type"] == "hydro" and p["name"] in HYDRO_ZH:
+            plants.append({**p, "type": "hydropower", "name": HYDRO_ZH[p["name"]], "source": "cn_gppd_nuclear"})
+            continue
+        if p["type"] != "coal" or p["name"] not in COAL_ZH or p["mw"] < 2000:
+            continue
+        x, y = cmap.proj.forward(p["lon"], p["lat"])
+        if sum(mw for a, b, mw in coal if (x - a) ** 2 + (y - b) ** 2 <= COAL_MERGE_KM ** 2) < p["mw"] / 2:
+            plants.append({**p, "name": COAL_ZH[p["name"]], "source": "cn_gppd_nuclear"})
+            coal.append((x, y, p["mw"]))
     return plants
 
 
@@ -136,7 +198,11 @@ def power_plants(cmap: ChinaMap) -> list[dict]:
         word = "台机组" if t == "nuclear" else "个项目"
         detail = (f"{len(group)} {word}{_years(g[0]['year'] for g in group)}" if len(group) > 1
                   else _years([group[0][0]["year"]]).lstrip("，") or "已投运")
-        items.append({"type": t, "name": base, "x": x, "y": y, "cell": cell, "value": round(mw), "detail": detail})
+        item = {"type": t, "name": _zh_name(base), "x": x, "y": y, "cell": cell, "value": round(mw), "detail": detail}
+        if group[0][0].get("source"):
+            item["source"] = group[0][0]["source"]
+            item["detail"] = f"{detail}；装机据 WRI 全球电厂数据库（2021）"
+        items.append(item)
 
     for (t, cell), group in clusters.items():
         mw = sum(p["mw"] for p, _, _ in group)
@@ -146,8 +212,13 @@ def power_plants(cmap: ChinaMap) -> list[dict]:
         x, y = _wmean(group, lambda p: p["mw"])
         lead = group[0][0]
         city = next((c["name"] for c in cmap.cities if c["id"] == cmap.city_at(cell)), None)
-        name = lead["name"] if len(group) == 1 or not city else f"{city}{'风电' if t == 'wind' else '光伏'}（{len(group)} 个项目）"
-        detail = (f"含{lead['name']}（{lead['mw']:,.0f} MW）" if len(group) > 1 else "") + _years(p["year"] for p, _, _ in group)
+        word = "风电" if t == "wind" else "光伏"
+        # The 2025 dataset names most wind and solar projects only in English: those get a place-based name.
+        if len(group) == 1:
+            name = lead["name"] if HAN.search(lead["name"]) else f"{city or _state_name(cmap, cell) or ''}{word}项目"
+        else:
+            name = f"{city or _state_name(cmap, cell) or ''}{word}（{len(group)} 个项目）"
+        detail = (f"最大单个项目 {lead['mw']:,.0f} MW" if len(group) > 1 else "") + _years(p["year"] for p, _, _ in group)
         items.append({"type": t, "name": name, "x": x, "y": y, "cell": cell, "value": round(mw),
                       "detail": detail.lstrip("，") or "已投运"})
     return items
@@ -189,12 +260,12 @@ def shale_plays(cmap: ChinaMap) -> list[dict]:
         ks = in_cell[cell]
         kind, p, _ = plays[ks[0]]
         basin = p["basin"].split(" (")[0]
-        also = list(dict.fromkeys(plays[k][1]["name"] for k in ks[1:] if plays[k][1]["name"] != p["name"]))
+        also = list(dict.fromkeys(PLAY_ZH[plays[k][1]["name"]] for k in ks[1:] if plays[k][1]["name"] != p["name"]))
         x, y = cmap.center(cell)
-        detail = f"{basin} Basin; {p['age']} {(p['lithology'] or '').lower()}".strip("; ")
+        detail = f"{BASIN_ZH[basin]}，{AGE_ZH[p['age']]}"
         if also:
-            detail += f"; also over the {', '.join(also)} play{'s' if len(also) > 1 else ''}"
-        items.append({"type": kind, "name": f"{p['name']} play", "x": x, "y": y, "cell": cell,
+            detail += f"；同时位于{'、'.join(also)}页岩区"
+        items.append({"type": kind, "name": f"{PLAY_ZH[p['name']]}页岩区（{BASIN_ZH[basin]}）", "x": x, "y": y, "cell": cell,
                       "value": round(p["area_km2"]) if p["area_km2"] else None, "detail": detail})
     return items
 
@@ -219,14 +290,37 @@ def add_energy_to_states(items: list[dict], types: list[dict]) -> None:
     write_web("states.json", rows)
 
 
+def _settle_near(items: list[dict], grid) -> int:
+    """Like upstream _settle, but a site whose true position lies outside its (land) hex, typically a coastal
+    plant in a hex the map draws as sea, keeps the point of its hex nearest the true position (just inside the
+    edge) instead of jumping to the hex centre. Returns how many points were moved."""
+    moved = 0
+    for it in items:
+        x, y = round(it["x"], 1), round(it["y"], 1)
+        if grid.cell_at(x, y) != it["cell"]:
+            cx, cy = grid.center(*grid.col_row(it["cell"]))
+            lo, hi = 0.0, 1.0  # largest t with centre + t·(true − centre) still inside the cell
+            for _ in range(24):
+                mid = (lo + hi) / 2
+                if grid.cell_at(cx + mid * (x - cx), cy + mid * (y - cy)) == it["cell"]:
+                    lo = mid
+                else:
+                    hi = mid
+            t = lo * 0.9  # a little inside the edge, so the icon reads as on land
+            x, y = round(cx + t * (x - cx), 1), round(cy + t * (y - cy), 1)
+            moved += 1
+        it["x"], it["y"] = x, y
+    return moved
+
+
 def build() -> None:
     cmap = ChinaMap()
     items = power_plants(cmap) + shale_plays(cmap)
     items.sort(key=lambda it: (RANK[it["type"]], -(it["value"] or 0)))
-    moved = _settle(items, cmap.grid)
+    moved = _settle_near(items, cmap.grid)
     src = {t["id"]: t["source"] for t in TYPES}
     for it in items:
-        it["source"] = src[it["type"]]
+        it["source"] = it.get("source") or src[it["type"]]
         it["state"] = cmap.state_of(it["cell"])
         it["cbsa"] = cmap.city_at(it["cell"])
     present = {it["type"] for it in items}
@@ -239,4 +333,4 @@ def build() -> None:
     counts = defaultdict(int)
     for it in items:
         counts[it["type"]] += 1
-    print("    " + ", ".join(f"{t['id']} {counts[t['id']]}" for t in TYPES) + f"; {moved} moved to their hex centre")
+    print("    " + ", ".join(f"{t['id']} {counts[t['id']]}" for t in TYPES) + f"; {moved} moved inside their hex (nearest point to the true position)")

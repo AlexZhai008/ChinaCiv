@@ -19,7 +19,8 @@ export function showCellTooltip(mx, my, w, i, lens, showResources = true) {
     lines.push(`<b>${esc(nameOf(w.tables.water, wt) || "Water")}</b>${depth}`);
   } else {
     const cover = w.cover[i] > 0 ? nameOf(w.tables.cover, w.cover[i]) : null;
-    const relief = w.relief[i] > 0 ? nameOf(w.tables.relief, w.relief[i]) : null;
+    const kind = (w.reliefKind || w.relief)[i];
+    const relief = kind > 0 ? nameOf(w.tables.relief, kind) : null;
     const terrain = [cover, relief].filter(Boolean).join(" · ") || (relief ?? "Land");
     lines.push(`<b>${esc(terrain)}</b> <span class="muted">· ${int(raw.elev[i])} m</span>`);
   }

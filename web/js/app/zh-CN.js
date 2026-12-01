@@ -96,7 +96,7 @@ Leaderboards|排行榜
 Rank|排名
 Ranks|排名
 Statistical sources|统计来源
-Amenities & Housing|民生与住房
+Amenities & Housing|生活与收入
 Workforce by industry|分行业就业
 Yields · rank among provinces|产出 · 省级排行
 Biggest cities|主要城市
@@ -527,8 +527,8 @@ Mapped power capacity by state|各省已制图装机容量
 Mapped capacity by type|按类型的已制图装机容量
 Read with care|使用须知
 Nuclear power plants in the 2025 China plant dataset, plus those only in WRI's Global Power Plant Database (2021) at least 100 MW. Value is the installed capacity listed; plants and units newer than those sources are missing, so this undercounts China's fleet.|2025 年中国电厂数据集中的核电站，加上仅见于 WRI 全球电厂数据库（2021）且不小于 100 兆瓦的核电站。数值为所列装机容量；比这些数据源更新的电站和机组缺失，因此少于中国实际核电规模。
-Hydropower plants of at least 1,000 MW installed capacity. Value is the whole plant.|装机容量不小于 1,000 兆瓦的水电站。数值为全厂装机。
-Coal plants of at least 2,000 MW installed capacity, the phases of one plant summed. Value is the whole plant.|装机容量不小于 2,000 兆瓦的燃煤电厂（同一电厂各期合计）。数值为全厂装机。
+Hydropower plants of at least 1,000 MW installed capacity. Value is the whole plant. Three pumped-storage plants missing from the 2025 China dataset are added from WRI's Global Power Plant Database (2021).|装机容量不小于 1,000 兆瓦的水电站。数值为全厂装机。2025 年中国电厂数据集缺少的 3 座抽水蓄能电站取自 WRI 全球电厂数据库（2021）。
+Coal plants of at least 2,000 MW installed capacity, the phases of one plant summed. Value is the whole plant. The 2025 China dataset lacks most large coastal coal plants: those are added from WRI's Global Power Plant Database (2021).|装机容量不小于 2,000 兆瓦的燃煤电厂（同一电厂各期合计）。数值为全厂装机。2025 年中国电厂数据集缺少大多数大型沿海燃煤电厂，这些电厂取自 WRI 全球电厂数据库（2021）。
 Gas and oil plants of at least 1,500 MW installed capacity. Value is the whole plant.|装机容量不小于 1,500 兆瓦的燃气（燃油）电厂。数值为全厂装机。
 Wind capacity, shown where a hex totals at least 1,000 MW. Projects are summed per hex, since a large base is filed as many projects. Offshore farms are placed on the nearest coastal hex (up to 3 hexes away). Projects the source places at a shared stand-in point (a province centroid) are left out: about a sixth of the listed wind capacity.|风电装机：一个六边形内合计不少于 1,000 兆瓦时显示。大型基地常分为多个项目登记，因此按六边形汇总。海上风电放在最近的沿海六边形（最远 3 格）。数据源以共用替代点（省份中心）定位的项目未计入，约占所列风电装机的六分之一。
 Utility-scale solar capacity, shown where a hex totals at least 1,000 MW (rooftop solar is not included). Projects are summed per hex, since a large base is filed as many projects.|集中式光伏装机：一个六边形内合计不少于 1,000 兆瓦时显示（不含屋顶光伏）。大型基地常分为多个项目登记，因此按六边形汇总。
@@ -620,7 +620,7 @@ National connector expressway|国家高速联络线
 OpenStreetMap expressways shown as 25 km radius hex links. Class 0: national trunk expressways G1-G99. Class 1: national connector routes (four-digit G numbers). Provincial S routes and unnumbered pieces are left off.|高速公路走向来自 OpenStreetMap，以半径 25 公里的六边形连线显示。粗线为国家高速主线 G1–G99，细线为国家高速联络线（四位数 G 编号）。省级 S 高速和无编号路段未显示。
 The 40 largest flows of goods between provinces (CEADs 2020 input-output estimates)|省际货物流量最大的 40 对（CEADs 2020 投入产出估算）
 Mined minerals|矿产
-Location quotient: the sector’s share of city GDP divided by its national share. ×2 means twice as concentrated nationally. Cities of 250K+ people; the 15 most specialised are outlined on the map.|区位熵：该产业在城市 GDP 中的占比除以其全国占比，×2 表示集中度是全国的两倍。仅含常住人口 25 万以上的城市；专业化程度最高的 15 个城市在地图上勾出。
+Location quotient: the sector’s share of city GDP divided by its national share. ×2 means twice as concentrated nationally. Cities of 25万+ people; the 15 most specialised are outlined on the map.|区位熵：该产业在城市 GDP 中的占比除以其全国占比，×2 表示集中度是全国的两倍。仅含常住人口 25 万以上的城市；专业化程度最高的 15 个城市在地图上勾出。
 of national GDP.|占全国 GDP。
 Specialisation in tertiary sector|第三产业专业化程度
 Specialisation in secondary sector|第二产业专业化程度
@@ -628,7 +628,7 @@ Specialisation in primary sector|第一产业专业化程度
 Sector comparisons use shares of published GDP. Cities with an unavailable sector value are excluded from that ranking.|产业比较使用公布 GDP 中的占比。缺少该产业数值的城市不参与相应排名。
 Population, density and demographic comparisons.|人口、密度与人口结构比较。
 Growth 2021–2024|2021–2024 年增长
-Population change 2021–2024 from comparable published series. Cities of 250K+ people.|2021–2024 年人口变化，来自可比的公开序列。仅含常住人口 25 万以上的城市。
+Population change 2021–2024 from comparable published series. Cities of 25万+ people.|2021–2024 年人口变化，来自可比的公开序列。仅含常住人口 25 万以上的城市。
 Pasture|牧场
 Scrub|灌木
 Land-cover samples are generalised to the hex grid. Sector shares use reported GDP and sector totals.|地类取样已归并到六边形网格。产业占比使用公布的 GDP 及产业合计。
@@ -660,6 +660,153 @@ Tip: drag across the chart below to select a group.|提示：在下方图表上�
 A blank means a comparable statistic was unavailable.|空白表示没有可比的统计数据。
 Median gross rent / mo|月租金中位数
 Rent ÷ income|租金收入比
+Press / or Ctrl K to search|按 / 或 Ctrl+K 搜索
+GDP / person|人均 GDP
+GDP / PERSON|人均 GDP
+City View · city|城市视图
+No yearly estimates for this metro.|暂无该城市的历年人口数据。
+Published annual resident population, where a comparable series exists.|公开发布的年末常住人口（有可比序列时显示）。
+On the map each city hex shows|地图上每个城市六边形显示
+≈ residents|≈ 常住人口
+(local population density × hex area, an estimate) and its|（当地人口密度 × 六边形面积的估算值）及其
+main land use|主要用地类型
+(share of the hex's land).|（占该六边形土地的比例）。
+Published regional figures (Prefecture-level data · see indicator years).|公开的地区数据（地级数据 · 年份见各指标）。
+Prefecture-level data · see indicator years|地级数据 · 年份见各指标
+No sector reaches the district concentration threshold.|没有产业达到产业区的集中度门槛。
+◆ On the map|◆ 在地图上
+each district stands as a plaque on a metro hex near the city. The positions are schematic: they show city specialisation, independent of business locations.|每个产业区以牌匾形式立在城市附近的六边形上。位置为示意：表示城市的产业专业化，与企业实际位置无关。
+How districts are chosen|产业区如何选取
+Sector share of city GDP divided by its share of national GDP. A district is drawn at 1.25× or above.|产业占城市 GDP 的比重除以其占全国 GDP 的比重，达到 1.25 倍及以上时绘制产业区。
+China · sector value added 2024. ×N = location quotient.|中国 · 2024 年产业增加值。×N 为区位熵。
+China · sector value added 2024|中国 · 2024 年产业增加值
+Share of national GDP|占全国 GDP 比重
+tertiary|第三产业
+secondary|第二产业
+primary|第一产业
+compares an industry's share of jobs with its national share.|比较某行业在就业中的占比与其全国占比。
+China · same-year statistics. Workforce counts are shown where source definitions are available.|中国 · 同年统计。就业人数仅在来源口径可用时显示。
+Sites whose hex centre lies in one of the city’s counties. Mapped sites only, not the city’s full capacity.|六边形中心位于该城市辖区内的站点。仅含已制图站点，不代表城市全部装机。
+Size & wealth|规模与财富
+Housing & jobs|住房与就业
+District positions are schematic|产业区位置为示意
+residents per hex|每个六边形的常住人口
+(density × area)|（密度 × 面积）
+districts: specialisation by published sector share|产业区：按公布的产业占比衡量的专业化
+The districts are real (sectors with above-average concentration), but their positions are schematic: they do not locate businesses.|产业区是真实的（集中度高于全国平均的产业），但位置为示意，不代表企业所在地。
+National share|全国比重
+Map key|图例
+Show the map key|显示图例
+Hide the map key|隐藏图例
+Selection closed.|已取消选择。
+Economy: Treasurer|经济：财政大臣
+People: Keeper of the Census|人口：户籍大臣
+Land: Surveyor General|土地：测绘总监
+Commerce: Master of Trade|交通运输：商贸大臣
+Culture: Keeper of Wonders|文化：奇观守护者
+Explorer: Cartographer|数据探索：制图师
+Close the advisors (Esc)|关闭顾问（Esc）
+No rows.|无数据行。
+State:|省份：
+Clear the state filter|清除省份筛选
+Per capita disposable income|居民人均可支配收入
+LQ|区位熵
+capacity (MW; other units sort last)|装机容量（MW；其他单位排在最后）
+forest|森林
+cropland|耕地
+grassland|草地
+wetland|湿地
+built-up|建设用地
+pasture & hay|牧草地
+scrub & desert|灌木与荒漠
+Land cover by province|各省地表覆盖
+Mapped ports|已制图港口
+Find a port|查找港口
+Cities table|城市数据表
+Provinces table|省份数据表
+Each dot is a city: GDP per person across, population growth up. Drag a rectangle to select cities and outline them on the map.|每个点代表一个城市：横轴为人均 GDP，纵轴为人口增长。拖出矩形可选中城市并在地图上勾出。
+Growth by metro|城市人口增长
+Population change 2021–2024 by city, from published population series. Grey hexes lie outside them.|2021–2024 年各城市人口变化，来自公开的人口序列。灰色六边形不在这些城市范围内。
+population change|人口变化
+Close panel (Esc)|关闭面板（Esc）
+European Space Agency|欧洲航天局
+is the largest cover on|是最大地类，覆盖
+Forest cover.|森林覆盖。
+Cropland.|耕地。
+Built-up cover.|建设用地覆盖。
+by value|按价值
+The table says which province sells to which, not how the goods travel or between which cities: the line between the two provinces' largest cities is a drawing aid. Line width follows value; colour, the main mode (pipeline dashed).|该表只说明哪个省卖给哪个省，并不说明货物如何运输或在哪些城市之间运输：两省最大城市之间的连线只是绘图辅助。线宽表示价值；颜色表示主要运输方式（管道为虚线）。
+Busiest airports by passenger movements|旅客吞吐量最大的机场
+Busiest cargo airports|货邮吞吐量最大的机场
+Cargo and mail throughput in metric tonnes.|货邮吞吐量（吨）。
+Mode:|运输方式：
+Clear the mode filter|清除运输方式筛选
+both directions|双向合计
+Distance|距离
+between the anchor cities|锚点城市之间
+By mode:|按运输方式：
+Largest commodity:|最大货类：
+UNESCO World Heritage Centre|联合国教科文组织世界遗产中心
+CUFED urban flood events, 2005–2024 · CFDID flood disasters 1994–2023|CUFED 城市内涝事件（2005–2024）· CFDID 洪涝灾害（1994–2023）
+CNY, 2023 prices|人民币，2023 年价格
+Rainfall-induced|降雨型
+Storm surge-induced|风暴潮型
+Snowmelt-induced|融雪型
+Compound|复合型
+Add|添加
+Published administrative type.|公布的行政区类型。
+Year-end population. Individual publisher is shown in Source detail.|年末常住人口，具体发布机构见来源详情。
+Calculated from comparable National Bureau of Statistics series.|根据国家统计局可比序列计算。
+Residents ÷ land area, summed over member counties (Prefecture-level data · see indicator years).|常住人口 ÷ 土地面积，按所辖区县汇总（地级数据 · 年份见各指标）。
+Current prices. Individual publisher is shown in Source detail.|当年价，具体发布机构见来源详情。
+Same-year GDP divided by population.|同年 GDP 除以常住人口。
+Residents with household registration in another province, less former residents registered here but living in other provinces.|户籍在外省的常住人口，减去户籍在本省但居住在外省的人口。
+text|文本
+Disposable income per resident|居民人均可支配收入
+compare regions with a published value for the measure. Rank 1 is the largest.|比较具有该指标公开数值的地区，第 1 名为最大。
+The base colour of each hex is its dominant land-cover group: the largest group among the land samples inside it. Small symbols show the mix: trees scale with the forest share, and fields, reeds, shrubs and grass tufts mark farmland, wetland, scrub and grassland.|每个六边形的底色是其主导地类，即六边形内陆地取样中占比最大的一类。小符号表示构成：树木多少随森林比重变化，田地、芦苇、灌丛和草丛分别表示农田、湿地、灌木和草地。
+Gentle terrain.|地势平缓。
+Rough terrain inside the hex.|六边形内地形崎岖。
+Very rough or high terrain.|地形非常崎岖或海拔较高。
+Alpine heights.|高山地带。
+Water deeper than ~200 m, away from land.|远离陆地、水深超过约 200 米的水域。
+Water next to land or shallower than 200 m.|靠近陆地或水深不足 200 米的水域。
+Hex centre inside a Natural Earth lake.|六边形中心位于 Natural Earth 湖泊内。
+Lenses recolour the map by one published regional measure (China public statistics). Inspect a lens for the geographic scope and statistical basis.|专题按某一公开的地区指标（中国公开统计）为地图重新着色。查看专题可了解其地理范围和统计口径。
+Energy|能源
+value in MW|数值单位：MW
+value in km² play area|数值单位：页岩区面积（km²）
+Base map|底图
+Railroads|铁路
+Mapped major roads|已制图主要公路
+Mapped rail lines|已制图铁路线
+Mapped ports and airports|已制图港口和机场
+Listed scenic sites, universities and landmarks|名录中的景区、高校和地标
+residents|常住人口
+Click to open the city|点击打开城市
+Beyond the borders (not mapped)|国界以外（未制图）
+Mapped airport location.|已制图机场位置。
+Mapped port location.|已制图港口位置。
+Coastal port|沿海港口
+Inland river port|内河港口
+by published education category|按公布的受教育程度分类
+Standout citizens|突出人群
+View source|查看来源
+National reference|全国参照
+Above norm|超出全国水平
+jobs|就业
+Open land|开阔地
+Jobs above the national norm: jobs − jobs ÷ LQ (how districts are ranked)|高于全国水平的就业：就业 − 就业 ÷ 区位熵（产业区按此排序）
+Mostly|主要类型
+Rain|降雨
+Storm|风暴潮
+Snowmelt|融雪
+municipality|直辖市
+province|省级行政区
+city|地级市
+sar|特别行政区
+county|省直辖县级单位
+No mapped resource sites in this metro. Only large sites are mapped (each type has a size threshold).|该城市没有已制图的资源站点。地图只标出大型站点（每类有规模门槛）。
 `;
 
 export const chinese = new Map(entries.trim().split("\n").map((line) => line.split("|")));
@@ -676,23 +823,158 @@ const inline = [
   "Undergraduate institution", "Rail station", "5A scenic area", "UNESCO World Heritage",
   "Open the report", "Close (Esc)", "Source:", "Related map:", "Data:", "Scale:", "Click for the report.",
   "Ranked by share of GDP.", "No data", "no data",
+  // Terms that also appear inside longer generated strings (chart labels, tooltips, table cells).
+  "Coal power plant", "Hydroelectric dam", "Solar farms", "Wind farms", "Nuclear plant", "Gas power plant",
+  "Oil (shale play)", "Natural gas (shale play)",
+  "Forest", "Cropland", "Grassland", "Built-up", "Wetland", "Scrub & desert", "Pasture & hay", "Forest cover",
+  "Built-up cover", "Other (barren rock, sand, ice)",
+  "Rain floods", "Storm surges", "Snowmelt floods", "Compound floods", "Rainfall-induced", "Storm surge-induced",
+  "Snowmelt-induced", "Compound",
+  "Not split by mode", "Electronics", "Chemicals", "Metals", "Transport equipment", "Building materials",
+  "Refined fuels",
+  "Primary sector value added in 2024, including agriculture, forestry, animal husbandry and fisheries.",
+  "Secondary sector value added in 2024, including industry and construction.",
+  "2024 gross domestic or regional product at current prices, shown in CNY.",
+  "Located undergraduate institutions in the imported Ministry of Education directory.",
+  "UNESCO World Heritage entries with a coordinate in the imported directory.",
+  "UNESCO World Heritage Centre", "European Space Agency", "China · same-year statistics",
+  "China · sector value added 2024", "Prefecture-level data · see indicator years", "China public statistics",
+  "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area", "Xinjiang Tianshan", "Fanjingshan",
+  "Quanzhou: Emporium of the World in Song-Yuan China", "CNY, 2023 prices", "by value",
+  "Population change (2021–24)", "Disposable income per resident (2025)", "Residents aged 65+ (2020)",
+  "Interprovincial net migration / population (2020)", "Interprovincial net migration (2020)",
+  "Mapped undergraduate institutions", "Mapped UNESCO World Heritage entries", "Area with population data",
+  "people / km²", "share of residents", "share of classified hexes", "log", "linear", "people",
+  "GDP / person",
 ];
+inline.sort((x, y) => y.length - x.length); // longest first, so a phrase wins over a word inside it
 const extra = new Map([
   ["Open the report", "打开报告"], ["Click for the report.", "点击打开报告。"], ["Source:", "来源："],
   ["Related map:", "相关专题："], ["Data:", "数据："], ["Scale:", "刻度："],
   ["Ranked by share of GDP.", "按占 GDP 的比重排名。"],
+  ["Primary sector value added in 2024, including agriculture, forestry, animal husbandry and fisheries.", "2024 年第一产业增加值，包括农、林、牧、渔业。"],
+  ["Secondary sector value added in 2024, including industry and construction.", "2024 年第二产业增加值，包括工业和建筑业。"],
+  ["2024 gross domestic or regional product at current prices, shown in CNY.", "2024 年地区生产总值（当年价，人民币）。"],
+  ["Located undergraduate institutions in the imported Ministry of Education directory.", "教育部名单中已定位的本科院校。"],
+  ["UNESCO World Heritage entries with a coordinate in the imported directory.", "名录中有坐标的联合国教科文组织世界遗产。"],
 ]);
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const inlinePattern = new RegExp(`(?<![A-Za-z0-9_])(?:${inline.map(escape).join("|")})(?![A-Za-z0-9_])`, "g");
 export const phrases = (text) => text.replace(inlinePattern, (word) => chinese.get(word) || extra.get(word) || word);
 
+// A captured English fragment: a whole entry, else the same with a capital first letter, else in-line terms.
+const tr = (x) => {
+  const k = x.trim();
+  const hit = chinese.get(k) ?? chinese.get(k[0]?.toUpperCase() + k.slice(1)) ?? extra.get(k);
+  if (hit != null) return hit;
+  for (const [pattern, replacement] of patterns) {
+    if (pattern.test(k)) return k.replace(pattern, replacement);
+  }
+  return phrases(k);
+};
+const trThe = (x) => tr(x.replace(/^the /, ""));
+
 export const patterns = [
-  [/^landmark since (\d{4})$/, "$1 年列入"],
-  [/^([\d.]+K?) – ([\d.]+K?): (\d+) areas$/, "$1 – $2：$3 个地区"],
+  [/^(.+) km² play$/, "页岩区面积 $1 km²"],
+  [/^([▲▼≈]) National (.+)$/, "$1 全国 $2"],
+  [/^([\d,]+) hex links( ·)?$/, "$1 段六边形连线$2"],
+  [/^(.+?) – (.+?): (\d+) areas \((.+) people\)$/, "$1 – $2：$3 个地区（$4 人）"],
+  [/^Population (\d{4})–(\d{4})$/, "人口 $1–$2"],
+  // Citizens panel (census figures)
+  [/^(Generations|Education): (\d+ of 10 .+)$/, (_, a, rest) => `${tr(a)}：${rest.split(", ").map((part) => part.replace(/^(\d+) of 10 (.+)$/, (__, n, l) => `${tr(l)} ${n}/10`)).join("，")}`],
+  [/^(.+): ([\d.]+%) nationally$/, (_, a, p) => `${tr(a)}：全国 ${p}`],
+  [/^(.+): ([\d.]+%) \(national ([\d.]+%)\)$/, (_, a, p, q) => `${tr(a)}：${p}（全国 ${q}）`],
+  // City view header, districts and ranks
+  [/^City View · .+$/, "城市视图"],
+  [/^(\d{4}) · National (.+)$/, "$1 年 · 全国 $2"],
+  [/^· ([\d.]+)× its mainland share of GDP\. Districts use the city’s published value added by sector\.$/, "· 占 GDP 比重为全国的 $1 倍。产业区依据该城市公布的分产业增加值。"],
+  [/^City type: ([\d.]+)× its mainland share of GDP \((.+)\)$/, (_, a, b) => `城市类型：占 GDP 比重为全国的 ${a} 倍（${tr(b)}）`],
+  [/^([\d.]+%) of city GDP$/, "占城市 GDP 的 $1"],
+  [/^Population change 2021–2024, published population series\. National: (.+)$/, "2021–2024 年人口变化（公开人口序列）。全国：$1"],
+  [/^(.+): #(\d+) of ([\d,]+) \(1 = fastest growing\)$/, (_, a, r, n) => `${tr(a)}：第 ${r} 名／共 ${n}（1 = 增长最快）`],
+  [/^Location quotient: the city’s share of value added in this sector is ([\d.]+)× the national share\.$/, "区位熵：该城市此产业增加值占比是全国占比的 $1 倍。"],
+  [/^(.+)\. Figures are rounded \(largest remainder\) so each row adds up; hover or tap a figure for its share\.$/, (_, a) => `${a}。数字经最大余数法取整，使每行合计一致；悬停或点按人形可查看比重。`],
+  [/^(.+)\. Figures are rounded \(largest remainder\) so each row adds up; hover or tap a figure for its share\. ?$/, (_, a) => `${a}。数字经最大余数法取整，使每行合计一致；悬停或点按人形可查看比重。`],
+  [/^\.$/, "。"],
+  // Map tooltips
+  [/^Click to open (.+)$/, "点击打开$1"],
+  [/^\+(\d+) more$/, "另有 $1 处"],
+  [/^· (.+) m deep$/, "· 水深 $1 米"],
+  [/^· (.+) people$/, "· $1 人"],
+  [/^Cargo and mail (.+) tonnes$/, "货邮吞吐量 $1 吨"],
+  [/^Container throughput (.+) TEU$/, "集装箱吞吐量 $1 TEU"],
+  [/^passenger movements in (\d{4})(.*)$/, (_, y, rest) => `${y} 年旅客吞吐量${rest.replace(/ ?\(([+−-][\d.]+%) on (\d{4})\)/, "（较 $2 年 $1）")}`],
+  [/^(Food|Production|Gold|Science|Culture|Gold \(GDP\)): (.+)$/, (_, a, b) => `${tr(a)}：${tr(b)}`],
+  // City screen
+  [/^\(share of the hex's land\)\. Together the (\d+) hexes hold about (.+) people by that estimate\.$/, "（占该六边形土地的比例）。按此估算，这 $1 个六边形共约 $2 人。"],
+  [/^#(\d+) of ([\d,]+)$/, "第 $1 名／共 $2"],
+  [/^([\d.]+%) of people$/, "占全国人口 $1"],
+  [/^of ([\d,]+)$/, "共 $1"],
+  [/^(.+), current yuan, counted where the work is done; shares are of the city’s total GDP\. ×N = the industry's share of GDP compared with its share of national GDP\.$/, "$1，当年价人民币，按生产地统计；比重为占城市 GDP 总量的比例。×N 为该产业占 GDP 比重与其全国比重之比。"],
+  [/^Where the city’s (.+) employed residents work, by industry\.$/, "该城市就业居民（$1 人）的行业分布。"],
+  [/^(\d[\d,]*) mapped sites? · (.+) of mapped generating capacity\. Click one to fly there\.$/, "已制图 $1 处 · 已制图装机容量 $2。点击可飞往该处。"],
+  [/^The (\d+) cities closest in population\. Click one to open it\.$/, "人口最接近的 $1 个城市，点击可打开。"],
+  [/^Sources: (.+); GDP: (.+)\. Ranks use the mapped cities with a comparable reported measure\.$/, (_, a, b) => `来源：${tr(a)}；GDP：${b}。排名仅含有可比统计值的已制图城市。`],
+  [/^· (\d+) hexes$/, "· $1 个六边形"],
+  [/^City type: No district passes the rule: no industry group stands out\. \((.+)\)$/, (_, a) => `城市类型：没有产业区达到标准，没有突出的产业门类（${tr(a)}）`],
+  [/^(.+): #(\d+) of ([\d,]+) mapped cities \(1 = highest\)$/, (_, a, r, n) => `${tr(a)}：在 ${n} 个已制图城市中排第 ${r}（1 = 最高）`],
+  [/^(.+): (.+) \(([\d.]+%) of the city’s GDP; national ([\d.]+%)\)$/, (_, a, v, p, q) => `${tr(a)}：${v}（占城市 GDP 的 ${p}；全国 ${q}）`],
+  [/^Location quotient: this share is ([\d.]+)× the national share$/, "区位熵：该比重是全国比重的 $1 倍"],
+  [/^Fly to (.+)$/, "飞往$1"],
+  [/^(.+) and its peers$/, "$1及相近城市"],
+  [/^Open (.+) in the City View: its metro on the map, citizens, economy, workforce, resources and peers$/, "在城市视图中打开$1：地图上的城区、人口、经济、劳动力、地点和相近城市"],
+  [/^Open (.+) in the City View$/, "在城市视图中打开$1"],
+  [/^(.+) metro on the map$/, "地图上的$1城区"],
+  [/^(.+) selected\. (.+)$/, "已选择$1。$2"],
+  // Map descriptions (aria labels)
+  [/^(.+), coloured by the (.+?) lens, (.+) selected$/, (_, m, l, c) => `${tr(m)}，按「${trThe(l)}」着色，已选择${c}`],
+  [/^(.+), coloured by the (.+?)(?: lens)?$/, (_, m, l) => `${tr(m)}，按「${trThe(l)}」着色`],
+  [/^(.+), (?:showing terrain|显示地形), (.+) selected$/, (_, m, c) => `${tr(m)}，显示地形，已选择${c}`],
+  // Tables and lists
+  [/^Sort by (.+)$/, (_, a) => `按「${tr(a)}」排序`],
+  [/^(.+): use the arrow keys to move between rows and Enter to open one$/, (_, a) => `${tr(a)}：用方向键在各行之间移动，按 Enter 打开`],
+  [/^(\d[\d,]*) of (\d[\d,]*)$/, "$1／$2"],
+  [/^(.+) · (\d[\d,]*) sites · (.+)$/, (_, a, n, c) => `${tr(a)} · ${n} 处 · ${c}`],
+  [/^· (\d[\d,]*) sites?$/, "· $1 处"],
+  [/^(.*?) ?Scatter plot of (\d+) points: (.+) against (.+)$/, (_, p, n, y, x) => `${n} 个点的散点图：${tr(y)} 对 ${tr(x)}`],
+  [/^Remove filter (.+)$/, (_, a) => `移除筛选条件：${tr(a)}`],
+  [/^(.+?)(?: \((?:people|CNY)\))?\. Click to sort\.$/, (_, a) => `${tr(a)}，点击排序。`],
+  [/^Share in (.+), averaged over sampled hexes\.$/, (_, a) => `${tr(a)}占比，按取样六边形平均。`],
+  [/^: (.+)$/, (_, a) => `：${tr(a)}`],
+  // Economy and people advisors
+  [/^([\d.]+%) of GDP$/, "占 GDP 的 $1"],
+  [/^(.+) represents$/, (_, a) => `${tr(a)} 占`],
+  [/^(.+) ranks only cities of (.+)\+ people \(small areas with one big plant or mine swing wildly\)\.$/, (_, a, b) => `${tr(a)}排名仅含常住人口 ${b} 以上的城市（只有一座大型工厂或矿山的小地区数值波动很大）。`],
+  [/^GDP: (.+)\. Population: (.+)\.$/, (_, a, b) => `GDP：${a}。人口：${tr(b)}。`],
+  [/^National (.+)$/, "全国 $1"],
+  [/^population change · .+ · (.+)$/, (_, a) => `人口变化 · ${tr(a)}`],
+  [/^(.+?) – (.+?): (\d+) areas$/, "$1 – $2：$3 个地区"],
+  [/^since (\d{4})$/, "$1 年以来"],
+  [/^City: (.+)$/, "城市：$1"],
+  [/^Province-level region: (.+)$/, "省级行政区：$1"],
+  [/^Population change 2021–2024, published population series: (.+) \(national (.+)\)$/, "2021–2024 年人口变化（公开人口序列）：$1（全国 $2）"],
+  [/^Rank among the (\d+) mapped states \(1 = largest\)$/, "在 $1 个已制图省级行政区中的排名（1 = 最大）"],
+  // Land advisor
+  [/^(.+) by share of GDP$/, (_, a) => `按占 GDP 比重排列的${tr(a)}`],
+  [/^hexes \((.+) of the land hexes\) and covers (.+) of all land\.$/, "个六边形（占陆地六边形的 $1），覆盖全部陆地的 $2。"],
+  [/^Show (?:the )?(.+?) on the map as a(?: lens)?$/, (_, a) => `在地图上以专题显示「${tr(a)}」`],
+  [/^Show (?:the )?(.+?) lens$/, (_, a) => `显示「${tr(a)}」专题`],
+  // Commerce advisor
+  [/^(.+) · by value$/, (_, a) => `${tr(a)} · 按价值`],
+  [/^([+−-][\d.]+%) on (\d{4})$/, "较 $2 年 $1"],
+  [/^Not split by mode ([\d.]+%)\.?$/, "未分运输方式 $1。"],
+  [/^(.+) \(among each zone pair's top five\)\.$/, (_, a) => `${tr(a)}（在各区域对的前五大货类中）。`],
+  // Culture advisor
+  [/^(\d+) max$/, "最大 $1"],
+  [/^(.*)landmark since (\d{4})$/, (_, a, y) => `${phrases(a)}${y} 年列入`],
+  // Almanac
+  [/^Click a land hex away from a city banner to open its province-level region\. The provincial figures are from published regional totals \((.+); GDP from (.+)\)\.$/, (_, a, b) => `点击城市标签以外的陆地六边形，可打开所在的省级行政区。省级数据来自公开的地区合计（${tr(a)}；GDP 来自${b}）。`],
+  [/^(.+)\. See Source detail for individual records\.$/, (_, a) => `${tr(a)}。具体记录见来源详情。`],
+  [/^(.+) \(2020 census\)\.$/, (_, a) => `${tr(a)}（2020 年人口普查）。`],
   [/^(\d[\d,]*) points · drag to select$/, "$1 个点 · 拖动可选择"],
   [/^(\d[\d,]*) regional rows$/, "$1 个地区"],
   [/^: ([\d,]+) hex links( ·)?$/, "：$1 段六边形连线$2"],
-  [/^City and province figures: (.+)\. Regional figures: (.+)\.$/, "城市和省级数据：$1。地区数据：$2。"],
+  [/^City and province figures: (.+)\. Regional figures: (.+)\.$/, (_, a, b) => `城市和省级数据：${tr(a)}。地区数据：${tr(b)}。`],
   [/^(.+) · passenger movements (\d{4})$/, "$1 · $2 年旅客吞吐量"],
   [/^(\d[\d,]*) sites$/, "$1 处"],
   [/^(\d[\d,]*) mapped · areas not additive · measured in km² play area$/, "已制图 $1 处 · 面积不可累加 · 单位：页岩区面积（平方公里）"],
@@ -714,12 +996,12 @@ export const patterns = [
   [/^Turn$/, "统计年份"], [/^Turn (\d+)$/, "$1 年"],
   [/^· China · same-year statistics$/, "· 中国同年统计"],
   [/^Map layers \((\d+) of (\d+) on\)$/, "地图图层（已开启 $1／$2 项）"],
-  [/^Open (.+) lens$/, "打开「$1」专题"],
-  [/^Showing (.+) lens$/, "正在显示「$1」专题"],
-  [/^Show (.+) lens on map$/, "在地图上显示「$1」专题"],
+  [/^Open (.+) lens$/, (_, a) => `打开「${trThe(a)}」专题`],
+  [/^Showing (.+) lens$/, (_, a) => `正在显示「${trThe(a)}」专题`],
+  [/^Show (.+) lens on map$/, (_, a) => `在地图上显示「${trThe(a)}」专题`],
   [/^Cities of (.+)\+ people\.?$/, "常住人口至少 $1 的城市"],
-  [/^(.+) \(log\)$/, "$1（对数）"],
-  [/^(.+) lens$/, "「$1」专题"],
+  [/^(.+) \(log\)$/, (_, a) => `${tr(a)}（对数）`],
+  [/^(.+) lens$/, (_, a) => `「${trThe(a)}」专题`],
   [/^No city or province matches (.+)$/, "找不到与 $1 匹配的城市或省份"],
   [/^No comparable demographic breakdown is available for (.+) in this build\.$/, "暂无$1可比的人口构成数据。"],
   [/^This demographic breakdown is unavailable for (.+)\.$/, "暂无$1的该项人口统计。"],
@@ -735,7 +1017,7 @@ export const patterns = [
   [/^No (.+) data(?: for this (?:city|area))?\.?$/, "暂无 $1 数据"],
   [/^(.+) selected\.$/, "已选择 $1。"],
   [/^(\d+) of (\d+) areas have data\. Missing areas are uncoloured\.$/, "$2 个地区中有 $1 个具备数据。缺失地区不着色。"],
-  [/^Highlight a range of (.+) values\. Hover or drag; arrow keys move the highlight, Escape clears it\.$/, "高亮「$1」的数值区间。可悬停或拖动，方向键调整，Esc 清除。"],
+  [/^Highlight a range of (.+) values\. Hover or drag; arrow keys move the highlight, Escape clears it\.$/, (_, a) => `高亮「${tr(a)}」的数值区间。可悬停或拖动，方向键调整，Esc 清除。`],
   [/^([0-9.]+[KMBT]?) people$/, "$1 人"],
   [/^(.+) \(2020 census\)$/, "$1（2020 年人口普查）"],
   [/^(.+) per person$/, "人均 $1"],

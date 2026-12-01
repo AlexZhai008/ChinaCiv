@@ -9,6 +9,7 @@ export const FOREIGN = -2;
 
 // pct group → the cover id whose colour represents it (for blending mixed cells).
 const PCT_COVER = { forest: 3, crop: 7, pasture: 6, grass: 5, shrub: 4, wetland: 8, developed: 9 };
+export const PLATEAU = 4; // world.json relief id for high, gently rolling ground
 
 export function prepareWorld(world, cities, extras = {}) {
   const grid = makeGrid(world.grid);
@@ -18,7 +19,11 @@ export function prepareWorld(world, cities, extras = {}) {
 
   // Normalise to the v2 arrays whatever the file version.
   const water = v2 ? world.water : world.terrain.map((t) => V1_TERRAIN[t]?.water || 0);
-  const relief = Array.isArray(world.relief) ? world.relief : (world.terrain || []).map((t) => V1_TERRAIN[t]?.relief || 0);
+  const reliefKind = Array.isArray(world.relief) ? world.relief : (world.terrain || []).map((t) => V1_TERRAIN[t]?.relief || 0);
+  // The renderer draws shapes 0–3. A plateau hex (kind 4) is drawn by its surface: rolling (low hills) where its highest
+  // sample stands 150 m or more above its mean, flat otherwise, in its own land cover and never as snowy peaks.
+  // reliefKind keeps the class for names (tooltip, Almanac).
+  const relief = reliefKind.map((r, i) => (r === PLATEAU ? ((world.elev_max?.[i] ?? elev[i]) - elev[i] >= 150 ? 1 : 0) : r));
   const cover = Array.isArray(world.cover) ? world.cover : new Array(n).fill(0);
   const pct = world.pct && typeof world.pct === "object" ? world.pct : null;
   const tables = resolveTables(world.tables);
@@ -98,7 +103,7 @@ export function prepareWorld(world, cities, extras = {}) {
   for (const c of cities) if (c.cell != null && !cityByCell.has(c.cell)) cityByCell.set(c.cell, c);
 
   const prepared = {
-    raw: world, version: v2 ? 2 : 1, grid, water, relief, cover, pct, tables, shadeK, stateColor, bands,
+    raw: world, version: v2 ? 2 : 1, grid, water, relief, reliefKind, cover, pct, tables, shadeK, stateColor, bands,
     stateLines, nationLines, coastLines, foreignCoast, cityByCell, coverRGB: null, stateLabels: null,
     resources: null, terrainColors: null, colors: null, rgb: null, dim: null,
   };
