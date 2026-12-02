@@ -285,6 +285,8 @@ Diversified|多元化
 Garrison|驻地
 Busiest port|吞吐量最大的港口
 Busiest airport|吞吐量最大的机场
+City labels|城市标签
+City names with population and output|城市名称、人口与产值
 Roads|公路
 Expressway|高速公路
 Rail|铁路
