@@ -7,7 +7,7 @@
 // restricted ground 58 (hatching on hexes), ports & airports 65, forts 66, wonders 67 (above city tiles, under the fog),
 // name plates 68 (forts and wonders laid out together, clear of city banners and City View district plaques), trade
 // routes 85 (above resources, under state names). Everything is drawn into the cached static map; nothing animates.
-import { drawRoads, drawRail, drawPort, drawAirport, drawTradeRoutes, hitRoute, ROAD_MIN_RPX } from "../../render/art/improvements.js";
+import { drawRoadsSteps, drawRailSteps, drawPort, drawAirport, drawTradeRoutes, hitRoute, ROAD_MIN_RPX } from "../../render/art/improvements.js";
 import { drawFort, drawRestricted, drawProtected, drawWonder, drawPlaque } from "../../render/art/sites.js";
 import { visibleSites, siteSize, hitSites } from "./model.js";
 import { esc } from "../../format.js";
@@ -47,7 +47,7 @@ export function makeLayers(model, on, { tips = {}, app = null } = {}) {
     sig: ver,
     draw(ctx, vp, w, o) {
       ctx.globalAlpha = lensAlpha(o);
-      drawRoads(ctx, m.net, vp, o);
+      return drawRoadsSteps(ctx, m.net, vp, o); // drawn in steps (see render/map.js upTo)
     },
   };
   const rail = {
@@ -56,7 +56,7 @@ export function makeLayers(model, on, { tips = {}, app = null } = {}) {
     sig: ver,
     draw(ctx, vp, w, o) {
       ctx.globalAlpha = lensAlpha(o);
-      drawRail(ctx, m.net, vp, o);
+      return drawRailSteps(ctx, m.net, vp, o);
     },
   };
   const protectedLand = {

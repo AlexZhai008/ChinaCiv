@@ -121,8 +121,14 @@ function visibleTiles(tiles, vp, pad) {
   return out;
 }
 
-function strokeAll(ctx, tiles, cls) {
-  for (const t of tiles) if (t.paths[cls]) ctx.stroke(t.paths[cls]);
+// Stroke class `cls` of every tile, pausing after each: a stroke of a long network tile is cheap to record but costly
+// to rasterize, so the cached-map render (render/map.js drawStaticSteps) spreads them over frames.
+function* strokeSteps(ctx, tiles, cls) {
+  for (const t of tiles) {
+    if (!t.paths[cls]) continue;
+    ctx.stroke(t.paths[cls]);
+    yield;
+  }
 }
 
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -132,8 +138,9 @@ export function roadWidths(Rpx) {
   return { inter: clamp(Rpx * 0.095, 1.7, 9), major: clamp(Rpx * 0.06, 1.1, 5.5) };
 }
 
-/** Paved Interstates (stone kerbs, pale paving, cobble joints when close) and dirt-track major highways. */
-export function drawRoads(ctx, net, vp, o) {
+/** Paved Interstates (stone kerbs, pale paving, cobble joints when close) and dirt-track major highways.
+ *  A generator (one step per tile stroke); drawRoads() below draws it all at once. */
+export function* drawRoadsSteps(ctx, net, vp, o) {
   if (!net || o.Rpx < ROAD_MIN_RPX) return;
   const s = vp.s, Rpx = o.Rpx;
   const tiles = visibleTiles(net.roads, vp, 2 * (o.Rpx / s));
@@ -148,45 +155,46 @@ export function drawRoads(ctx, net, vp, o) {
   if (Rpx >= MAJOR_MIN_RPX) {
     ctx.strokeStyle = "rgba(74,56,34,.55)";
     ctx.lineWidth = (major + 1.4) / s;
-    strokeAll(ctx, tiles, 1);
+    yield* strokeSteps(ctx, tiles, 1);
     ctx.strokeStyle = "#c9ab78";
     ctx.lineWidth = major / s;
-    strokeAll(ctx, tiles, 1);
+    yield* strokeSteps(ctx, tiles, 1);
     if (Rpx >= DETAIL_RPX) {
       ctx.strokeStyle = "rgba(120,92,56,.45)";
       ctx.lineWidth = Math.max(0.6, major * 0.18) / s;
       ctx.setLineDash([major * 0.9 / s, major * 1.6 / s]);
-      strokeAll(ctx, tiles, 1);
+      yield* strokeSteps(ctx, tiles, 1);
       ctx.setLineDash([]);
     }
   }
   // Interstates: dark stone kerb, pale paving, then (close) a cobble rhythm and a faint crown line.
   ctx.strokeStyle = "rgba(52,40,26,.8)";
   ctx.lineWidth = (inter + 2.2) / s;
-  strokeAll(ctx, tiles, 0);
+  yield* strokeSteps(ctx, tiles, 0);
   ctx.strokeStyle = "#a98f63";
   ctx.lineWidth = (inter + 0.8) / s;
-  strokeAll(ctx, tiles, 0);
+  yield* strokeSteps(ctx, tiles, 0);
   ctx.strokeStyle = "#e6d6ad";
   ctx.lineWidth = inter / s;
-  strokeAll(ctx, tiles, 0);
+  yield* strokeSteps(ctx, tiles, 0);
   if (Rpx >= DETAIL_RPX) {
     ctx.lineCap = "butt";
     ctx.strokeStyle = "rgba(138,112,72,.5)";
     ctx.lineWidth = inter * 0.92 / s;
     ctx.setLineDash([0.7 / s, inter * 0.75 / s]);
-    strokeAll(ctx, tiles, 0);
+    yield* strokeSteps(ctx, tiles, 0);
     ctx.setLineDash([]);
     ctx.lineCap = "round";
     ctx.strokeStyle = "rgba(255,250,232,.55)";
     ctx.lineWidth = Math.max(0.6, inter * 0.16) / s;
-    strokeAll(ctx, tiles, 0);
+    yield* strokeSteps(ctx, tiles, 0);
   }
   ctx.globalAlpha = a0;
 }
 
-/** Railroads: a ballast bed, sleepers (near), a steel line with a bright edge. Secondary lines thinner, nearer. */
-export function drawRail(ctx, net, vp, o) {
+/** Railroads: a ballast bed, sleepers (near), a steel line with a bright edge. Secondary lines thinner, nearer.
+ *  A generator (one step per tile stroke); drawRail() below draws it all at once. */
+export function* drawRailSteps(ctx, net, vp, o) {
   if (!net || o.Rpx < ROAD_MIN_RPX) return;
   const s = vp.s, Rpx = o.Rpx;
   const tiles = visibleTiles(net.rail, vp, 2 * (Rpx / s));
@@ -204,7 +212,7 @@ export function drawRail(ctx, net, vp, o) {
     ctx.lineCap = "round";
     ctx.strokeStyle = Rpx >= 16 ? "rgba(168,154,132,.55)" : "rgba(226,214,190,.5)";
     ctx.lineWidth = (Rpx >= 16 ? tie + 1 : steel + 2.6) / s;
-    strokeAll(ctx, tiles, tier);
+    yield* strokeSteps(ctx, tiles, tier);
     if (Rpx >= 16) {
       // sleepers: a dashed line as wide as a sleeper is long
       ctx.lineCap = "butt";
@@ -212,20 +220,27 @@ export function drawRail(ctx, net, vp, o) {
       ctx.lineWidth = tie / s;
       const gap = clamp(Rpx * 0.06, 2.2, 6);
       ctx.setLineDash([Math.max(0.9, gap * 0.45) / s, gap / s]);
-      strokeAll(ctx, tiles, tier);
+      yield* strokeSteps(ctx, tiles, tier);
       ctx.setLineDash([]);
     }
     ctx.lineCap = "round";
     ctx.strokeStyle = "#2a2522";
     ctx.lineWidth = (steel + (Rpx >= 16 ? 0 : 0.5)) / s;
-    strokeAll(ctx, tiles, tier);
+    yield* strokeSteps(ctx, tiles, tier);
     if (Rpx >= DETAIL_RPX) {
       ctx.strokeStyle = "rgba(210,214,222,.7)";
       ctx.lineWidth = Math.max(0.5, steel * 0.35) / s;
-      strokeAll(ctx, tiles, tier);
+      yield* strokeSteps(ctx, tiles, tier);
     }
   }
   ctx.globalAlpha = a0;
+}
+
+export function drawRoads(ctx, net, vp, o) {
+  for (const _ of drawRoadsSteps(ctx, net, vp, o));
+}
+export function drawRail(ctx, net, vp, o) {
+  for (const _ of drawRailSteps(ctx, net, vp, o));
 }
 
 // --- shared sprite helpers -------------------------------------------------------------------------------------------

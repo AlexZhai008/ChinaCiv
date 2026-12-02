@@ -66,7 +66,16 @@ const WARM = [255, 241, 196], COOL = [38, 52, 86];
 
 // --- entry point -------------------------------------------------------------------------------------------------
 
-export function drawTerrainGlyphs(ctx, cells, w, { Rpx, s, lod, bridges } = {}) {
+export function drawTerrainGlyphs(ctx, cells, w, opts = {}) {
+  for (const _ of drawTerrainGlyphsSteps(ctx, cells, w, opts));
+}
+
+/**
+ * drawTerrainGlyphs as a generator: the same drawing, in the same order, paused (yield) between pattern fills,
+ * between newly planned cells (planning paints any sprite it has not seen at this zoom) and every few hundred
+ * stamps, so a caller can spread one render over several frames. Between resumptions nothing else may draw on ctx.
+ */
+export function* drawTerrainGlyphsSteps(ctx, cells, w, { Rpx, s, lod, bridges } = {}) {
   const R = w.grid.R;
   s = s ?? Rpx / R;
   Rpx = Rpx ?? R * s;
@@ -75,13 +84,14 @@ export function drawTerrainGlyphs(ctx, cells, w, { Rpx, s, lod, bridges } = {}) 
   const dpr = dev / s || 1;
   const upx = bucketPx(R * dev, { min: 6, max: 256 });
   ctx.save();
-  drawTextures(ctx, cells, w, s, dpr, lod, Rpx);
-  drawFields(ctx, cells, w, s, dpr, lod, Rpx);
+  yield* drawTextures(ctx, cells, w, s, dpr, lod, Rpx);
+  yield* drawFields(ctx, cells, w, s, dpr, lod, Rpx);
   const ground = [], upright = [];
   // Bridges join relief across neighbouring hexes; a lone specimen hex (the dev gallery) is drawn without them.
   bridges = bridges ?? !(Array.isArray(cells) && cells.length === 1);
   const env = { w, R, Rpx, lod, upx, bridges, ground: null, upright: null, memo: new Map() };
   const plans = planCache(w, `${lod}|${upx}|${Rpx}|${bridges}`);
+  let n = 0;
   for (const i of cells) {
     let pl = plans.get(i);
     if (!pl) {
@@ -90,20 +100,24 @@ export function drawTerrainGlyphs(ctx, cells, w, { Rpx, s, lod, bridges } = {}) 
       planCell(env, i);
       pl = { g: env.ground.length ? env.ground : NONE, u: env.upright.length ? env.upright : NONE };
       plans.set(i, pl);
-    }
+      yield;
+    } else if (++n % 512 === 0) yield;
     for (const st of pl.g) ground.push(st);
     for (const st of pl.u) upright.push(st);
   }
   upright.sort((a, b) => a.z - b.z);
+  yield;
   // Stamps wholly outside the canvas are skipped (the visible range includes a margin of cells).
   const vis = visibleBounds(ctx);
   let alpha = -1;
+  n = 0;
   for (const list of [ground, upright]) {
     for (const st of list) {
       const spr = st.spr, x0 = st.x + spr.x0 * st.k, y0 = st.y + spr.y0 * st.k;
       if (vis && (x0 > vis.x1 || y0 > vis.y1 || x0 + spr.w * st.k < vis.x0 || y0 + spr.h * st.k < vis.y0)) continue;
       if (st.a !== alpha) ctx.globalAlpha = alpha = st.a;
       drawSprite(ctx, spr, st.x, st.y, st.k);
+      if (++n % 256 === 0) yield;
     }
   }
   ctx.restore();
@@ -160,7 +174,7 @@ function texFamily(w, i) {
   }
 }
 
-function drawTextures(ctx, cells, w, s, dpr, lod, Rpx) {
+function* drawTextures(ctx, cells, w, s, dpr, lod, Rpx) {
   const owner = w.raw.owner;
   const groups = new Map(); // family key → cells
   for (const i of cells) {
@@ -183,6 +197,7 @@ function drawTextures(ctx, cells, w, s, dpr, lod, Rpx) {
     ctx.globalAlpha = f ? FOREIGN_ALPHA : 1;
     ctx.fillStyle = pat;
     ctx.fill(hexRunsPath(w.grid, list));
+    yield;
   }
   ctx.globalAlpha = 1;
 }
@@ -462,7 +477,7 @@ function fieldRegion(w, i) {
   return { key: `e${bx},${by}`, ang, ox: hash01(id, 6) * FIELD_T, oy: hash01(id, 7) * FIELD_T };
 }
 
-function drawFields(ctx, cells, w, s, dpr, lod, Rpx) {
+function* drawFields(ctx, cells, w, s, dpr, lod, Rpx) {
   const groups = new Map();
   for (const i of cells) {
     if (!isFieldCell(w, i, Rpx)) continue;
@@ -487,6 +502,7 @@ function drawFields(ctx, cells, w, s, dpr, lod, Rpx) {
     ctx.globalAlpha = foreign ? FOREIGN_ALPHA : 1;
     ctx.fillStyle = pat;
     ctx.fill(hexRunsPath(w.grid, list));
+    yield;
   }
   ctx.globalAlpha = 1;
 }
