@@ -42,6 +42,18 @@ const LAKE_CSS = `rgb(${LAKE_RGB.join(",")})`;
 
 let pendingShore = null; // {w, cells, opts}: queued by drawWater, drawn by the next drawRivers (or drawShore)
 
+// A static render that is spread over several frames (render/map.js drawStaticSteps) can be interleaved with
+// another one (a snapshot, a backdrop). It takes its queued shore right after drawWater and puts it back right
+// before drawRivers, so the other render cannot swap it out in between.
+export function takePendingShore() {
+  const q = pendingShore;
+  pendingShore = null;
+  return q;
+}
+export function restorePendingShore(q) {
+  pendingShore = q;
+}
+
 const worldT = (ctx, vp) =>
   ctx.setTransform(vp.dpr * vp.s, 0, 0, vp.dpr * vp.s, -vp.x0 * vp.dpr * vp.s, -vp.y0 * vp.dpr * vp.s);
 

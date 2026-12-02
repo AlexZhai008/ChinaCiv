@@ -13,12 +13,15 @@ import { css, smoothstep } from "../color.js";
 import { OCEAN_DEEP_CSS } from "../terrain.js";
 import { LABEL_FONT, LABEL_SPACING, stateIndex, stateOutline } from "../world.js";
 import { drawIcon, hasIcon } from "../icons.js";
-import { drawTerrainGlyphs, GLYPHS_MIN_RPX } from "./art/terrain.js";
+import { drawTerrainGlyphsSteps, GLYPHS_MIN_RPX } from "./art/terrain.js";
 import { drawCityTile, cityTileVisible, cityIsDot, metroSpill } from "./art/city.js";
-import { drawWater, drawRivers, strokeSegs } from "./art/water.js";
+import { drawWater, drawRivers, strokeSegs, takePendingShore, restorePendingShore } from "./art/water.js";
 import { lodFor } from "./art/lod.js";
 
 export const OCEAN_BG = OCEAN_DEEP_CSS;
+// The solid sea mist drawn over OCEAN_BG everywhere outside the world rectangle (drawEdgeFog). main.js paints the
+// same pair around a whole-world cache, so the screen beyond the cache matches what the cache itself would hold.
+export const EDGE_FOG = "rgba(24,48,74,0.92)";
 export { cityIsDot } from "./art/city.js";
 
 /**
@@ -94,6 +97,16 @@ function layerOpts(ctx, vp, w, opts, extra) {
  * world(), screen(), toScreen(x, y) → css px}. An error is logged once per layer and the layer is skipped.
  */
 export function drawStatic(ctx, vp, w, opts) {
+  for (const _ of drawStaticSteps(ctx, vp, w, opts));
+}
+
+/**
+ * drawStatic as a generator, for main.js to spread one render of the cached map over several frames: exactly the
+ * same drawing calls in the same order (so the same pixels), paused (yield) between the steps, between registered
+ * layers and inside the big per-cell / per-stamp / per-city loops. Nothing else may draw on ctx between
+ * resumptions; a render that is abandoned half way leaves ctx with unbalanced save()s (reset the canvas).
+ */
+export function* drawStaticSteps(ctx, vp, w, opts) {
   const { grid } = w;
   const { s, dpr } = vp;
   const R = grid.R;
@@ -124,23 +137,27 @@ export function drawStatic(ctx, vp, w, opts) {
   const layers = (opts.layers || []).filter((l) => layerActive(l, Rpx)).sort((a, b) => (a.z ?? 0) - (b.z ?? 0));
   let nextLayer = 0;
   let lo = null;
-  const upTo = (z) => {
+  // A layer's draw() may return an iterator (e.g. call a generator): the render then pauses at its yields too, so a
+  // layer with a lot of GPU work (long stroked networks) can be spread over frames like the built-in steps.
+  const upTo = function* (z) {
     while (nextLayer < layers.length && (layers[nextLayer].z ?? 0) < z) {
       const l = layers[nextLayer++];
       lo ??= layerOpts(ctx, vp, w, opts, { cells, range: { r0, r1, c0, c1 } });
       ctx.save();
       lo.world();
       try {
-        l.draw(ctx, vp, w, lo);
+        const steps = l.draw(ctx, vp, w, lo);
+        if (steps && typeof steps.next === "function") yield* steps;
       } catch (err) {
         layerError(l, "draw", err);
       }
       ctx.restore();
       lap(`layer:${l.id}`);
+      yield;
     }
     worldT();
   };
-  upTo(Z.WATER);
+  yield* upTo(Z.WATER);
 
   // Corners grown by ~0.7px so neighbouring fills overlap (no seams).
   const grow = (R + 0.7 / s) / R;
@@ -155,18 +172,24 @@ export function drawStatic(ctx, vp, w, opts) {
   };
 
   // 1. Water tiles, then the water art (texture, per-cell decoration, coast foam).
-  for (const i of cells) if (w.water[i]) tile(i);
+  let n = 0;
+  for (const i of cells) if (w.water[i]) { tile(i); if (++n % 2000 === 0) yield; }
+  yield;
   drawWater(ctx, vp, w, cells, { Rpx, s, lod });
+  const shore = takePendingShore(); // handed back to drawRivers below (see water.js takePendingShore)
   lap("water");
+  yield;
 
   // 2. Land tiles.
-  upTo(Z.LAND);
-  for (const i of cells) if (!w.water[i]) tile(i);
+  yield* upTo(Z.LAND);
+  n = 0;
+  for (const i of cells) if (!w.water[i]) { tile(i); if (++n % 2000 === 0) yield; }
   lap("land");
+  yield;
   if (w.dim) drawBandEdge(ctx, w, r0, r1, c0, c1, s);
 
   // 3. Hex grid lines once hexes are big enough to read.
-  upTo(Z.GRID);
+  yield* upTo(Z.GRID);
   if (Rpx > 11) {
     ctx.beginPath();
     for (const i of cells) {
@@ -185,47 +208,60 @@ export function drawStatic(ctx, vp, w, opts) {
 
   // 4. Biome + relief glyphs (terrain view only, readable sizes only).
   lap("grid");
-  upTo(Z.GLYPHS);
-  if (!opts.lens && Rpx > GLYPHS_MIN_RPX) drawTerrainGlyphs(ctx, cells, w, { Rpx, s, lod });
+  yield;
+  yield* upTo(Z.GLYPHS);
+  if (!opts.lens && Rpx > GLYPHS_MIN_RPX) yield* drawTerrainGlyphsSteps(ctx, cells, w, { Rpx, s, lod });
   lap("glyphs");
+  yield;
 
   // 5. Rivers and borders, clipped to the world rectangle.
-  upTo(Z.RIVERS_BORDERS);
+  yield* upTo(Z.RIVERS_BORDERS);
   ctx.save();
   ctx.beginPath();
   ctx.rect(0, 0, W, H);
   ctx.clip();
+  restorePendingShore(shore);
   drawRivers(ctx, w, { s, Rpx, lod, lens: !!opts.lens });
+  yield;
   drawBorders(ctx, w, s, Rpx, !!opts.lens);
   drawSeaMarks(ctx, w.raw.seaMarks, s);
   ctx.restore();
 
   // 6. City tiles.
   lap("rivers+borders");
-  upTo(Z.CITIES);
-  drawCityTiles(ctx, w, Rpx, s, lod, opts.selectedCity || null, vp);
+  yield;
+  yield* upTo(Z.CITIES);
+  yield* drawCityTilesSteps(ctx, w, Rpx, s, lod, opts.selectedCity || null, vp);
   lap("cities");
+  yield;
 
   // 7. Sea mist around the edges of the known world.
-  upTo(Z.FOG);
+  yield* upTo(Z.FOG);
   if (opts.edgeFog !== false) drawEdgeFog(ctx, vp, W, H);
   lap("fog");
 
   // 8. Screen-space bits: resources, then the big state names.
-  upTo(Z.RESOURCES);
+  yield* upTo(Z.RESOURCES);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const placed = opts.showResources && w.resources ? drawResources(ctx, vp, w, r0, r1, c0, c1, Rpx, opts.resourceFilter) : [];
   if (opts.hits) opts.hits.resources = placed;
   lap("resources");
-  upTo(Z.LABELS);
+  yield;
+  yield* upTo(Z.LABELS);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   if (opts.labels !== false) drawStateLabels(ctx, vp, w, Rpx);
   lap("labels");
-  upTo(Infinity);
+  yield;
+  yield* upTo(Infinity);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
 function drawCityTiles(ctx, w, Rpx, s, lod, selectedCity, vp) {
+  for (const _ of drawCityTilesSteps(ctx, w, Rpx, s, lod, selectedCity, vp));
+}
+
+// One yield per city tile drawn (a tile at a zoom it has not been drawn at paints its sprites first).
+function* drawCityTilesSteps(ctx, w, Rpx, s, lod, selectedCity, vp) {
   const { grid } = w;
   const R = grid.R;
   // Only cities near the viewport: every tile is a cached sprite, and painting sprites for the whole country at a
@@ -239,6 +275,7 @@ function drawCityTiles(ctx, w, Rpx, s, lod, selectedCity, vp) {
     }
     const stateColor = w.stateColor[w.raw.owner[cell]] || [200, 200, 200];
     drawCityTile(ctx, city, grid.cx(cell), grid.cy(cell), R, { Rpx, s, lod, stateColor, seed: cell, selected: city === selectedCity });
+    yield;
   }
   // Big metros spill their mid-rise blocks into the most built-up neighbouring hexes, so a skyline reads as a
   // cluster across several hexes rather than one tower hex in a ring of suburbs.
@@ -248,6 +285,7 @@ function drawCityTiles(ctx, w, Rpx, s, lod, selectedCity, vp) {
     if (vp && (x < vp.x0 - m || x > vp.x1 + m || y < vp.y0 - m || y > vp.y1 + m)) continue;
     const stateColor = w.stateColor[w.raw.owner[cell]] || [200, 200, 200];
     drawCityTile(ctx, spill, x, y, R, { Rpx, s, lod, stateColor, seed: cell });
+    yield;
   }
 }
 
@@ -262,6 +300,11 @@ function drawCityTiles(ctx, w, Rpx, s, lod, selectedCity, vp) {
  * the next zoom steps.
  */
 export function warmSprites(ctx, vp, w, opts = {}) {
+  for (const _ of warmSpritesSteps(ctx, vp, w, opts));
+}
+
+/** warmSprites as a generator (same pauses as drawStaticSteps), so idle time can stop it at its deadline. */
+export function* warmSpritesSteps(ctx, vp, w, opts = {}) {
   const { grid } = w;
   const { s, dpr } = vp;
   const Rpx = grid.R * s;
@@ -271,9 +314,9 @@ export function warmSprites(ctx, vp, w, opts = {}) {
     const { r0, r1, c0, c1 } = grid.range(vp.x0, vp.y0, vp.x1, vp.y1);
     const cells = [];
     for (let r = r0; r <= r1; r++) for (let c = c0; c <= c1; c++) cells.push(r * grid.cols + c);
-    drawTerrainGlyphs(ctx, cells, w, { Rpx, s, lod });
+    yield* drawTerrainGlyphsSteps(ctx, cells, w, { Rpx, s, lod });
   }
-  drawCityTiles(ctx, w, Rpx, s, lod, opts.selectedCity || null, vp);
+  yield* drawCityTilesSteps(ctx, w, Rpx, s, lod, opts.selectedCity || null, vp);
   const layers = (opts.layers || []).filter((l) => typeof l.warm === "function" && layerActive(l, Rpx));
   if (layers.length) {
     const { r0, r1, c0, c1 } = grid.range(vp.x0, vp.y0, vp.x1, vp.y1);
@@ -289,6 +332,7 @@ export function warmSprites(ctx, vp, w, opts = {}) {
         layerError(l, "warm", err);
       }
       ctx.restore();
+      yield;
     }
   }
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -301,7 +345,7 @@ function drawEdgeFog(ctx, vp, W, H) {
   // Beyond the map: misty deep ocean (not grey), so tall/portrait screens read as open sea.
   const fog = (a) => `rgba(24,48,74,${a})`;
   // Outside the rectangle: solid sea mist.
-  ctx.fillStyle = fog(0.92);
+  ctx.fillStyle = EDGE_FOG;
   const big = 1e5;
   ctx.fillRect(-big, -big, 2 * big + W, big); ctx.fillRect(-big, H, 2 * big + W, big);
   ctx.fillRect(-big, 0, big, H); ctx.fillRect(W, 0, big, H);

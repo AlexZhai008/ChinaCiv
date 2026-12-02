@@ -85,7 +85,72 @@ function evict() {
 }
 
 export function drawSprite(ctx, spr, x, y, k) {
-  ctx.drawImage(spr.canvas, x + spr.x0 * k, y + spr.y0 * k, spr.w * k, spr.h * k);
+  const a = atlasOff ? null : spr.atlas !== undefined ? spr.atlas : atlasPlace(spr);
+  if (a && a.page.gen === a.gen) {
+    ctx.drawImage(a.page.cv, a.sx, a.sy, spr.canvas.width, spr.canvas.height, x + spr.x0 * k, y + spr.y0 * k, spr.w * k, spr.h * k);
+  } else {
+    ctx.drawImage(spr.canvas, x + spr.x0 * k, y + spr.y0 * k, spr.w * k, spr.h * k);
+  }
+}
+
+// --- atlas ---------------------------------------------------------------------------------------------------
+// Drawing thousands of stamps each from its own small canvas is cheap to record but very slow to rasterize (a
+// texture switch per stamp: ~60 µs each in Chrome, ~0.5 s of GPU time for one zoomed-in map). So every sprite up
+// to ATLAS_MAX_PX a side is also copied, 1:1, into a shared atlas page, and stamped from there. The sprite keeps
+// its own canvas (the source of truth, and the fallback); the copy carries a border of ATLAS_PAD px that repeats
+// the sprite's edge pixels, so filtering at the edge of the source rectangle reads exactly what it reads at the
+// edge of the sprite's own canvas (clamp to edge). Same source pixels, same destination rectangle, same output.
+// Pages fill with shelves; when all ATLAS_PAGES are full the oldest page is cleared and reused (its sprites fall
+// back to their own canvas until they are placed again).
+const ATLAS_SIZE = 2048, ATLAS_PAD = 2, ATLAS_MAX_PX = 256, ATLAS_PAGES = 3;
+const atlasPages = []; // {cv, g, x, y, shelfH, gen, sprites: []}
+let atlasOff = typeof document === "undefined"; // workers: keep the plain path
+
+function atlasPlace(spr) {
+  const src = spr.canvas, w = src.width, h = src.height;
+  if (w > ATLAS_MAX_PX || h > ATLAS_MAX_PX) return (spr.atlas = null);
+  const W = w + 2 * ATLAS_PAD, H = h + 2 * ATLAS_PAD;
+  let page = atlasPages[atlasPages.length - 1];
+  if (page && page.x + W > ATLAS_SIZE) {
+    page.x = 0;
+    page.y += page.shelfH;
+    page.shelfH = 0;
+  }
+  if (!page || page.y + H > ATLAS_SIZE) {
+    if (atlasPages.length < ATLAS_PAGES) {
+      const cv = newCanvas(ATLAS_SIZE, ATLAS_SIZE);
+      page = { cv, g: cv.getContext("2d"), x: 0, y: 0, shelfH: 0, gen: 0, sprites: [] };
+    } else {
+      page = atlasPages.shift(); // the oldest: its sprites go back to their own canvas
+      for (const s of page.sprites) s.atlas = undefined;
+      page.sprites = [];
+      page.g.clearRect(0, 0, ATLAS_SIZE, ATLAS_SIZE);
+      page.x = page.y = page.shelfH = 0;
+      page.gen++;
+    }
+    atlasPages.push(page);
+  }
+  const sx = page.x + ATLAS_PAD, sy = page.y + ATLAS_PAD, g = page.g, P = ATLAS_PAD;
+  g.imageSmoothingEnabled = false;
+  g.drawImage(src, sx, sy); // the sprite itself, pixel for pixel
+  // The border: edge rows and columns (and corner pixels) repeated outwards.
+  g.drawImage(src, 0, 0, w, 1, sx, sy - P, w, P);
+  g.drawImage(src, 0, h - 1, w, 1, sx, sy + h, w, P);
+  g.drawImage(src, 0, 0, 1, h, sx - P, sy, P, h);
+  g.drawImage(src, w - 1, 0, 1, h, sx + w, sy, P, h);
+  g.drawImage(src, 0, 0, 1, 1, sx - P, sy - P, P, P);
+  g.drawImage(src, w - 1, 0, 1, 1, sx + w, sy - P, P, P);
+  g.drawImage(src, 0, h - 1, 1, 1, sx - P, sy + h, P, P);
+  g.drawImage(src, w - 1, h - 1, 1, 1, sx + w, sy + h, P, P);
+  page.x += W;
+  page.shelfH = Math.max(page.shelfH, H);
+  page.sprites.push(spr);
+  return (spr.atlas = { page, gen: page.gen, sx, sy });
+}
+
+/** Turn the atlas off or on (true = plain per-sprite canvases), for comparisons. */
+export function setSpriteAtlas(on) {
+  atlasOff = !on;
 }
 
 // Patterns: the tile canvas is cached by (key, dpr); the CanvasPattern by context (patterns are cheap to make).
