@@ -100,6 +100,9 @@ async function main() {
   const cam = new Camera(world.width, world.height);
   let dpr = 1;
   let hits = [];
+  let showBannerLabels = true; // the "City labels" map switch (see the map toggles below)
+  // The state drawBanners sees: with labels off, no cities but the selected one (drawn first whatever its size).
+  const bannerState = (st) => (showBannerLabels ? st : { ...st, cities: [] });
   let queued = false;
   let userMoved = false;
   let gestureZoom = false; // a two-finger pinch is in progress: keep blitting the scaled cache, render at the end
@@ -521,7 +524,7 @@ async function main() {
     // Plates of cities beside an open dock stay clear of it (desktop docks only; phones use a bottom sheet).
     const d = isMobile() ? null : dockState();
     state.bannerBounds = d && d.open ? { x0: d.l, x1: cam.w - d.r } : null;
-    hits = drawBanners(ctx, cam, w, state, nation.yields, nation);
+    hits = drawBanners(ctx, cam, w, bannerState(state), nation.yields, nation);
     if (overlays.length) drawOverlays(ctx, cam, overlays, app, { dpr, zMin: 100 });
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     minimap.draw();
@@ -1026,7 +1029,7 @@ async function main() {
     c.setTransform(1, 0, 0, 1, 0, 0);
     shareVignette(c, W, H, snap, k);
     c.setTransform(k, 0, 0, k, 0, 0);
-    drawBanners(c, snap, w, shot, nation.yields, nation);
+    drawBanners(c, snap, w, bannerState(shot), nation.yields, nation);
     c.setTransform(1, 0, 0, 1, 0, 0);
     return true;
   }
@@ -1136,6 +1139,16 @@ async function main() {
   ui.addMapToggle = mapToggles.add;
   ui.mapToggles = mapToggles.list;
   ui.setMapToggle = mapToggles.set;
+  // City labels (the name plates with the population): on by default; off leaves only the selected city's plate,
+  // so a clicked city still says which one it is. Kept in the hash with the other switches (layers=).
+  mapToggles.add({
+    id: "labels", label: "City labels", icon: "g-people", default: true, title: "City names with population and output",
+    get: () => showBannerLabels,
+    set: (on) => {
+      showBannerLabels = !!on;
+      requestDraw();
+    },
+  });
 
   // --- input -----------------------------------------------------------------------------------------------------
   const hitCity = (mx, my) => hits.find((h) => mx >= h.x && mx <= h.x + h.w && my >= h.y && my <= h.y + h.h)?.city;
